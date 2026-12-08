@@ -1,0 +1,1116 @@
+{
+  "site": "https://b24.pro",
+  "site_id": 238,
+  "verified_date": "2026-12-08",
+  "snapshot_main_commit": "90608f69cc5a4db8cceb1b1810a52b4a76eecb07",
+  "scope": "metadata_only_no_rendered_html",
+  "methodology": "landing.site.fullexport misses some active published pages; listed by B24 list_pages and landing.landing.getlist; each published block listed by landing.block.getlist",
+  "statistics": {
+    "published_active_pages_now": 120,
+    "pages_in_previous_full_export": 105,
+    "previous_export_block_count": 236,
+    "pages_not_in_previous_export": 15,
+    "blocks_on_not_exported_pages": 162,
+    "total_published_active_blocks_including_addendum": 398
+  },
+  "limitations": [
+    "Additional pages are not necessarily new; their modification dates predate the archive.",
+    "This addendum preserves page and published-block metadata, NOT their HTML, text, nodes, styles, images, JS or CSS.",
+    "Do not interpret template block codes as a faithful copy of page-specific customized content.",
+    "The previous site-live/manifest.json continues to describe only the published fullExport snapshot."
+  ],
+  "pages": [
+    {
+      "landing_id": 1362,
+      "title": "Оптим|Трудозатраты Лицензионное соглашение",
+      "bitrix_page_code": "Litsenzionnoesoglashenie ",
+      "modified_at_portal_time": "14.05.2026 16:07:26",
+      "blocks": [
+        {
+          "published_block_id": 26772,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 26630,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26638,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26642,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26650,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26654,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26658,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26662,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26666,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1366,
+      "title": "Оптим|Трудозатраты Политика конфиденциальности",
+      "bitrix_page_code": "Politikakonfidentsialnosti",
+      "modified_at_portal_time": "14.05.2026 16:08:06",
+      "blocks": [
+        {
+          "published_block_id": 26776,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 26730,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26732,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26734,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26736,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26738,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26740,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26742,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26744,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1368,
+      "title": "Политика конфиденциальности",
+      "bitrix_page_code": "Politikakonfidentsialnosti",
+      "modified_at_portal_time": "08.06.2026 13:11:47",
+      "blocks": [
+        {
+          "published_block_id": 26812,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 26814,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26816,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26818,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26820,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26822,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26824,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26826,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26828,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1370,
+      "title": "Лицензионное соглашение",
+      "bitrix_page_code": "Litsenzionnoesoglashenie ",
+      "modified_at_portal_time": "22.05.2026 13:16:44",
+      "blocks": [
+        {
+          "published_block_id": 26848,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 26850,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26852,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26854,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26856,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26858,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26860,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26862,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 26864,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1380,
+      "title": "Политика конфиденциальности",
+      "bitrix_page_code": "Politikakonfidentsialnosti",
+      "modified_at_portal_time": "29.05.2026 21:51:40",
+      "blocks": [
+        {
+          "published_block_id": 27016,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 27018,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27020,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27022,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27024,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27026,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27028,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27030,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27032,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1382,
+      "title": "Лицензионное соглашение",
+      "bitrix_page_code": "Litsenzionnoesoglashenie ",
+      "modified_at_portal_time": "29.05.2026 21:58:48",
+      "blocks": [
+        {
+          "published_block_id": 27052,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 27054,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27056,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27058,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27060,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27062,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27064,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27066,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27068,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1386,
+      "title": "Лицензионное соглашение",
+      "bitrix_page_code": "Litsenzionnoesoglashenie ",
+      "modified_at_portal_time": "03.06.2026 15:53:10",
+      "blocks": [
+        {
+          "published_block_id": 27092,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 27094,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27096,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27098,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27100,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27102,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27104,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27106,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27108,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1388,
+      "title": "Политика конфиденциальности",
+      "bitrix_page_code": "Politikakonfidentsialnosti",
+      "modified_at_portal_time": "03.06.2026 15:49:10",
+      "blocks": [
+        {
+          "published_block_id": 27128,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 27130,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27132,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27134,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27136,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27138,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27140,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27142,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27144,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1414,
+      "title": "Политика конфиденциальности",
+      "bitrix_page_code": "Politikakonfidentsialnosti",
+      "modified_at_portal_time": "01.07.2026 19:33:36",
+      "blocks": [
+        {
+          "published_block_id": 27446,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 27448,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27450,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27452,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27454,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27456,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27458,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27460,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27462,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1416,
+      "title": "Лицензионное соглашение",
+      "bitrix_page_code": "Litsenzionnoesoglashenie ",
+      "modified_at_portal_time": "10.06.2026 18:29:01",
+      "blocks": [
+        {
+          "published_block_id": 27482,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 27484,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27486,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27488,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27490,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27492,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27494,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27496,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27498,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1476,
+      "title": "Лицензионное соглашение",
+      "bitrix_page_code": "Litsenzionnoesoglashenie ",
+      "modified_at_portal_time": "01.07.2026 19:31:15",
+      "blocks": [
+        {
+          "published_block_id": 27974,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 27976,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27978,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27980,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27982,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27984,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27986,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27988,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 27990,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1482,
+      "title": "Лицензионное соглашение",
+      "bitrix_page_code": "Litsenzionnoesoglashenie ",
+      "modified_at_portal_time": "30.07.2026 16:18:06",
+      "blocks": [
+        {
+          "published_block_id": 28082,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 28084,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28086,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28088,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28090,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28092,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28094,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28096,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28098,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1550,
+      "title": "Политика конфиденциальности копия",
+      "bitrix_page_code": "Politikakonfidentsialnosti_esjz",
+      "modified_at_portal_time": "23.07.2026 15:08:19",
+      "blocks": [
+        {
+          "published_block_id": 28448,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 28450,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28452,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28454,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28456,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28458,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28460,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28462,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28464,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1552,
+      "title": "Политика конфиденциальности копия",
+      "bitrix_page_code": "Politikakonfidentsialnosti_esjz",
+      "modified_at_portal_time": "30.07.2026 16:07:17",
+      "blocks": [
+        {
+          "published_block_id": 28484,
+          "code": "repo_978",
+          "name": "Блоки24. Заголовок с текстом на темном фоне(content-39)",
+          "active": true
+        },
+        {
+          "published_block_id": 28486,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28488,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28490,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28492,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28494,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28496,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28498,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        },
+        {
+          "published_block_id": 28500,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "name": "Заголовок с разделителем и текстом",
+          "active": true
+        }
+      ]
+    },
+    {
+      "landing_id": 1758,
+      "title": "Фотографии",
+      "bitrix_page_code": "photo_111",
+      "modified_at_portal_time": "12.11.2026 20:24:01",
+      "blocks": [
+        {
+          "published_block_id": 30860,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31402,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31518,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31404,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31406,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31438,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31408,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31410,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31516,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31412,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31416,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31440,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31414,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31418,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31442,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31420,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31422,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31444,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31424,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31426,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31446,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31428,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31430,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31448,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31432,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31434,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31450,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31436,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31512,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31514,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31454,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31452,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31456,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31460,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        },
+        {
+          "published_block_id": 31458,
+          "code": "04.1.one_col_fix_with_title",
+          "name": "Заголовок с разделителем на светлом фоне",
+          "active": true
+        },
+        {
+          "published_block_id": 31462,
+          "code": "45.2.gallery_app_with_slider",
+          "name": "Галерея картинок с перелистыванием",
+          "active": true
+        }
+      ]
+    }
+  ]
+}
