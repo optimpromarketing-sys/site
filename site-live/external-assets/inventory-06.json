@@ -1,0 +1,143 @@
+{
+  "range": [
+    61,
+    67
+  ],
+  "status": "url_inventory_only_not_downloaded",
+  "blocks": [
+    {
+      "lid": 1842,
+      "title": "Мельцер Групп: письма клиентов превращаются в задачи с ответственными",
+      "block_id": 32618,
+      "path": "site-live/pages/1842/block-32618.html",
+      "html_sha": "a3138bd257f8d4a0c8762155b22d94703051b5f7",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/optim-case-runtime.470de13277.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/email-process-public.8599a550bb.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png"
+        ]
+      }
+    },
+    {
+      "lid": 1844,
+      "title": "НИИ ЭМ: проект, договоры и расчёты связали в Битрикс24",
+      "block_id": 32626,
+      "path": "site-live/pages/1844/block-32626.html",
+      "html_sha": "c6123166c9b2f6a3f1cbc0ff08d7047b9b220de4",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/optim-case-runtime.470de13277.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/project-stages-public.7745a5daba.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/407/407989279f083d1ae2f5df6bad174d13/f6b3ee63_7a47_445b_8e00_99c0623f1d8d_1x.png"
+        ]
+      }
+    },
+    {
+      "lid": 1846,
+      "title": "ФК «Сибирь»: документы согласуют по маршрутам в Битрикс24",
+      "block_id": 32634,
+      "path": "site-live/pages/1846/block-32634.html",
+      "html_sha": "674a89961f31ae22db32cc32fb6a8ef5a0f0ac7c",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/optim-case-runtime.470de13277.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/booking-calendar-public.4857807983.png",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/sibir-logo.9bb5e714d6.svg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png"
+        ]
+      }
+    },
+    {
+      "lid": 1848,
+      "title": "Альфа Квест: работу с клиентами перенесли из amoCRM в Битрикс24",
+      "block_id": 32642,
+      "path": "site-live/pages/1848/block-32642.html",
+      "html_sha": "63b4bad9fc09355be21bb1bfedf784cfc5d8b6be",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/optim-case-runtime.470de13277.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/messenger-channels-public.5f61ab7a11.png",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/parks-logo.649382fb3e.svg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png"
+        ]
+      }
+    },
+    {
+      "lid": 1850,
+      "title": "НИИ ЭМ: договорные документы формируются из данных CRM",
+      "block_id": 32654,
+      "path": "site-live/pages/1850/block-32654.html",
+      "html_sha": "69f1273c837553f8fba54dfcd94f261f8001549a",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/optim-case-runtime.470de13277.js"
+        ],
+        "css": [],
+        "images": [
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/407/407989279f083d1ae2f5df6bad174d13/f6b3ee63_7a47_445b_8e00_99c0623f1d8d_1x.png"
+        ]
+      }
+    },
+    {
+      "lid": 1856,
+      "title": "NG Kids: заявки четырёх филиалов собрали в одной CRM",
+      "block_id": 32920,
+      "path": "site-live/pages/1856/block-32920.html",
+      "html_sha": "b4e5609b4af5b061f408284b0fea0a9dfb02d387",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/mir-ng-kids.835b3baae1.js"
+        ],
+        "css": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/mir-ng-kids.b8e9505733.css"
+        ],
+        "images": [
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/77e/77e9840cecb83869d8f1e52fe05e508a/6a369060_d1b0_47ca_a07b_90c4c551d119_1x.png"
+        ]
+      }
+    },
+    {
+      "lid": 1858,
+      "title": "Поверители.рф: заявки мастерам и результаты выездов в одной системе",
+      "block_id": 32942,
+      "path": "site-live/pages/1858/block-32942.html",
+      "html_sha": "72be5242444f175a81c0bee2b4ab603c0380f435",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/poveriteli.runtime.835b3baae1.js"
+        ],
+        "css": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/poveriteli.style.3449c357f7.css"
+        ],
+        "images": [
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/77e/77e9840cecb83869d8f1e52fe05e508a/6a369060_d1b0_47ca_a07b_90c4c551d119_1x.png"
+        ]
+      }
+    }
+  ]
+}
