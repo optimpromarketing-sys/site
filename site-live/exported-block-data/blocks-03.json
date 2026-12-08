@@ -1,0 +1,1966 @@
+{
+  "site_id": 238,
+  "date": "2026-12-08",
+  "part": 3,
+  "total": 3,
+  "format": "bitrix24_published_full_export_block_nodes",
+  "blocks": [
+    {
+      "landing_id": 1564,
+      "page_title": "Возможности Битрикс24",
+      "published_block_id": 32744,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32742",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1566,
+      "page_title": "Политика конфиденциальности",
+      "published_block_id": 28604,
+      "code": "27.4.one_col_fix_text",
+      "access": "X",
+      "anchor": "b28602",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-text": [
+          "<p></p><p bxstyle=\"text-align: center;\"></p><p bxstyle=\"text-align: center;\"><span bxstyle=\"font-size: 1.14286rem; text-align: left;\">Политика конфиденциальности</span></p><p bxstyle=\"text-align: center;\"><span bxstyle=\"font-size: 1.14286rem; text-align: left;\">Личный кабинет партнера Оптим Про</span></p><p bxstyle=\"text-align: left;\">Дата вступления в силу: 20 июля 2026 года</p><p bxstyle=\"text-align: left;\"><span bxstyle=\"font-weight: bold;\"><br /></span></p><p bxstyle=\"text-align: left;\"><span bxstyle=\"font-weight: bold;\">1. Общие положения</span></p><p bxstyle=\"text-align: left;\"><span bxstyle=\"text-align: justify;\">Настоящая Политика конфиденциальности определяет порядок обработки и защиты информации, предоставляемой пользователями при использовании Telegram-бота «Личный кабинет партнера Оптим Про» (далее - Бот).</span></p><p bxstyle=\"text-align: justify;\"><span bxstyle=\"text-align: left;\">Используя Бот, пользователь подтверждает согласие с настоящей Политикой.</span></p><p><span bxstyle=\"font-weight: bold;\">2. Какие данные мы собираем</span></p><p><span bxstyle=\"text-align: justify;\">В зависимости от используемых функций Бота мы можем обрабатывать:</span></p><p></p><p bxstyle=\"text-align: justify;\"></p><ul><li><span bxstyle=\"text-align: left;\">имя и фамилию;</span></li><li><span bxstyle=\"text-align: left;\">Telegram ID и имя пользователя Telegram;</span></li><li><span bxstyle=\"text-align: left;\">адрес электронной почты;</span></li><li><span bxstyle=\"text-align: left;\">ИНН организации или индивидуального предпринимателя;</span></li><li><span bxstyle=\"text-align: left;\">сведения о компании;</span></li><li><span bxstyle=\"text-align: left;\">информацию о сделках, переданных через партнерскую программу;</span></li><li><span bxstyle=\"text-align: left;\">сведения о начислениях, выплатах и партнерском вознаграждении;</span></li><li><span bxstyle=\"text-align: left;\">техническую информацию, необходимую для работы Бота.</span></li></ul><p></p><span bxstyle=\"font-weight: bold;\">3. Для чего используются данные</span><p><span bxstyle=\"text-align: justify;\">Полученная информация используется исключительно для:</span></p><p></p><p></p><p></p><ul><li bxstyle=\"text-align: justify;\">регистрации партнера;</li><li bxstyle=\"text-align: justify;\">идентификации пользователя;</li><li bxstyle=\"text-align: justify;\">исполнения партнерского соглашения;</li><li bxstyle=\"text-align: justify;\">расчета и выплаты партнерского вознаграждения;</li><li bxstyle=\"text-align: justify;\">предоставления информации о сделках и статусах проектов;</li><li bxstyle=\"text-align: justify;\">связи с партнером;</li><li bxstyle=\"text-align: justify;\">улучшения работы Бота и партнерской программы;</li><li bxstyle=\"text-align: justify;\">выполнения требований законодательства.</li></ul><span bxstyle=\"font-weight: bold;\">4. Передача данных третьим лицам</span><p></p><p><span bxstyle=\"text-align: justify;\">Мы не продаем и не передаем персональные данные третьим лицам.</span></p><p bxstyle=\"text-align: justify;\">Данные могут быть переданы только:</p><p></p><p></p><ul><li bxstyle=\"text-align: justify;\">если это требуется законодательством;</li><li bxstyle=\"text-align: justify;\">если это необходимо для исполнения партнерского соглашения;</li><li bxstyle=\"text-align: justify;\">поставщикам облачной инфраструктуры и сервисов, обеспечивающих работу Бота, при соблюдении требований конфиденциальности.</li></ul><p></p><p><span bxstyle=\"font-weight: bold;\">5. Хранение и защита информации</span></p><p><span bxstyle=\"text-align: justify;\">Мы принимаем разумные организационные и технические меры для защиты информации от несанкционированного доступа, изменения, раскрытия или уничтожения.</span></p><p bxstyle=\"text-align: justify;\">Данные хранятся только в течение срока, необходимого для достижения целей обработки или исполнения требований законодательства.</p><br /><span bxstyle=\"font-weight: bold;\">6. Права пользователя</span><p></p><p><span bxstyle=\"text-align: justify;\">Пользователь вправе:</span></p><ul><li bxstyle=\"text-align: justify;\">запросить информацию об обрабатываемых данных;</li><li bxstyle=\"text-align: justify;\">запросить исправление неточных данных;</li><li bxstyle=\"text-align: justify;\">запросить удаление данных, если их хранение больше не требуется по закону или для исполнения действующих обязательств;</li><li bxstyle=\"text-align: justify;\">прекратить использование Бота в любой момент.</li></ul><span bxstyle=\"font-weight: bold;\">7. Изменение Политики</span><p></p><p><span bxstyle=\"text-align: justify;\">Мы можем время от времени обновлять настоящую Политику. Актуальная версия всегда публикуется по адресу, указанному в профиле Бота.</span><span bxstyle=\"font-weight: bold;\"><br /></span><br /><span bxstyle=\"font-weight: bold;\">8. Контакты</span></p><p><span bxstyle=\"text-align: justify;\">По вопросам обработки персональных данных и работы партнерской программы вы можете обратиться:</span><span bxstyle=\"font-weight: bold;\"><br /></span>Оптим Про<br />Email: partners@b24.pro</p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation fadeIn g-pb-1 container g-max-width-container"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-pt-30 g-pb-30"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28624,
+      "code": "repo_978",
+      "access": "X",
+      "anchor": "b28606",
+      "repo_block": {
+        "app_code": "redsign.blocks",
+        "xml_id": "redsign__blocks__content-39"
+      },
+      "nodes": {
+        ".landing-block-node-title": [
+          "Интеграция: Телемост"
+        ],
+        ".landing-block-node-text": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title g-font-size-45 g-color-white g-mt-13 g-mb-20 g-font-montserrat g-font-weight-600 g-line-height-0 g-letter-spacing-1_5 text-uppercase"
+        ],
+        "#wrapper": [
+          "landing-block redsign redsign__blocks g-bg-image g-pt-140 g-pb-80"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28626,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28608",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [
+          "«Интеграция: Телемост»"
+        ],
+        ".landing-block-node-title": [
+          "Политика конфиденциальности"
+        ],
+        ".landing-block-node-text": [
+          "Компания <span bxstyle=\"font-weight: bold;\">ООО &quot;ОПТИМ ПРО&quot;</span> (далее – Компания) уважает право каждого человека на конфиденциальность.\r\n<br />\r\n<br />Для использования некоторых служб, программ и продуктов Компании (далее — Продукты Компании) может понадобиться прохождение процедуры регистрации или предоставление персональной информации Компании. Регистрация может понадобиться для доступа к некоторым функциям программ или участия в рекламных акциях. Настоящая Политика конфиденциальности содержит пояснения, как используется такая информация. Внимательно ознакомьтесь с настоящей Политикой конфиденциальности и при необходимости задайте вопросы.\r\n<br />\r\n<br />Настоящая Политика конфиденциальности регулирует отношения между Компанией и любым физическим лицом, индивидуальным предпринимателем, юридическим лицом (далее – Пользователь) по обработке Персональной информации, включая, помимо прочего, сбор, использование, сохранение и безопасность предоставленной Пользователем и/или собранной у Пользователя информации. Действие настоящей\r\n<br />\r\n<br />Политики конфиденциальности распространяются на всю информацию, которую Компания и/или его аффилированные или иные уполномоченные лица, действующие от имени Компании, могут получить о Пользователе во время использования им любого из Продуктов Компании, в том числе программы для ЭВМ <span bxstyle=\"font-weight: bold;\">«</span>Интеграция: Телемост<span bxstyle=\"font-weight: bold;\">».\r\n</span><br />\r\n<br />Обращаем Ваше внимание: использование Продуктов Компании означает Ваше полное согласие со всеми положениями настоящей Политики конфиденциальности и указанными в них условиями обработки Вашей персональной информации. Если Вы не согласны безоговорочно принять все положения настоящей Политики конфиденциальности, Вы не имеете права использовать Продукты Компании и должны удалить все их компоненты со своего компьютера (ЭВМ). <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color"
+        ],
+        ".landing-block-node-subtitle": [
+          "landing-block-node-subtitle js-animation g-font-weight-700 g-mb-20 g-color"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-mb-20 g-border-color u-heading-v2-13-2--left"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28628,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28610",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">1. ПЕРСОНАЛЬНАЯ ИНФОРМАЦИЯ, СОБИРАЕМАЯ И ОБРАБАТЫВАЕМАЯ КОМПАНИЕЙ</span>"
+        ],
+        ".landing-block-node-text": [
+          "В рамках настоящей Политики конфиденциальности под персональной информацией понимается:\r\n<br />1.1. Информация (включая, но не ограничиваясь, персональные данные), которую Пользователь самостоятельно предоставляет Компании при осуществлении действий, направленных на регистрацию Продуктов Компании (в т.ч. активация) либо в рамках их использования (в т.ч. создание учетной записи, обращение в службу поддержки).\r\n<br />Информация предоставляется путем заполнения Пользователем соответствующих форм, при этом объем предоставления информации при заполнении необязательных полей указанных форм определяется Пользователем самостоятельно.\r\n<br />1.2. Информация, получаемая автоматически при использовании Продуктов Компании Пользователем, в т.ч. из cookies (при загрузке материалов сайтов Компании, автоматически проверяются сведения о системе Пользователя; при использовании инструментов общения Пользователем, могут быть сохранены материалы и сообщения, которые он отправлял и получал, при этом Компания оставляет за собой право проверять содержание общения Пользователя на своих сайтах).\r\n<br />1.3. Пользовательские данные – любая информация, загруженная (внесенная) Пользователем в Продукты Компании, включая, но не ограничиваясь, изображения и данные, полученные при использовании программы для ЭВМ «Интеграция: Телемост».\r\n<br />1.4. Иная информация о Пользователе, которую получает Компания исключительно в указанных в разделе 2 настоящей Политики конфиденциальности целях. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28630,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28612",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<p bxstyle=\"text-align: left;\"><span bxstyle=\"color: rgb(47, 199, 247);\"><span bxstyle=\"font-size: 1.42857rem;\">2. </span><span bxstyle=\"font-size: 1.42857rem;\">ЦЕЛИ СБОРА И ОБРАБОТКИ ПЕРСОНАЛЬНОЙ ИНФОРМАЦИИ ПОЛЬЗОВАТЕЛЕЙ</span></span></p>"
+        ],
+        ".landing-block-node-text": [
+          "Сбор, хранение и обработка указанной в разделе 1 настоящей Политики конфиденциальности информации осуществляется исключительно в следующих конкретных целях:\r\n<br />2.1. Для идентификации Пользователя при использовании Продуктов Компании;\r\n<br />2.2. Для персонализации учета посещений (в том числе с целью предоставления персонализированных услуг Пользователю) и регистрации действий Пользователя Компания использует Cookies.\r\n<br />2.3. Для осуществления взаимодействия с Пользователем в рамках заключенных с Компанией договоров или соглашений.\r\n<br />2.4. Для проведения статистических и иных исследований на основе обезличенных данных (в т.ч. для выяснения мнения Пользователей о различных продуктах и услугах, оказываемых Компанией).\r\n<br />2.5. Для предоставления пользователю функционала программы для\r\n<br />ЭВМ «Интеграция: Телемост», включая, но не ограничиваясь, распознавание данных паспорта и их последующее использование в интеграции с системой Битрикс24. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28632,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28614",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">3. УСЛОВИЯ ОБРАБОТКИ ПЕРСОНАЛЬНОЙ ИНФОРМАЦИИ ПОЛЬЗОВАТЕЛЯ И ЕЁ ПЕРЕДАЧИ ТРЕТЬИМ ЛИЦАМ </span><br />"
+        ],
+        ".landing-block-node-text": [
+          "3.1. Хранение (в том числе изменение и удаление) персональной информации Пользователей осуществляется в соответствии с функциональным назначением конкретных Продуктов Компании, технической документацией к ним, а также Лицензионным соглашением на их использование.\r\n<br />3.2. Раскрытие персональной информации третьим лицам осуществляется следующих случаях:\r\n<br />3.2.1. Пользователь заблаговременно выразил свое согласие на такое раскрытие.\r\n<br />3.2.2. Передача необходима для исполнения договора, стороной которого либо выгодоприобретателем или поручителем по которому является Пользователь, а также для заключения договора по инициативе Пользователя или договора, по которому Пользователь будет являться выгодоприобретателем или поручителем.\r\n<br />3.2.3. Передача необходима для защиты прав и законных интересов Компании или третьих лиц в случаях, когда Пользователь нарушает авторские права Компании и/или соответствующее Лицензионное соглашение.\r\n<br />3.2.4. Передача необходима для осуществления правосудия, исполнения судебного акта, акта другого органа или должностного лица, подлежащих исполнению в соответствии с законодательством РФ об исполнительном производстве либо иных предусмотренных действующим законодательством РФ случаях.\r\n<br />3.3. При обработке персональных данных пользователей Компания руководствуется Федеральным законом РФ «О персональных данных». <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28634,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28616",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">4. ОГРАНИЧЕНИЯ ОТВЕТСТВЕННОСТИ</span>"
+        ],
+        ".landing-block-node-text": [
+          "4.1. Компания не инициирует размещение персональной информации при использовании\r\n<br />Продуктов Компании, не контролирует ее достоверность и актуальность, однако\r\n<br />Компания оставляет за собой право требовать подтверждения достоверности, переданной ему информации Пользователем.\r\n<br />4.2. При размещении (предоставлении Компании) персональной информации третьих лиц Пользователь гарантирует, что получил все необходимые разрешения и согласия на указанные действия, а также гарантирует полное и безоговорочное согласие этих лиц со всеми положениями настоящей Политики конфиденциальности.\r\n<br />4.3. Компания не может сохранить конфиденциальность персональной информации Пользователя, публичный доступ к которой предоставлен самим Пользователем в силу функциональных назначений соответствующего Продукта Компании; Пользователь соглашается с тем, что при использовании таких Продуктов определённая часть его персональной информации становится доступной для неограниченного круга лиц. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28636,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28618",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">5. ЗАЩИТА ПЕРСОНАЛЬНОЙ ИНФОРМАЦИИ </span><br />"
+        ],
+        ".landing-block-node-text": [
+          "Компания принимает необходимые правовые, организационные и технические меры или обеспечивает их принятие для защиты персональной информации от неправомерного или случайного доступа к ней, уничтожения, изменения, блокирования, копирования, предоставления, распространения персональной информации, а также от иных неправомерных действий в отношении персональной информации, в том числе:\r\n<br />Использует RSA-шифрование в Продуктах Компании.\r\n<br />Предоставляет при необходимости двухэтапную аутентификацию для доступа к учетной записи.\r\n<br />Осуществляет защиту авторизованных сессий.\r\n<br />Постоянно совершенствует способы сбора, хранения и обработки данных.\r\n<br />Применяет современные методы защиты от несанкционированного доступа к персональным данным, включая, но не ограничиваясь, использование брандмауэров, систем обнаружения вторжений и других мер безопасности. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28638,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28620",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">6. ЗАКЛЮЧИТЕЛЬНЫЕ ПОЛОЖЕНИЯ</span><br />"
+        ],
+        ".landing-block-node-text": [
+          "Настоящая Политика конфиденциальности может быть изменена Компанией в одностороннем порядке путем размещения ее новой редакции в сети Интернет. <a class=\"g-bg-transparent\" href=\"https://genie.bitrix24.ru/sites/site/238/view/1366/\" target=\"_blank\"> https://genie.bitrix24.ru/sites/site/238/view/1366/ </a><p>В случае расхождения Политики конфиденциальности с положениями Лицензионного соглашения с Пользователем, преимущественную силу имеет Лицензионное соглашение. <br /></p>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1568,
+      "page_title": "Политика конфиденциальности копия",
+      "published_block_id": 28640,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28622",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">7.  КОНТАКТНАЯ ИНФОРМАЦИЯ ЛИЦЕНЗИАРА</span><br />"
+        ],
+        ".landing-block-node-text": [
+          "<span bxstyle=\"font-weight: bold;\">ООО &quot;ОПТИМ ПРО&quot;\r\n</span><br /><span bxstyle=\"font-weight: bold;\">E-mail:</span> <a href=\"https://www.google.com/url?sa=E&amp;q=mailto%3Asupport%40b24.pro\" target=\"_self\">support@b24.pro</a><br /><span bxstyle=\"font-weight: bold;\">Телеграм:</span> @OptimProBot"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28660,
+      "code": "repo_978",
+      "access": "X",
+      "anchor": "b28642",
+      "repo_block": {
+        "app_code": "redsign.blocks",
+        "xml_id": "redsign__blocks__content-39"
+      },
+      "nodes": {
+        ".landing-block-node-title": [
+          "Интеграция: Телемост"
+        ],
+        ".landing-block-node-text": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title g-font-size-45 g-color-white g-mt-13 g-mb-20 g-font-montserrat g-font-weight-600 g-line-height-0 g-letter-spacing-1_5 text-uppercase"
+        ],
+        "#wrapper": [
+          "landing-block redsign redsign__blocks g-bg-image g-pt-140 g-pb-80"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28662,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28644",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [
+          "«Интеграция: Телемост»"
+        ],
+        ".landing-block-node-title": [
+          "ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕНА ИСПОЛЬЗОВАНИЕ ПРОГРАММЫ ДЛЯ ЭВМ"
+        ],
+        ".landing-block-node-text": [
+          "Уважаемый Пользователь! Перед началом установки, копирования либо иного использования ПО внимательно ознакомьтесь с условиями настоящего Соглашения, являющегося стандартной формой договора присоединения и заключаемого в письменной или иной форме, предусмотренной действующим законодательством Российской Федерации. Если вы не согласны с условиями настоящего Соглашения, вы не можете использовать ПО. Установка, запуск или иное начало использования ПО означает Ваше полное согласие со всеми условиями настоящего Соглашения и его надлежащее заключение в порядке, предусмотренном в пункте 3 статьи 1286 Гражданского Кодекса Российской Федерации. Настоящее Соглашение является юридически обязательным соглашением, если Вы не согласны принять на себя его условия, Вы не имеете права устанавливать ПО и должны удалить все его компоненты со своего портала Битрикс24.\r\n<br />\r\n<br />Настоящее Лицензионное соглашение (далее – Соглашение) заключается между <span bxstyle=\"font-weight: bold;\">ООО &quot;ОПТИМ ПРО&quot; </span>(далее – Лицензиар) и Пользователем (любым физическим лицом, индивидуальным предпринимателем, юридическим лицом (далее – Пользователь) Программы для ЭВМ <span bxstyle=\"font-weight: bold;\">«</span>Интеграция: Телемост<span bxstyle=\"font-weight: bold;\">» (далее – ПО)</span>.\r\n<br />\r\n<br /><span bxstyle=\"font-weight: bold;\">Основные термины настоящего Соглашения:\r\n</span><br /><ul><li><span bxstyle=\"font-weight: bold;\"> ПО </span>– программа для ЭВМ «Интеграция: Телемост» (как в целом, так и ее компоненты), исключительные имущественные права на которую на территории, определенной в п. 1.4. Соглашения, принадлежат Лицензиару;\r\n</li><li><span bxstyle=\"font-weight: bold;\"> Демо-версия ПО</span> – версия ПО «Интеграция: Телемост», в которой установлено ограничение по сроку ее использования и которая предназначена исключительно для самостоятельного ознакомления Пользователем с функциональными возможностями ПО на условиях настоящего Соглашения и не предназначена для продажи или иного отчуждения третьим лицам.</li></ul>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color"
+        ],
+        ".landing-block-node-subtitle": [
+          "landing-block-node-subtitle js-animation g-font-weight-700 g-mb-20 g-color"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-mb-20 g-border-color u-heading-v2-13-2--left"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28664,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28646",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">1. ПРЕДМЕТ СОГЛАШЕНИЯ</span>"
+        ],
+        ".landing-block-node-text": [
+          "1.1. В порядке и на условиях, предусмотренных настоящим Соглашением, Лицензиар предоставляет Пользователю право использования ПО (простая неисключительная лицензия), реализуемое путем установки (инсталляции) и запуска Пользователем ПО в соответствии с его технической документацией и условиями настоящего Соглашения.\r\n<br />1.2. Все положения настоящего Соглашения распространяются как на ПО в целом, так и на его отдельные компоненты. ПО лицензируется как единая программа для ЭВМ, его компоненты не могут быть разделены и использоваться на разных порталах Битрикс24.\r\n<br />1.3. Настоящее Соглашение заключается до или непосредственно в момент начала использования ПО и действует на протяжении всего срока действия исключительного права Лицензиара на ПО, при условии надлежащего выполнения Пользователем условий настоящего Соглашения.\r\n<br />1.4. Лицензиар предоставляет Пользователю право использования ПО на территории следующих стран: Российская Федерация, Украина, Республика Беларусь, Республика Казахстан, Киргизская Республика, Республика Узбекистан, Туркменистан, Республика\r\n<br />Таджикистан, Литовская Республика, Латвийская Республика, Эстонская Республика, Республика Молдова, Грузия, Республика Армения, Республика Азербайджан на условиях и в порядке, предусмотренных действующим законодательством Российской Федерации и настоящим Соглашением. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28666,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28648",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">2. АВТОРСКИЕ ПРАВА</span>"
+        ],
+        ".landing-block-node-text": [
+          "2.1. ПО является результатом интеллектуальной деятельности и объектом авторских прав как программа для ЭВМ, которые регулируются и защищены законодательством Российской Федерации об интеллектуальной собственности и нормами международного права.\r\n<br />2.2. ПО содержит коммерческую тайну и иную конфиденциальную информацию, принадлежащую Лицензиару. Любое использование ПО в нарушение условий настоящего Соглашения рассматривается как нарушение прав Лицензиара и является достаточным основанием для лишения Пользователя предоставленных по настоящему Соглашению прав.\r\n<br />2.3. Лицензиар гарантирует, что обладает всеми правами использования ПО, включая документацию к ней, необходимыми для предоставления Пользователю прав на использование ПО по настоящему Соглашению.\r\n<br />2.4. В случае нарушения авторских прав предусматривается ответственность в соответствии с действующим законодательством Российской Федерации. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28668,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28650",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">3. УСЛОВИЯ ИСПОЛЬЗОВАНИЯ ПО И ОГРАНИЧЕНИЯ</span>"
+        ],
+        ".landing-block-node-text": [
+          "3.1. Настоящее Соглашение предоставляет право установки (инсталляции), запуска и использования законно приобретенной одной копии ПО в рамках его функциональных возможностей на одном портале Битрикс24.\r\n<br />3.2. Пользователь имеет право, уведомив Лицензиара, однократно уступить (передать) свои права и обязанности по настоящему Соглашению другому Пользователю в полном объеме, кроме предусмотренного в настоящем пункте Соглашения права последующей уступки (передачи) прав по настоящему Соглашению другим Пользователям, что ограничивает возможность повторной передачи прав по настоящему Соглашению. Указанная уступка (передача) прав и обязанностей осуществляется при условии полного и безоговорочного согласия нового пользователя со всеми положениями и условиями настоящего Соглашения. Передавая права использования ПО, Пользователь обязуется полностью уничтожить все копии ПО, установленные на компьютерах Пользователя, включая резервные копии. Пользователь обязан предоставить полные данные нового Пользователя для перерегистрации на него прав использования ПО в соответствии с настоящим Соглашением.\r\n<br />Уступка (передача) прав по настоящему Соглашению не может быть осуществлена (i) косвенно или через какое-либо третье лицо, а также (ii) в случае использования Пользователем Демо-версии ПО, в отношении которой устанавливается полный запрет отчуждения первоначальным Пользователем.\r\n<br />3.3. Пользователь вправе изменять, добавлять или удалять любые файлы приобретенного ПО только в случаях, предусмотренных Законодательством Российской Федерации об авторском праве.\r\n<br />3.4. Запрещается удалять любую информацию об авторских правах.\r\n<br />3.5. Запрещается любое использование ПО, противоречащее действующему законодательству Российской Федерации. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28670,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28652",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">4. ОТВЕТСТВЕННОСТЬ СТОРОН</span>"
+        ],
+        ".landing-block-node-text": [
+          "4.1. За нарушение условий настоящего Соглашения наступает ответственность, предусмотренная законодательством Российской Федерации.\r\n<br />4.2. Лицензиар не несет ответственности перед Пользователем за любой ущерб, любую потерю прибыли, информации или сбережений, связанных с использованием или с невозможностью использования ПО, даже в случае предварительного уведомления со стороны Пользователя о возможности такого ущерба, или по любому иску третьей стороны. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28672,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28654",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">5. ОГРАНИЧЕННАЯ ГАРАНТИЯ </span><br />"
+        ],
+        ".landing-block-node-text": [
+          "5.1. Лицензиар предоставляет Пользователю право получения Технической поддержки консультирования Пользователя по вопросам, связанным с функциональностью ПО, особенностями установки и эксплуатации на стандартных конфигурациях поддерживаемых (популярных) операционных, почтовых и иных систем на условиях и в течение всего срока действия настоящего Соглашения, а также в соответствии с действующим законодательством Российской Федерации без выплаты дополнительного вознаграждения.\r\n<br />5.2. Все обновления ПО являются ее неотъемлемой частью и используются исключительно вместе с ПО как единая программа для ЭВМ в порядке, предусмотренном в настоящем Соглашении, если иные условия использования таких обновлений не будут предусмотрены в отдельном лицензионном договоре.\r\n<br />5.3. Если при использовании ПО будут обнаружены ошибки, Лицензиар обязуется исправить их в максимально короткие сроки и выпустить новую, исправленную версию ПО. Стороны соглашаются, что точное определение срока устранения ошибки не может быть установлено, так как ПО тесно взаимодействует с другими программами для ЭВМ сторонних разработчиков, операционной системой и аппаратными ресурсами компьютера Пользователя, и работоспособность и время устранения проблем в полной мере не зависят только от Лицензиара.\r\n<br />5.4. В случае несоблюдения любого из пунктов раздела 3 настоящего Соглашения,\r\n<br />Пользователь автоматически теряет право на получение обновлений (новых версий) ПО. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28674,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28656",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">6. ДЕЙСТВИЕ, ИЗМЕНЕНИЕ И РАСТОРЖЕНИЕ СОГЛАШЕНИЯ</span><br />"
+        ],
+        ".landing-block-node-text": [
+          "6.1. Настоящее Соглашение заключено и подлежит толкованию в соответствии с законодательством Российской Федерации.\r\n<br />6.2. В случае нарушения Пользователем условий настоящего Соглашения по использованию ПО Лицензиар имеет право в одностороннем порядке расторгнуть настоящее Соглашение, уведомив об этом Пользователя.\r\n<br />6.3. При расторжении настоящего Соглашения Пользователь обязан прекратить использование ПО полностью и уничтожить все копии ПО, установленные на своем портале Битрикс24, включая резервные копии и все компоненты ПО.\r\n<br />6.4. Пользователь вправе расторгнуть настоящее Соглашение в любое время, полностью удалив ПО.\r\n<br />6.5. В случае если компетентный суд признает какие-либо положения настоящего Соглашения недействительными, Соглашение продолжает действовать в остальной части.\r\n<br />6.6. Настоящее Соглашение также распространяется на все обновления (новые версии) ПО, предоставляемые Пользователю в течение срока его действия, если только при обновлении ПО Пользователю не будет предложено ознакомиться и принять отдельный лицензионный договор или дополнения к настоящему Соглашению. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1570,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28676,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28658",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">7.  КОНТАКТНАЯ ИНФОРМАЦИЯ ЛИЦЕНЗИАРА</span><br />"
+        ],
+        ".landing-block-node-text": [
+          "<span bxstyle=\"font-weight: bold;\">ООО &quot;ОПТИМ ПРО&quot;\r\n</span><br /><span bxstyle=\"font-weight: bold;\">E-mail:</span> <a href=\"https://www.google.com/url?sa=E&amp;q=mailto%3Asupport%40b24.pro\" target=\"_self\">support@b24.pro</a><br /><span bxstyle=\"font-weight: bold;\">Телеграм:</span> @OptimProBot"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1590,
+      "page_title": "21 смарт-процесс",
+      "published_block_id": 32712,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32710",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1604,
+      "page_title": "Оптим про",
+      "published_block_id": 32730,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32728",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "landing-block g-pt-0 g-pb-0 g-pl-0 g-pr-0"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1612,
+      "page_title": "Контакт центр",
+      "published_block_id": 29064,
+      "code": "html",
+      "access": "X",
+      "anchor": "b29062",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1612,
+      "page_title": "Контакт центр",
+      "published_block_id": 32830,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32804",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1612"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1612,
+      "page_title": "Контакт центр",
+      "published_block_id": 32828,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32760",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1796,
+      "page_title": "Header",
+      "published_block_id": 31470,
+      "code": "html",
+      "access": "X",
+      "anchor": "b31464",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1798,
+      "page_title": "Footer",
+      "published_block_id": 31474,
+      "code": "html",
+      "access": "X",
+      "anchor": "b31466",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1828,
+      "page_title": "СК «Богатырь»: продажи, документы и работа бригад в Битрикс24",
+      "published_block_id": 32664,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32662",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1830,
+      "page_title": "ИП Авдонин: кандидаты и коммуникации в одной CRM",
+      "published_block_id": 32668,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32666",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1832,
+      "page_title": "ИП Катаев: управление строительными проектами по сценарию",
+      "published_block_id": 32672,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32670",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1834,
+      "page_title": "Альфа Квест: сбор обратной связи в Битрикс24",
+      "published_block_id": 32676,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32674",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1836,
+      "page_title": "Альфа Квест: поломки и отчёты по паркам в одной системе",
+      "published_block_id": 32680,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32678",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1838,
+      "page_title": "Бест Импортейд Карс: автомобили и сделки — в одном Битрикс24",
+      "published_block_id": 32602,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32598",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1838,
+      "page_title": "Бест Импортейд Карс: автомобили и сделки — в одном Битрикс24",
+      "published_block_id": 32684,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32682",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1840,
+      "page_title": "Альфа Квест: руководитель анализирует продажи в одном BI-отчёте",
+      "published_block_id": 32688,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32686",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1842,
+      "page_title": "Мельцер Групп: письма клиентов превращаются в задачи с ответственными",
+      "published_block_id": 32692,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32690",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1844,
+      "page_title": "НИИ ЭМ: проект, договоры и расчёты связали в Битрикс24",
+      "published_block_id": 32696,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32694",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1846,
+      "page_title": "ФК «Сибирь»: документы согласуют по маршрутам в Битрикс24",
+      "published_block_id": 32700,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32698",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1848,
+      "page_title": "Альфа Квест: работу с клиентами перенесли из amoCRM в Битрикс24",
+      "published_block_id": 32704,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32702",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1850,
+      "page_title": "НИИ ЭМ: договорные документы формируются из данных CRM",
+      "published_block_id": 32708,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32706",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1860,
+      "page_title": "Согласие на обработку персональных данных",
+      "published_block_id": 33046,
+      "code": "html",
+      "access": "X",
+      "anchor": "b33044",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": {
+          "style": [
+            {
+              "background-color": "#0b1220",
+              "color": "#e3edf8",
+              "padding": "64px 20px",
+              "font-family": "inherit"
+            }
+          ]
+        }
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1862,
+      "page_title": "Пост копия",
+      "published_block_id": 33056,
+      "code": "32.2.2.img_one_big_full__contain",
+      "access": "X",
+      "anchor": "b33048",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-img": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAyIiBoZWlnaHQ9IjExMjIiPjxyZWN0IGlkPSJiYWNrZ3JvdW5kcmVjdCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgeD0iMCIgeT0iMCIgZmlsbD0iI2RkZCIgZmlsbC1vcGFjaXR5PSIuNyIgc3Ryb2tlPSJub25lIi8+PC9zdmc+",
+            "src2x": "",
+            "id": "1577096",
+            "id2x": null,
+            "alt": "",
+            "isLazy": "Y",
+            "lazyOrigSrc": "https://cdn-ru.bitrix24.ru/b1445091/landing/d2d/d2d1a71b60d5ea011a03f7331a42b19c/94a77c74_e62d_4348_bc9c_c10b72e9133d_1x.png",
+            "url": "{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-img": [
+          "landing-block-node-img img-fluid js-animation zoomIn"
+        ],
+        "#wrapper": [
+          "landing-block g-pt-0 g-pb-0 text-center g-bg"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1862,
+      "page_title": "Пост копия",
+      "published_block_id": 33058,
+      "code": "04.1.one_col_fix_with_title",
+      "access": "X",
+      "anchor": "b33050",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [
+          "Блог"
+        ],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(0, 5, 3);\">Внедрение Битрикс24 в среднем и крупном бизнесе: этапы, роли и контроль результата</span>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-subtitle": [
+          "landing-block-node-subtitle js-animation g-font-weight-700 g-letter-spacing-1 g-mb-20 g-color"
+        ],
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn h1 u-heading-v2__title g-line-height-1_3 g-font-weight-700 g-mb-minus-10 g-color g-font-size-24"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation container g-max-width-container text-uppercase u-heading-v2-4--bottom text-left g-border-color"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-pt-30 g-pb-30"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1862,
+      "page_title": "Пост копия",
+      "published_block_id": 33060,
+      "code": "27.4.one_col_fix_text",
+      "access": "X",
+      "anchor": "b33052",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-text": [
+          "<p>Это не жалоба. Это норма в большинстве компаний.\r\n<br />Человек выходит на работу. Садится за стол. И ждёт — почту, доступ к файлам, вход в рабочие системы. 3–7 дней в среднем уходит на то, чтобы просто начать работать. Зарплата идёт. Толку — ноль.\r\n<br />\r\n<br />Проблема не в IT-отделе и не в HR. Проблема в том, что между «мы берём человека» и «ИТ, настройте доступы» — нет ни одного автоматического шага.\r\n<br />Кто-то должен вспомнить. Написать. Поставить задачу вручную.\r\n<br />Иногда вспоминают на третий день. Иногда — после того как новый сотрудник сам начинает спрашивать.\r\n<br />\r\n<br />Это не хаос. Это отсутствие процесса.\r\n<br />Когда в компании выстроен нормальный порядок найма — задача на настройку доступов уходит в IT автоматически в момент подтверждения выхода. Без напоминалок, без потерянных писем, без «ой, забыли».\r\n<br />Один раз прописываешь сценарий — и дальше он работает сам.<br /></p>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation fadeIn g-pb-1 container g-max-width-container g-font-size-18"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-pt-30 g-pb-30"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1862,
+      "page_title": "Пост копия",
+      "published_block_id": 33062,
+      "code": "15.3.social_circles_black_white",
+      "access": "X",
+      "anchor": "b33054",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-list-link": [
+          {
+            "href": "https://youtube.com/",
+            "target": "_blank",
+            "attrs": {
+              "data-embed": null,
+              "data-url": null
+            },
+            "text": "\r\n\t\t\t\t<i class=\"landing-block-node-list-icon fa fa-youtube\" data-pseudo-url=\"{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}\"></i>\r\n\t\t\t"
+          },
+          {
+            "href": "https://vk.ru/",
+            "target": "_blank",
+            "attrs": {
+              "data-embed": null,
+              "data-url": null
+            },
+            "text": "\n\t\t\t\t<i class=\"landing-block-node-list-icon fa fa-vk\" data-pseudo-url=\"{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}\"></i>\n\t\t\t"
+          },
+          {
+            "href": "https://telegram.org/",
+            "target": "_blank",
+            "attrs": {
+              "data-embed": null,
+              "data-url": null
+            },
+            "text": "\n\t\t\t\t<i class=\"landing-block-node-list-icon fa fa-telegram\" data-pseudo-url=\"{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}\"></i>\n\t\t\t"
+          }
+        ],
+        ".landing-block-node-list-icon": [
+          {
+            "classList": [
+              "landing-block-node-list-icon fa fa-youtube"
+            ],
+            "data-pseudo-url": "{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}"
+          },
+          {
+            "classList": [
+              "landing-block-node-list-icon fa fa-vk"
+            ],
+            "data-pseudo-url": "{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}"
+          },
+          {
+            "classList": [
+              "landing-block-node-list-icon fa fa-telegram"
+            ],
+            "data-pseudo-url": "{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}"
+          }
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {
+        ".landing-block-node-list-item": {
+          "source": [
+            {
+              "value": "youtube",
+              "type": "preset"
+            },
+            {
+              "value": "vk",
+              "type": "preset"
+            },
+            {
+              "value": "telegram",
+              "type": "preset"
+            }
+          ]
+        }
+      },
+      "menu": {},
+      "style": {
+        ".landing-block-node-list": [
+          "landing-block-node-list row no-gutters list-inline g-mb-0 justify-content-center"
+        ],
+        ".landing-block-node-icon": [
+          "landing-block-node-icon landing-block-node-list-link d-block u-icon-v3 u-icon-size--sm g-rounded-50x g-bg-gray-light-v1--hover text-center g-bg g-color",
+          "landing-block-node-icon landing-block-node-list-link d-block u-icon-v3 u-icon-size--sm g-rounded-50x g-bg-gray-light-v1--hover text-center g-color g-bg",
+          "landing-block-node-icon landing-block-node-list-link d-block u-icon-v3 u-icon-size--sm g-rounded-50x g-bg-gray-light-v1--hover text-center g-color g-bg"
+        ],
+        "#wrapper": [
+          "landing-block u-block-border-none g-bg g-pb-20 g-pt-20"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1864,
+      "page_title": "Пост копия",
+      "published_block_id": 33072,
+      "code": "32.2.2.img_one_big_full__contain",
+      "access": "X",
+      "anchor": "b33064",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-img": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiPjxyZWN0IGlkPSJiYWNrZ3JvdW5kcmVjdCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgeD0iMCIgeT0iMCIgZmlsbD0iI2RkZCIgZmlsbC1vcGFjaXR5PSIuNyIgc3Ryb2tlPSJub25lIi8+PC9zdmc+",
+            "src2x": "",
+            "id": "1717764",
+            "id2x": null,
+            "alt": "Роли сотрудников и права доступа в Битрикс24",
+            "isLazy": "Y",
+            "lazyOrigSrc": "https://cdn-ru.bitrix24.ru/b1445091/landing/cbd/cbd02f44975f663e940304e3efff51fa/content_6ee1dde042.png"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-img": [
+          "landing-block-node-img img-fluid js-animation zoomIn"
+        ],
+        "#wrapper": [
+          "landing-block g-pt-0 g-pb-0 text-center g-bg"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1864,
+      "page_title": "Пост копия",
+      "published_block_id": 33074,
+      "code": "04.1.one_col_fix_with_title",
+      "access": "X",
+      "anchor": "b33066",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "landing-block"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1864,
+      "page_title": "Пост копия",
+      "published_block_id": 33076,
+      "code": "27.4.one_col_fix_text",
+      "access": "X",
+      "anchor": "b33068",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-text": [
+          "<p bxstyle=\"margin:0 0 22px\"><strong>Обновлено: 2026-12-08</strong></p>\n<p bxstyle=\"margin:0 0 22px\">Права доступа в Битрикс24 отвечают на простой вопрос: кто может видеть, менять и согласовывать данные. Если роли не описаны, сотрудники получают лишний доступ «на всякий случай», а руководитель не понимает, кто отвечает за настройки. Если описаны слишком жёстко — работа останавливается на каждом исключении.</p>\n<p bxstyle=\"margin:0 0 22px\">Эта статья поможет настроить права доступа в Битрикс24 для HR, руководителей и сотрудников без хаоса в личных сообщениях. Разберём принцип ролей, порядок настройки и проверку результата. Материал особенно полезен компаниям, где в одном портале работают несколько отделов и есть персональные данные сотрудников или клиентов.</p>\n<p bxstyle=\"margin:0 0 22px\"><strong class=\"op-case-brief__title\">Коротко</strong> <p>Не начинайте с галочек в настройках. Сначала составьте матрицу: какая роль работает с каким объектом и какие действия ей действительно нужны. Затем настройте права на тестовой группе, проверьте реальный сценарий и только после этого распространите правила на остальных пользователей.</p></p>\n<p bxstyle=\"margin:0 0 22px\"><span class=\"op-case-compare__mark\">Было</span> <p>Доступы выдаются по просьбе в чате. HR видит лишние данные CRM, руководитель отдела не может согласовать заявку, а после смены должности старые права остаются.</p></p>\n<p bxstyle=\"margin:0 0 22px\"><span class=\"op-case-compare__mark\">Стало</span> <p>Роли привязаны к задачам: сотрудник видит нужные ему записи, руководитель — данные своей команды, а администратор может проверить и изменить правила в одном месте.</p></p>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\" id=\"zachem\">Зачем настраивать права доступа в Битрикс24</h2>\n<p bxstyle=\"margin:0 0 22px\">Права доступа — это не техническая формальность. Они определяют, какие рабочие действия возможны в портале: открыть карточку сотрудника, изменить этап процесса, увидеть документы, назначить задачу или запустить автоматизацию.</p>\n<p bxstyle=\"margin:0 0 22px\">В небольшой команде проблему иногда маскируют правами администратора «для тех, кому надо». По мере роста компании это перестаёт работать: один неверный доступ затрагивает персональные данные, процессы отдела и качество данных в CRM. Официальная документация Битрикс24 рекомендует разделять доступы по ролям и уровням данных, а не выдавать их всем пользователям одинаково.</p>\n<p bxstyle=\"margin:0 0 22px\">Практический эффект даёт не максимальное ограничение, а предсказуемость:</p>\n<ul bxstyle=\"padding-left:24px\"><li bxstyle=\"margin:10px 0\">HR работает с карточками сотрудников и кадровыми процессами, но не получает доступ ко всей CRM;</li><li bxstyle=\"margin:10px 0\">руководитель видит заявки и задачи своей команды, а не данные всех подразделений;</li><li bxstyle=\"margin:10px 0\">исполнитель получает только те действия, которые нужны на его этапе;</li><li bxstyle=\"margin:10px 0\">администратор не вручную вспоминает исключения, а поддерживает понятные правила.</li></ul>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\" id=\"princip\">Принцип минимально необходимого доступа</h2>\n<p bxstyle=\"margin:0 0 22px\">Базовое правило звучит так: у человека должен быть доступ только к данным и действиям, без которых он не выполнит свою рабочую роль. Это не означает, что нужно дробить права до одного пользователя. Наоборот, устойчивее работает несколько понятных ролей с одинаковыми правилами внутри каждой.</p>\n<p bxstyle=\"margin:0 0 22px\">Перед настройкой ответьте на три вопроса для каждого раздела портала:</p>\n<p bxstyle=\"margin:0 0 22px\">1. Какие данные в нём хранятся: общие рабочие, коммерческие, персональные или служебные? 2. Кто должен их читать, создавать, редактировать и удалять? 3. Когда доступ должен появляться и когда его нужно пересматривать?</p>\n<p bxstyle=\"margin:0 0 22px\">Например, менеджер по персоналу может создать карточку кандидата и вести оформление. Руководитель подразделения — согласовать заявку на подбор и увидеть кандидатов своей команды. Сотрудник — получить задачи по адаптации, но не просматривать данные других кандидатов.</p>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\" id=\"roli\">Какие роли нужны компании</h2>\n<p bxstyle=\"margin:0 0 22px\">Набор ролей зависит от процессов, но для среднего бизнеса часто достаточно начать с пяти групп. Не обязательно создавать их все в первый день: важнее, чтобы у каждой была понятная зона ответственности.</p>\n<p bxstyle=\"margin:0 0 22px\"><thead><tr><th>Роль</th><th>Что настраивают</th><th>Что видит пользователь</th></tr></thead></p>\n<p bxstyle=\"margin:0 0 22px\"><tr><td>Администратор портала</td><td>Роли, интеграции, общие правила</td><td>Настройки и технические разделы в пределах полномочий</td></tr> <tr><td>HR-специалист</td><td>Карточки кандидатов, оформление, адаптация</td><td>Свои и разрешённые HR-процессы</td></tr> <tr><td>Руководитель отдела</td><td>Согласование заявок, контроль команды</td><td>Данные своего подразделения и назначенные ему процессы</td></tr> <tr><td>Сотрудник</td><td>Задачи, заявки, обучение</td><td>Свои задачи, документы и разрешённые рабочие пространства</td></tr> <tr><td>Аудитор или служба безопасности</td><td>Проверка настроек по регламенту</td><td>Только необходимые для проверки сведения</td></tr></p>\n<p bxstyle=\"margin:0 0 22px\">Не смешивайте роль и конкретного человека. Если руководитель меняется, новый сотрудник получает готовую роль, а не набор прав, собранный вручную из старых исключений.</p>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\" id=\"poryadok\">Как настроить права доступа: рабочий порядок</h2>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">1. Опишите один процесс</h3>\n<p bxstyle=\"margin:0 0 22px\">Начните с процесса, где ошибка заметна и важна: оформление нового сотрудника, доступ к CRM или согласование договора. Зафиксируйте этапы и участников. Для HR-сценариев Битрикс24 поддерживает работу с цифровыми рабочими местами, стадиями процесса и правами на них.</p>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">2. Соберите матрицу доступа</h3>\n<p bxstyle=\"margin:0 0 22px\">В строках укажите роли, в столбцах — разделы или объекты: заявки, карточки, документы, задачи, отчёты. На пересечении напишите действие: «нет доступа», «просмотр», «создание», «изменение», «согласование». Матрица нужна не для отчёта, а чтобы команда могла проверить каждую настройку.</p>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">3. Настройте доступы ролями</h3>\n<p bxstyle=\"margin:0 0 22px\">Создавайте роли по функции, а не по фамилии. В разделе HR можно ограничить работу, например, только своими записями, записями отдела или всеми записями раздела. Такой подход сохраняет конфиденциальность и не ломает работу при кадровых изменениях.</p>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">4. Протестируйте на реальном сценарии</h3>\n<p bxstyle=\"margin:0 0 22px\">Выберите по одному представителю каждой роли и пройдите путь целиком. HR создаёт заявку, руководитель согласовывает, сотрудник получает задачу, администратор проверяет журнал и настройки. Важно проверять не только то, что лишнее закрыто, но и что обязательные действия доступны без обращения в поддержку.</p>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">5. Зафиксируйте владельца правил</h3>\n<p bxstyle=\"margin:0 0 22px\">У каждого процесса должен быть бизнес-владелец: HR-директор — для кадрового процесса, руководитель продаж — для CRM, ИТ — для технической части. Администратор реализует правило, но не должен в одиночку решать, кому нужны данные.</p>\n<p bxstyle=\"margin:0 0 22px\"><article><strong>01 — Описать процесс</strong><p>Ответственный: владелец процесса. Критерий: понятны участники, этапы и данные.</p></article> <article><strong>02 — Согласовать роли</strong><p>Ответственные: бизнес и ИТ. Критерий: есть матрица доступа без спорных исключений.</p></article> <article><strong>03 — Настроить и проверить</strong><p>Ответственный: администратор. Критерий: тестовые пользователи проходят сценарий от начала до конца.</p></article> <article><strong>04 — Пересматривать правила</strong><p>Ответственный: владелец процесса. Критерий: доступы проверяются при смене роли и по регламенту.</p></article></p>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\" id=\"matrica\">Пример матрицы доступа для HR-процесса</h2>\n<p bxstyle=\"margin:0 0 22px\">Ниже — минимальный пример. Он не заменяет правила конкретной компании, но помогает начать обсуждение с действий, а не с абстрактных «полных» и «ограниченных» прав.</p>\n<p bxstyle=\"margin:0 0 22px\">Сценарий адаптации можно дополнить шаблонными задачами: подготовить рабочее место, создать корпоративную почту, выдать доступы, добавить в рабочую группу. В официальных материалах Битрикс24 такие задачи названы типовой частью онбординга. Подробный пример процесса для нового сотрудника можно связать с <a href=\"https://b24.pro/blog/vnedrenie-bitriks24-v-srednem-i-krupnom-biznese/\" bxstyle=\"color:#2fc7f7\">материалом об адаптации и доступах</a>.</p>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\" id=\"audit\">Как проводить аудит доступов</h2>\n<p bxstyle=\"margin:0 0 22px\">Аудит не нужно превращать в разовый большой проект. Практичнее проверять доступы в трёх случаях: при запуске процесса, при смене должности или отдела и по регулярному внутреннему регламенту.</p>\n<p bxstyle=\"margin:0 0 22px\">Для каждой проверки задайте четыре вопроса:</p>\n<ul bxstyle=\"padding-left:24px\"><li bxstyle=\"margin:10px 0\">есть ли у пользователя доступ к данным, которые больше не нужны для его текущей роли;</li><li bxstyle=\"margin:10px 0\">может ли он выполнить обязательное действие без ручного обхода ограничений;</li><li bxstyle=\"margin:10px 0\">совпадают ли реальные права с матрицей доступа;</li><li bxstyle=\"margin:10px 0\">понятно ли, к кому обращаться, если процесс или роль меняются.</li></ul>\n<p bxstyle=\"margin:0 0 22px\">Не фиксируйте в статье или в настройках обещания вроде «полной безопасности». Корректнее говорить о контролируемом процессе: права разделены по ролям, исключения видны, а изменения проходят через владельца процесса и администратора.</p>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\">Что настроить после прав доступа</h2>\n<p bxstyle=\"margin:0 0 22px\">Когда роли заработали, следующий шаг — связать их с процессами: заявками, согласованиями, задачами и напоминаниями. Это уменьшает число ручных просьб «дайте доступ» и делает статус видимым для всех участников. Подходящие инструменты можно подобрать в <a href=\"https://b24.pro/instrumenty/All/\" bxstyle=\"color:#2fc7f7\">разделе решений Битрикс24</a>, а затем проверить их на одном пилотном процессе.</p>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\" id=\"faq\">Частые вопросы</h2>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">Как часто пересматривать права доступа в Битрикс24?</h3>\n<p bxstyle=\"margin:0 0 22px\">Минимум — при смене должности, отдела или зоны ответственности. Дополнительно полезно закрепить периодическую проверку в регламенте компании.</p>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">Можно ли выдавать права отдельно каждому сотруднику?</h3>\n<p bxstyle=\"margin:0 0 22px\">Технически можно, но это быстро превращается в набор исключений. Для повторяющихся задач лучше использовать роли, а персональные права оставлять только для обоснованных редких случаев.</p>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">Кто должен решать, какие права нужны сотруднику?</h3>\n<p bxstyle=\"margin:0 0 22px\">Бизнес-владелец процесса определяет необходимость доступа, а администратор реализует правило в системе. Такое разделение помогает не смешивать ответственность за процесс и техническую настройку.</p>\n<h3 bxstyle=\"color:#fff;font-size:23px;margin:32px 0 12px\">Что делать, если сотруднику не хватает доступа?</h3>\n<p bxstyle=\"margin:0 0 22px\">Проверить, к какой роли он относится и соответствует ли запрос утверждённой матрице. Если процесс изменился, сначала обновить правило и только затем выдавать исключение.</p>\n<p bxstyle=\"margin:0 0 22px\"><p><strong>Нужно разобрать доступы и процессы в вашем портале?</strong> Оптим Про поможет собрать матрицу ролей, проверить сценарий на пилоте и настроить правила так, чтобы команда могла работать без ручных обходов.</p></p>\n<h2 bxstyle=\"color:#fff;font-size:30px;margin:54px 0 18px\">Источники</h2>\n<ul bxstyle=\"padding-left:24px\"><li bxstyle=\"margin:10px 0\"><a href=\"https://helpdesk.bitrix24.ru/open/24354470/\" bxstyle=\"color:#2fc7f7\">Битрикс24: автоматизация HR-процессов и оформление сотрудника</a></li><li bxstyle=\"margin:10px 0\"><a href=\"https://helpdesk.bitrix24.ru/open/29398208/\" bxstyle=\"color:#2fc7f7\">Битрикс24: права доступа в HR AI</a></li><li bxstyle=\"margin:10px 0\"><a href=\"https://www.bitrix24.ru/enterprise/hrm/\" bxstyle=\"color:#2fc7f7\">Битрикс24 Enterprise HRM: автоматизация адаптации</a></li></ul>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-text": [
+          "landing-block-node-text"
+        ],
+        "#wrapper": [
+          "landing-block"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1864,
+      "page_title": "Пост копия",
+      "published_block_id": 33078,
+      "code": "15.3.social_circles_black_white",
+      "access": "X",
+      "anchor": "b33070",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-list-link": [
+          {
+            "href": "https://youtube.com/",
+            "target": "_blank",
+            "attrs": {
+              "data-embed": null,
+              "data-url": null
+            },
+            "text": "\r\n\t\t\t\t<i class=\"landing-block-node-list-icon fa fa-youtube\" data-pseudo-url=\"{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}\"></i>\r\n\t\t\t"
+          },
+          {
+            "href": "https://vk.ru/",
+            "target": "_blank",
+            "attrs": {
+              "data-embed": null,
+              "data-url": null
+            },
+            "text": "\n\t\t\t\t<i class=\"landing-block-node-list-icon fa fa-vk\" data-pseudo-url=\"{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}\"></i>\n\t\t\t"
+          },
+          {
+            "href": "https://telegram.org/",
+            "target": "_blank",
+            "attrs": {
+              "data-embed": null,
+              "data-url": null
+            },
+            "text": "\n\t\t\t\t<i class=\"landing-block-node-list-icon fa fa-telegram\" data-pseudo-url=\"{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}\"></i>\n\t\t\t"
+          }
+        ],
+        ".landing-block-node-list-icon": [
+          {
+            "classList": [
+              "landing-block-node-list-icon fa fa-youtube"
+            ],
+            "data-pseudo-url": "{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}"
+          },
+          {
+            "classList": [
+              "landing-block-node-list-icon fa fa-vk"
+            ],
+            "data-pseudo-url": "{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}"
+          },
+          {
+            "classList": [
+              "landing-block-node-list-icon fa fa-telegram"
+            ],
+            "data-pseudo-url": "{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}"
+          }
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {
+        ".landing-block-node-list-item": {
+          "source": [
+            {
+              "value": "youtube",
+              "type": "preset"
+            },
+            {
+              "value": "vk",
+              "type": "preset"
+            },
+            {
+              "value": "telegram",
+              "type": "preset"
+            }
+          ]
+        }
+      },
+      "menu": {},
+      "style": {
+        ".landing-block-node-list": [
+          "landing-block-node-list row no-gutters list-inline g-mb-0 justify-content-center"
+        ],
+        ".landing-block-node-icon": [
+          "landing-block-node-icon landing-block-node-list-link d-block u-icon-v3 u-icon-size--sm g-rounded-50x g-bg-gray-light-v1--hover text-center g-bg g-color",
+          "landing-block-node-icon landing-block-node-list-link d-block u-icon-v3 u-icon-size--sm g-rounded-50x g-bg-gray-light-v1--hover text-center g-color g-bg",
+          "landing-block-node-icon landing-block-node-list-link d-block u-icon-v3 u-icon-size--sm g-rounded-50x g-bg-gray-light-v1--hover text-center g-color g-bg"
+        ],
+        "#wrapper": [
+          "landing-block u-block-border-none g-bg g-pb-20 g-pt-20"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    }
+  ]
+}

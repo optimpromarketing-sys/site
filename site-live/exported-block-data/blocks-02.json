@@ -1,0 +1,1999 @@
+{
+  "site_id": 238,
+  "date": "2026-12-08",
+  "part": 2,
+  "total": 3,
+  "format": "bitrix24_published_full_export_block_nodes",
+  "blocks": [
+    {
+      "landing_id": 1490,
+      "page_title": "Вебинар Цифровой HR портал",
+      "published_block_id": 28146,
+      "code": "32.2.2.img_one_big_full__contain",
+      "access": "X",
+      "anchor": "b28140",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-img": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgwIiBoZWlnaHQ9IjcyMCI+PHJlY3QgaWQ9ImJhY2tncm91bmRyZWN0IiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4PSIwIiB5PSIwIiBmaWxsPSIjZGRkIiBmaWxsLW9wYWNpdHk9Ii43IiBzdHJva2U9Im5vbmUiLz48L3N2Zz4=",
+            "src2x": "",
+            "id": "1598282",
+            "id2x": null,
+            "alt": "",
+            "isLazy": "Y",
+            "lazyOrigSrc": "https://cdn-ru.bitrix24.ru/b1445091/landing/afd/afd719a4e98bb1ff2364a6c6668013da/42y9hltlgo8tsqglwekp6_gozi8ihipfivmx_22rn6cyrw_asdvzxsrnoftq5gz8da3gsrinw8u_3mtgy2oiekzy_1x.jpg",
+            "url": "{\"text\":\"\",\"href\":\"#\",\"target\":\"_blank\",\"enabled\":false}"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-img": [
+          "landing-block-node-img img-fluid js-animation zoomIn"
+        ],
+        "#wrapper": [
+          "landing-block g-pt-0 g-pb-0 text-center"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1490,
+      "page_title": "Вебинар Цифровой HR портал",
+      "published_block_id": 28148,
+      "code": "04.1.one_col_fix_with_title",
+      "access": "X",
+      "anchor": "b28142",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [
+          "Блог"
+        ],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(0, 5, 3);\">Вебинар Цифровой HR портал</span>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-subtitle": [
+          "landing-block-node-subtitle js-animation g-font-weight-700 g-letter-spacing-1 g-mb-20 g-color"
+        ],
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn h1 u-heading-v2__title g-line-height-1_3 g-font-weight-700 g-mb-minus-10 g-color"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation container g-max-width-container text-uppercase u-heading-v2-4--bottom text-left g-border-color"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-pt-30 g-pb-30"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1490,
+      "page_title": "Вебинар Цифровой HR портал",
+      "published_block_id": 28150,
+      "code": "27.4.one_col_fix_text",
+      "access": "X",
+      "anchor": "b28144",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-text": [
+          "<p>25% сотрудников уходят на испытательном сроке. И почти никто не считает сколько это стоит\r\n<br />\r\n<br />Большинство компаний считают стоимость найма, но почти никто не считает стоимость адаптации.\r\n<br />\r\n<br />Хотя именно там возникают основные потери:\r\n<br />• новичок несколько дней ждёт доступы и рабочие задачи;\r\n<br />• руководители и наставники повторяют одно и то же каждому сотруднику;\r\n<br />• знания остаются «в головах», а не в системе;\r\n<br />• сотрудники уходят, забирая экспертизу вместе с собой;\r\n<br />• HR тратит время на ручной контроль вместо развития людей.\r\n<br />\r\n<br />На вебинаре показали, как эти задачи решаются в едином HR-портале на Битрикс24.\r\n<br />Разобрали:\r\n<br />✓ Базу знаний 2.0 как фундамент для сохранения экспертизы;\r\n<br />✓ ИИ-бота, который помогает новичкам 24/7;\r\n<br />✓ автоматический онбординг от принятия оффера до годового ревью;\r\n<br />✓ архитектуру HR-портала от заявки на подбор до оценки сотрудника;\r\n<br />✓ экономику процессов и скрытые потери на найме и адаптации.\r\n<br />Если не успели на эфир — всё доступно в записи.\r\n<br />\r\n<br />:f09f8ea5: Запись:\r\n<br />Смотреть на ютуб <a class=\"g-bg-transparent\" href=\"https://www.youtube.com/watch?v=PUEgRiGdpaM\" target=\"_blank\"> https://www.youtube.com/watch?v=PUEgRiGdpaM </a><br />Смотреть в вк видео <a class=\"g-bg-transparent\" href=\"https://vkvideo.ru/video-235812411_456239020?list=6725ca6c92857ff68f\" target=\"_blank\"> https://vkvideo.ru/video-235812411_456239020?list=6725ca6c92857ff68f </a><br />\r\n<br />Презентация <a class=\"g-bg-transparent\" href=\"https://drive.google.com/file/d/1OTzitKoD0tP3cBzY12h1YmacQwmzbLt4/view\" target=\"_blank\"> https://drive.google.com/file/d/1OTzitKoD0tP3cBzY12h1YmacQwmzbLt4/view </a><br />\r\n<br />Форма на получение бесплатного HR портала <a class=\"g-bg-transparent\" href=\"https://b24-xivv90.bitrix24.site/crm_form_mkqpa/\" target=\"_blank\"> https://b24-xivv90.bitrix24.site/crm_form_mkqpa/ </a><br /><br />До 4 июля участники вебинара могут получить готовый демо-HR-портал с настроенными HR-процессами, базой знаний и ИИ-агентом.\r\n<br />\r\n<br />:f09f9189: Оставить заявку: b24-xivv90.bitrix24.site/crm_form_m...\r\n<br />#Битрикс24 #HR #HRПортал #Онбординг #Автоматизация</p>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ],
+        ".landing-block-node-button-1209": [
+          {
+            "href": "https://digitalhrportal.bitrix24site.ru",
+            "target": "_self",
+            "attrs": {
+              "data-embed": null,
+              "data-url": null
+            },
+            "text": "Принять участие в вебинаре"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation fadeIn g-pb-1 container g-max-width-container"
+        ],
+        ".landing-block-node-containerbutton-5724": [
+          "landing-block-node-containerbutton-5724 g-pointer-events-all g-flex-centered g-pt-10 g-pb-10 g-pl-auto justify-content-center"
+        ],
+        ".landing-block-node-button-1209": [
+          "landing-block-node-button-1209 btn text-uppercase g-btn-primary rounded-0 g-btn-type-solid g-ml-10 g-mr-10 g-btn-size-md g-btn-px-l g-bg--hover"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-pt-30 g-pb-30"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1492,
+      "page_title": "AI-агенты",
+      "published_block_id": 28158,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28156",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1492,
+      "page_title": "AI-агенты",
+      "published_block_id": 32864,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32758",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1494,
+      "page_title": "MCP",
+      "published_block_id": 28162,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28160",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1494,
+      "page_title": "MCP",
+      "published_block_id": 32868,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32762",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1498,
+      "page_title": "BitrixGPT + маркетплейс",
+      "published_block_id": 28174,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28172",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1498,
+      "page_title": "BitrixGPT + маркетплейс",
+      "published_block_id": 32892,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32890",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1502,
+      "page_title": "Совместная работа",
+      "published_block_id": 28182,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28180",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1502,
+      "page_title": "Совместная работа",
+      "published_block_id": 32838,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32806",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1502"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1502,
+      "page_title": "Совместная работа",
+      "published_block_id": 32836,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32770",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1508,
+      "page_title": "CRM",
+      "published_block_id": 28258,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28256",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1508,
+      "page_title": "CRM",
+      "published_block_id": 32796,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32794",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1508"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1508,
+      "page_title": "CRM",
+      "published_block_id": 32750,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32746",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1508,
+      "page_title": "CRM",
+      "published_block_id": 32748,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32740",
+      "repo_block": null,
+      "nodes": {
+        "bitrix:landing.blocks.html": {
+          "HTML_CODE": null,
+          "SKIP_MOVING_FALSE": null
+        },
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "landing-block g-pt-0 g-pb-0 g-pl-0 g-pr-0"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1518,
+      "page_title": "1С",
+      "published_block_id": 28302,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28300",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1518,
+      "page_title": "1С",
+      "published_block_id": 32846,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32810",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1518"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1518,
+      "page_title": "1С",
+      "published_block_id": 32844,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32766",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1520,
+      "page_title": "Складской учёт",
+      "published_block_id": 28306,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28304",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1520,
+      "page_title": "Складской учёт",
+      "published_block_id": 32854,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32814",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1520"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1520,
+      "page_title": "Складской учёт",
+      "published_block_id": 32852,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32782",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1522,
+      "page_title": "Онлайн-запись",
+      "published_block_id": 28310,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28308",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1522,
+      "page_title": "Онлайн-запись",
+      "published_block_id": 32858,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32816",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1522"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1522,
+      "page_title": "Онлайн-запись",
+      "published_block_id": 32856,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32788",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1524,
+      "page_title": "BI конструктор",
+      "published_block_id": 28314,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28312",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1524,
+      "page_title": "BI конструктор",
+      "published_block_id": 32826,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32800",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1524"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1524,
+      "page_title": "BI конструктор",
+      "published_block_id": 32824,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32752",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1526,
+      "page_title": "Сквозная аналитика",
+      "published_block_id": 28318,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28316",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1526,
+      "page_title": "Сквозная аналитика",
+      "published_block_id": 32842,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32802",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1526"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1526,
+      "page_title": "Сквозная аналитика",
+      "published_block_id": 32840,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32776",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1528,
+      "page_title": "Скрам",
+      "published_block_id": 28322,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28320",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1528,
+      "page_title": "Скрам",
+      "published_block_id": 32878,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32772",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1530,
+      "page_title": "Мобильное приложение",
+      "published_block_id": 28326,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28324",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1530,
+      "page_title": "Мобильное приложение",
+      "published_block_id": 32876,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32786",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1532,
+      "page_title": "Битрикс24 Потоки + AI",
+      "published_block_id": 32880,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32780",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1532,
+      "page_title": "Битрикс24 Потоки + AI",
+      "published_block_id": 32998,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32948",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-tool-callback"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1534,
+      "page_title": "Таск-менеджер",
+      "published_block_id": 28334,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28332",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1534,
+      "page_title": "Таск-менеджер",
+      "published_block_id": 32834,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32808",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1534"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1534,
+      "page_title": "Таск-менеджер",
+      "published_block_id": 32832,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32790",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1536,
+      "page_title": "Автоматизация и роботизация",
+      "published_block_id": 28338,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28336",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1536,
+      "page_title": "Автоматизация и роботизация",
+      "published_block_id": 32822,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32798",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1536"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1536,
+      "page_title": "Автоматизация и роботизация",
+      "published_block_id": 32820,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32792",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1538,
+      "page_title": "Цифровое рабочее место",
+      "published_block_id": 28342,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28340",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1538,
+      "page_title": "Цифровое рабочее место",
+      "published_block_id": 32850,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32812",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1538"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1538,
+      "page_title": "Цифровое рабочее место",
+      "published_block_id": 32848,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32774",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1540,
+      "page_title": "Битрикс24 КЭДО",
+      "published_block_id": 28346,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28344",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1540,
+      "page_title": "Битрикс24 КЭДО",
+      "published_block_id": 32862,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32818",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "ot1540"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1540,
+      "page_title": "Битрикс24 КЭДО",
+      "published_block_id": 32860,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32754",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1542,
+      "page_title": "Конструктор сайтов",
+      "published_block_id": 28350,
+      "code": "html",
+      "access": "X",
+      "anchor": "b28348",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        "#wrapper": [
+          "op-crm"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1542,
+      "page_title": "Конструктор сайтов",
+      "published_block_id": 32870,
+      "code": "html",
+      "access": "X",
+      "anchor": "b32768",
+      "repo_block": null,
+      "nodes": {
+        "block": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {},
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28520,
+      "code": "repo_978",
+      "access": "X",
+      "anchor": "b28502",
+      "repo_block": {
+        "app_code": "redsign.blocks",
+        "xml_id": "redsign__blocks__content-39"
+      },
+      "nodes": {
+        ".landing-block-node-title": [
+          "Подготовка КП"
+        ],
+        ".landing-block-node-text": [],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title g-font-size-45 g-color-white g-mt-13 g-mb-20 g-font-montserrat g-font-weight-600 g-line-height-0 g-letter-spacing-1_5 text-uppercase"
+        ],
+        "#wrapper": [
+          "landing-block redsign redsign__blocks g-bg-image g-pt-140 g-pb-80"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28522,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28504",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [
+          "«Оптим|Цифровой сотрудник квалификатор»"
+        ],
+        ".landing-block-node-title": [
+          "ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕНА ИСПОЛЬЗОВАНИЕ ПРОГРАММЫ ДЛЯ ЭВМ"
+        ],
+        ".landing-block-node-text": [
+          "Уважаемый Пользователь! Перед началом установки, копирования либо иного использования ПО внимательно ознакомьтесь с условиями настоящего Соглашения, являющегося стандартной формой договора присоединения и заключаемого в письменной или иной форме, предусмотренной действующим законодательством Российской Федерации. Если вы не согласны с условиями настоящего Соглашения, вы не можете использовать ПО. Установка, запуск или иное начало использования ПО означает Ваше полное согласие со всеми условиями настоящего Соглашения и его надлежащее заключение в порядке, предусмотренном в пункте 3 статьи 1286 Гражданского Кодекса Российской Федерации. Настоящее Соглашение является юридически обязательным соглашением, если Вы не согласны принять на себя его условия, Вы не имеете права устанавливать ПО и должны удалить все его компоненты со своего портала Битрикс24.\r\n<br />\r\n<br />Настоящее Лицензионное соглашение (далее – Соглашение) заключается между <span bxstyle=\"font-weight: bold;\">ООО &quot;ОПТИМ ПРО&quot; </span>(далее – Лицензиар) и Пользователем (любым физическим лицом, индивидуальным предпринимателем, юридическим лицом (далее – Пользователь) Программы для ЭВМ <span bxstyle=\"font-weight: bold;\">«</span>Подготовка КП<span bxstyle=\"font-weight: bold;\">» (далее – ПО)</span>.\r\n<br />\r\n<br /><span bxstyle=\"font-weight: bold;\">Основные термины настоящего Соглашения:\r\n</span><br /><ul><li><span bxstyle=\"font-weight: bold;\"> ПО </span>– программа для ЭВМ «Подготовка КП» (как в целом, так и ее компоненты), исключительные имущественные права на которую на территории, определенной в п. 1.4. Соглашения, принадлежат Лицензиару;\r\n</li><li><span bxstyle=\"font-weight: bold;\"> Демо-версия ПО</span> – версия ПО «Подготовка КП», в которой установлено ограничение по сроку ее использования и которая предназначена исключительно для самостоятельного ознакомления Пользователем с функциональными возможностями ПО на условиях настоящего Соглашения и не предназначена для продажи или иного отчуждения третьим лицам.</li></ul>"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color"
+        ],
+        ".landing-block-node-subtitle": [
+          "landing-block-node-subtitle js-animation g-font-weight-700 g-mb-20 g-color"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-mb-20 g-border-color u-heading-v2-13-2--left"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28524,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28506",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">1. ПРЕДМЕТ СОГЛАШЕНИЯ</span>"
+        ],
+        ".landing-block-node-text": [
+          "1.1. В порядке и на условиях, предусмотренных настоящим Соглашением, Лицензиар предоставляет Пользователю право использования ПО (простая неисключительная лицензия), реализуемое путем установки (инсталляции) и запуска Пользователем ПО в соответствии с его технической документацией и условиями настоящего Соглашения.\r\n<br />1.2. Все положения настоящего Соглашения распространяются как на ПО в целом, так и на его отдельные компоненты. ПО лицензируется как единая программа для ЭВМ, его компоненты не могут быть разделены и использоваться на разных порталах Битрикс24.\r\n<br />1.3. Настоящее Соглашение заключается до или непосредственно в момент начала использования ПО и действует на протяжении всего срока действия исключительного права Лицензиара на ПО, при условии надлежащего выполнения Пользователем условий настоящего Соглашения.\r\n<br />1.4. Лицензиар предоставляет Пользователю право использования ПО на территории следующих стран: Российская Федерация, Украина, Республика Беларусь, Республика Казахстан, Киргизская Республика, Республика Узбекистан, Туркменистан, Республика\r\n<br />Таджикистан, Литовская Республика, Латвийская Республика, Эстонская Республика, Республика Молдова, Грузия, Республика Армения, Республика Азербайджан на условиях и в порядке, предусмотренных действующим законодательством Российской Федерации и настоящим Соглашением. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28526,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28508",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">2. АВТОРСКИЕ ПРАВА</span>"
+        ],
+        ".landing-block-node-text": [
+          "2.1. ПО является результатом интеллектуальной деятельности и объектом авторских прав как программа для ЭВМ, которые регулируются и защищены законодательством Российской Федерации об интеллектуальной собственности и нормами международного права.\r\n<br />2.2. ПО содержит коммерческую тайну и иную конфиденциальную информацию, принадлежащую Лицензиару. Любое использование ПО в нарушение условий настоящего Соглашения рассматривается как нарушение прав Лицензиара и является достаточным основанием для лишения Пользователя предоставленных по настоящему Соглашению прав.\r\n<br />2.3. Лицензиар гарантирует, что обладает всеми правами использования ПО, включая документацию к ней, необходимыми для предоставления Пользователю прав на использование ПО по настоящему Соглашению.\r\n<br />2.4. В случае нарушения авторских прав предусматривается ответственность в соответствии с действующим законодательством Российской Федерации. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28528,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28510",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">3. УСЛОВИЯ ИСПОЛЬЗОВАНИЯ ПО И ОГРАНИЧЕНИЯ</span>"
+        ],
+        ".landing-block-node-text": [
+          "3.1. Настоящее Соглашение предоставляет право установки (инсталляции), запуска и использования законно приобретенной одной копии ПО в рамках его функциональных возможностей на одном портале Битрикс24.\r\n<br />3.2. Пользователь имеет право, уведомив Лицензиара, однократно уступить (передать) свои права и обязанности по настоящему Соглашению другому Пользователю в полном объеме, кроме предусмотренного в настоящем пункте Соглашения права последующей уступки (передачи) прав по настоящему Соглашению другим Пользователям, что ограничивает возможность повторной передачи прав по настоящему Соглашению. Указанная уступка (передача) прав и обязанностей осуществляется при условии полного и безоговорочного согласия нового пользователя со всеми положениями и условиями настоящего Соглашения. Передавая права использования ПО, Пользователь обязуется полностью уничтожить все копии ПО, установленные на компьютерах Пользователя, включая резервные копии. Пользователь обязан предоставить полные данные нового Пользователя для перерегистрации на него прав использования ПО в соответствии с настоящим Соглашением.\r\n<br />Уступка (передача) прав по настоящему Соглашению не может быть осуществлена (i) косвенно или через какое-либо третье лицо, а также (ii) в случае использования Пользователем Демо-версии ПО, в отношении которой устанавливается полный запрет отчуждения первоначальным Пользователем.\r\n<br />3.3. Пользователь вправе изменять, добавлять или удалять любые файлы приобретенного ПО только в случаях, предусмотренных Законодательством Российской Федерации об авторском праве.\r\n<br />3.4. Запрещается удалять любую информацию об авторских правах.\r\n<br />3.5. Запрещается любое использование ПО, противоречащее действующему законодательству Российской Федерации. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28530,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28512",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">4. ОТВЕТСТВЕННОСТЬ СТОРОН</span>"
+        ],
+        ".landing-block-node-text": [
+          "4.1. За нарушение условий настоящего Соглашения наступает ответственность, предусмотренная законодательством Российской Федерации.\r\n<br />4.2. Лицензиар не несет ответственности перед Пользователем за любой ущерб, любую потерю прибыли, информации или сбережений, связанных с использованием или с невозможностью использования ПО, даже в случае предварительного уведомления со стороны Пользователя о возможности такого ущерба, или по любому иску третьей стороны. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28532,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28514",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">5. ОГРАНИЧЕННАЯ ГАРАНТИЯ </span><br />"
+        ],
+        ".landing-block-node-text": [
+          "5.1. Лицензиар предоставляет Пользователю право получения Технической поддержки консультирования Пользователя по вопросам, связанным с функциональностью ПО, особенностями установки и эксплуатации на стандартных конфигурациях поддерживаемых (популярных) операционных, почтовых и иных систем на условиях и в течение всего срока действия настоящего Соглашения, а также в соответствии с действующим законодательством Российской Федерации без выплаты дополнительного вознаграждения.\r\n<br />5.2. Все обновления ПО являются ее неотъемлемой частью и используются исключительно вместе с ПО как единая программа для ЭВМ в порядке, предусмотренном в настоящем Соглашении, если иные условия использования таких обновлений не будут предусмотрены в отдельном лицензионном договоре.\r\n<br />5.3. Если при использовании ПО будут обнаружены ошибки, Лицензиар обязуется исправить их в максимально короткие сроки и выпустить новую, исправленную версию ПО. Стороны соглашаются, что точное определение срока устранения ошибки не может быть установлено, так как ПО тесно взаимодействует с другими программами для ЭВМ сторонних разработчиков, операционной системой и аппаратными ресурсами компьютера Пользователя, и работоспособность и время устранения проблем в полной мере не зависят только от Лицензиара.\r\n<br />5.4. В случае несоблюдения любого из пунктов раздела 3 настоящего Соглашения,\r\n<br />Пользователь автоматически теряет право на получение обновлений (новых версий) ПО. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28534,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28516",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">6. ДЕЙСТВИЕ, ИЗМЕНЕНИЕ И РАСТОРЖЕНИЕ СОГЛАШЕНИЯ</span><br />"
+        ],
+        ".landing-block-node-text": [
+          "6.1. Настоящее Соглашение заключено и подлежит толкованию в соответствии с законодательством Российской Федерации.\r\n<br />6.2. В случае нарушения Пользователем условий настоящего Соглашения по использованию ПО Лицензиар имеет право в одностороннем порядке расторгнуть настоящее Соглашение, уведомив об этом Пользователя.\r\n<br />6.3. При расторжении настоящего Соглашения Пользователь обязан прекратить использование ПО полностью и уничтожить все копии ПО, установленные на своем портале Битрикс24, включая резервные копии и все компоненты ПО.\r\n<br />6.4. Пользователь вправе расторгнуть настоящее Соглашение в любое время, полностью удалив ПО.\r\n<br />6.5. В случае если компетентный суд признает какие-либо положения настоящего Соглашения недействительными, Соглашение продолжает действовать в остальной части.\r\n<br />6.6. Настоящее Соглашение также распространяется на все обновления (новые версии) ПО, предоставляемые Пользователю в течение срока его действия, если только при обновлении ПО Пользователю не будет предложено ознакомиться и принять отдельный лицензионный договор или дополнения к настоящему Соглашению. <br />"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    },
+    {
+      "landing_id": 1554,
+      "page_title": "Лицензионное соглашение",
+      "published_block_id": 28536,
+      "code": "04.7.one_col_fix_with_title_and_text_2",
+      "access": "X",
+      "anchor": "b28518",
+      "repo_block": null,
+      "nodes": {
+        ".landing-block-node-subtitle": [],
+        ".landing-block-node-title": [
+          "<span bxstyle=\"color: rgb(47, 199, 247);\">7.  КОНТАКТНАЯ ИНФОРМАЦИЯ ЛИЦЕНЗИАРА</span><br />"
+        ],
+        ".landing-block-node-text": [
+          "<span bxstyle=\"font-weight: bold;\">ООО &quot;ОПТИМ ПРО&quot;\r\n</span><br /><span bxstyle=\"font-weight: bold;\">E-mail:</span> <a href=\"https://www.google.com/url?sa=E&amp;q=mailto%3Asupport%40b24.pro\" target=\"_self\">support@b24.pro</a><br /><span bxstyle=\"font-weight: bold;\">Телеграм:</span> @OptimProBot"
+        ],
+        "#wrapper": [
+          {
+            "src": "",
+            "src2x": "",
+            "id": null,
+            "id2x": null,
+            "alt": "",
+            "isLazy": "N"
+          }
+        ]
+      },
+      "cards": {},
+      "menu": {},
+      "style": {
+        ".landing-block-node-title": [
+          "landing-block-node-title js-animation fadeIn u-heading-v2__title g-line-height-1_1 g-font-weight-700 h1 g-color g-font-size-20"
+        ],
+        ".landing-block-node-text": [
+          "landing-block-node-text js-animation g-pb-1 g-color"
+        ],
+        ".landing-block-node-container": [
+          "landing-block-node-container container g-max-width-container"
+        ],
+        ".landing-block-node-inner": [
+          "landing-block-node-inner js-animation text-uppercase text-left g-border-color g-mb-20 u-heading-v2-4--top"
+        ],
+        "#wrapper": [
+          "landing-block js-animation g-bg g-pt-50 g-pb-15"
+        ]
+      },
+      "attrs": {},
+      "dynamic": {}
+    }
+  ]
+}
