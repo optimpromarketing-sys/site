@@ -1,0 +1,255 @@
+{
+  "range": [
+    13,
+    24
+  ],
+  "status": "url_inventory_only_not_downloaded",
+  "blocks": [
+    {
+      "lid": 1460,
+      "title": "Автоматизация производства, продаж и мониторинга оборудования на Битрикс24",
+      "block_id": 27926,
+      "path": "site-live/pages/1460/block-27926.html",
+      "html_sha": "c1bdb60b567a1a6db3ebaaedbdc5629f9de48681",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js"
+        ],
+        "css": [],
+        "images": [
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1464,
+      "title": "Автоматизация бронирования, продаж и клиентских коммуникаций санатория на Битрикс24",
+      "block_id": 27934,
+      "path": "site-live/pages/1464/block-27934.html",
+      "html_sha": "f5180599647c12c7b98119bef80fef32a7e44fb8",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1532,
+      "title": "Битрикс24 Потоки + AI",
+      "block_id": 28330,
+      "path": "site-live/pages/1532/block-28330.html",
+      "html_sha": "154cdb8d7f39128e3f572475083809aaf6dbc7aa",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2",
+          "https://www.bitrix24.ru/images/content_common/apps/market-1.png",
+          "https://www.bitrix24.ru/images/content_common/apps/market-2.png",
+          "https://www.bitrix24.ru/images/content_common/apps/market-3.png",
+          "https://www.bitrix24.ru/upload/optimizer/converted/images/content_ru/features/tasks/flow/1.1900w.png",
+          "https://www.bitrix24.ru/upload/optimizer/converted/images/content_ru/features/tasks/flow/2.1440w.png",
+          "https://www.bitrix24.ru/upload/optimizer/converted/images/content_ru/features/tasks/flow/3.1900w.png",
+          "https://www.bitrix24.ru/upload/optimizer/converted/images/content_ru/features/tasks/flow/4.1176w.png",
+          "https://www.bitrix24.ru/upload/optimizer/converted/images/content_ru/features/tasks/flow/5.1176w.png",
+          "https://www.bitrix24.ru/upload/optimizer/converted/images/content_ru/features/tasks/flow/6.1440w.png",
+          "https://www.bitrix24.ru/upload/optimizer/converted/images/content_ru/features/tasks/flow/7.1440w.png"
+        ]
+      }
+    },
+    {
+      "lid": 1572,
+      "title": "Геотрекер",
+      "block_id": 28720,
+      "path": "site-live/pages/1572/block-28720.html",
+      "html_sha": "0e2f8de79efc6ea43ca7784ec121753ce0535a02",
+      "urls": {
+        "js": [],
+        "css": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap"
+        ],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/209/0i7kp7gyeo7quxm18wy1h4oftqj95r7f/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/4da/52usp5c3dt5cgs4qzoq3936di0wzqrqg/Frame%2012.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/aef/o0c6ube2seax7oo17wjruh60wsu1vt4m/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/e0b/74f608ilmfw4e3yy50diwq0ftum2xarq/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/ef2/97qopyudy046e4xjf26jyk5ttqvp55ry/Frame%2012%20(1).png"
+        ]
+      }
+    },
+    {
+      "lid": 1574,
+      "title": "Трудозатраты",
+      "block_id": 28688,
+      "path": "site-live/pages/1574/block-28688.html",
+      "html_sha": "83465a5829178fbbac07e5596c712e6f76744ecc",
+      "urls": {
+        "js": [],
+        "css": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap"
+        ],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/209/0i7kp7gyeo7quxm18wy1h4oftqj95r7f/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/4da/52usp5c3dt5cgs4qzoq3936di0wzqrqg/Frame%2012.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/aef/o0c6ube2seax7oo17wjruh60wsu1vt4m/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/e0b/74f608ilmfw4e3yy50diwq0ftum2xarq/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/ef2/97qopyudy046e4xjf26jyk5ttqvp55ry/Frame%2012%20(1).png"
+        ]
+      }
+    },
+    {
+      "lid": 1576,
+      "title": "optim gpt",
+      "block_id": 28694,
+      "path": "site-live/pages/1576/block-28694.html",
+      "html_sha": "80faaa129d980a87f089fa7ae4a5e06d22f0d78b",
+      "urls": {
+        "js": [],
+        "css": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap"
+        ],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/209/0i7kp7gyeo7quxm18wy1h4oftqj95r7f/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/4da/52usp5c3dt5cgs4qzoq3936di0wzqrqg/Frame%2012.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/aef/o0c6ube2seax7oo17wjruh60wsu1vt4m/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/e0b/74f608ilmfw4e3yy50diwq0ftum2xarq/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/ef2/97qopyudy046e4xjf26jyk5ttqvp55ry/Frame%2012%20(1).png"
+        ]
+      }
+    },
+    {
+      "lid": 1578,
+      "title": "Распознование документов РФ",
+      "block_id": 28712,
+      "path": "site-live/pages/1578/block-28712.html",
+      "html_sha": "3d12b42a5e888b3b992f457b607c34411c63cbef",
+      "urls": {
+        "js": [],
+        "css": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap"
+        ],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/209/0i7kp7gyeo7quxm18wy1h4oftqj95r7f/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/4da/52usp5c3dt5cgs4qzoq3936di0wzqrqg/Frame%2012.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/aef/o0c6ube2seax7oo17wjruh60wsu1vt4m/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/e0b/74f608ilmfw4e3yy50diwq0ftum2xarq/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/ef2/97qopyudy046e4xjf26jyk5ttqvp55ry/Frame%2012%20(1).png"
+        ]
+      }
+    },
+    {
+      "lid": 1580,
+      "title": "Переводчик в ОЛ",
+      "block_id": 28724,
+      "path": "site-live/pages/1580/block-28724.html",
+      "html_sha": "8cba04fc2edfc40c7f1b221ab6604eea92ca6adb",
+      "urls": {
+        "js": [],
+        "css": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap"
+        ],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/209/0i7kp7gyeo7quxm18wy1h4oftqj95r7f/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/4da/52usp5c3dt5cgs4qzoq3936di0wzqrqg/Frame%2012.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/aef/o0c6ube2seax7oo17wjruh60wsu1vt4m/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/e0b/74f608ilmfw4e3yy50diwq0ftum2xarq/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/ef2/97qopyudy046e4xjf26jyk5ttqvp55ry/Frame%2012%20(1).png"
+        ]
+      }
+    },
+    {
+      "lid": 1588,
+      "title": "Внедрение CRM и автоматизация бизнес-процессов торгово-промышленной компании на Битрикс24 копия",
+      "block_id": 28806,
+      "path": "site-live/pages/1588/block-28806.html",
+      "html_sha": "f080df723de77e2b5ec51dd94d90111bd7f8eccc",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js"
+        ],
+        "css": [],
+        "images": [
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/407/407989279f083d1ae2f5df6bad174d13/f6b3ee63_7a47_445b_8e00_99c0623f1d8d_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/d8b/d8bae2a3106d195155cdfe057a094629/danila_lebedev.webp",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1590,
+      "title": "21 смарт-процесс",
+      "block_id": 28814,
+      "path": "site-live/pages/1590/block-28814.html",
+      "html_sha": "b1804d0aef77c9d8520d1a6b9e9aedb262a290e7",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js"
+        ],
+        "css": [],
+        "images": [
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/d8b/d8bae2a3106d195155cdfe057a094629/danila_lebedev.webp",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1604,
+      "title": "Оптим про",
+      "block_id": 28988,
+      "path": "site-live/pages/1604/block-28988.html",
+      "html_sha": "df7845bda300f2785585470ba0286835ab97741c",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1604,
+      "title": "Оптим про",
+      "block_id": 28996,
+      "path": "site-live/pages/1604/block-28996.html",
+      "html_sha": "bc159b5ab9172d4ce50be23c85a1d9ec1fb41233",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    }
+  ]
+}
