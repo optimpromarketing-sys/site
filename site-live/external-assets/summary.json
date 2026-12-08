@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-08",
+  "basis": "Archived HTML in site-live/pages, snapshot 90608f6",
+  "status": "external_urls_inventory_only",
+  "files_downloaded": 0,
+  "scanned_html_blocks": 67,
+  "scanned_pages": 57,
+  "unique_url_count": 173,
+  "counts": {
+    "javascript": 11,
+    "css": 5,
+    "images_fonts_and_backgrounds": 158
+  },
+  "caveats": [
+    "These URLs were discovered with static HTML attribute and CSS url() parsing only; runtime fetch/imports, lazy-load data fields, dynamic CSS, and relative URLs might not be included.",
+    "URL occurrence does not establish that the resource is accessible or necessary at runtime.",
+    "Files have NOT been downloaded into GitHub; references remain external and the archive is not autonomous.",
+    "Fonts are indexed by URL only, not bundled or redistributed."
+  ],
+  "javascript_urls": [
+    "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases-performance-20261126/effects.b8e0f9c592.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases-performance-20261126/search.9d3083bc28.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases-performance-20261126/view.8ddb418991.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/optim-case-runtime.470de13277.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-feedback/feedback-business.92aa9ea20f.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-maintenance/maintenance-business.4f75e15f19.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases/best-imported-cars/best-cars-fast-entry.2f525f5b84.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases/mir-ng-kids.835b3baae1.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases/poveriteli.runtime.835b3baae1.js",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/team/crew_project_roles_v1.bf41986e97.js"
+  ],
+  "css_urls": [
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases-performance-20261126/catalog.eb44f4ac04.css",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases/mir-ng-kids.b8e9505733.css",
+    "https://b24sites.storage.yandexcloud.net/b24.pro/cases/poveriteli.style.3449c357f7.css",
+    "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&display=swap",
+    "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600;700;800&display=swap"
+  ],
+  "pages": [
+    {
+      "landing_id": 1390,
+      "title": "Блог",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 16
+    },
+    {
+      "landing_id": 1420,
+      "title": "кейсы",
+      "archived_html_blocks": 1,
+      "js_url_count": 3,
+      "css_url_count": 1,
+      "image_url_count": 33
+    },
+    {
+      "landing_id": 1422,
+      "title": "Экономия 40% времени Пицца Синица",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 1,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1434,
+      "title": "«Пицца-Синица» перевела жалобы из стресса в управляемую аналитику",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 10
+    },
+    {
+      "landing_id": 1438,
+      "title": "Масштабная цифровизация производственной компании «Магикрот» на Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 7
+    },
+    {
+      "landing_id": 1440,
+      "title": "Синхронизация Bnovo и Битрикс24: минус 92% ошибок администратора гостевого комплекса",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 9
+    },
+    {
+      "landing_id": 1442,
+      "title": "Интеграция Битрикс24 + МойСклад: автоматизация продаж и производства шкафов управления",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 9
+    },
+    {
+      "landing_id": 1444,
+      "title": "100% ответов на звонки: интеграция Битрикс24 в сеть автосервисов",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 7
+    },
+    {
+      "landing_id": 1446,
+      "title": "Битрикс24 для девелопера: полный цикл продаж и учёт недвижимости на 12 смарт-процессах",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 9
+    },
+    {
+      "landing_id": 1448,
+      "title": "Согласование 8 типов договоров в 5 раз быстрее: автоматизация документооборота на Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 7
+    },
+    {
+      "landing_id": 1456,
+      "title": "АРМ для массового найма и аутстаффинга на Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 7
+    },
+    {
+      "landing_id": 1458,
+      "title": "Автоматизация тендера и выбора экспедиторов в логистической компании",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 9
+    },
+    {
+      "landing_id": 1460,
+      "title": "Автоматизация производства, продаж и мониторинга оборудования на Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 6
+    },
+    {
+      "landing_id": 1464,
+      "title": "Автоматизация бронирования, продаж и клиентских коммуникаций санатория на Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 6
+    },
+    {
+      "landing_id": 1532,
+      "title": "Битрикс24 Потоки + AI",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 18
+    },
+    {
+      "landing_id": 1572,
+      "title": "Геотрекер",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 1,
+      "image_url_count": 6
+    },
+    {
+      "landing_id": 1574,
+      "title": "Трудозатраты",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 1,
+      "image_url_count": 6
+    },
+    {
+      "landing_id": 1576,
+      "title": "optim gpt",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 1,
+      "image_url_count": 6
+    },
+    {
+      "landing_id": 1578,
+      "title": "Распознование документов РФ",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 1,
+      "image_url_count": 6
+    },
+    {
+      "landing_id": 1580,
+      "title": "Переводчик в ОЛ",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 1,
+      "image_url_count": 6
+    },
+    {
+      "landing_id": 1588,
+      "title": "Внедрение CRM и автоматизация бизнес-процессов торгово-промышленной компании на Битрикс24 копия",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 8
+    },
+    {
+      "landing_id": 1590,
+      "title": "21 смарт-процесс",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 8
+    },
+    {
+      "landing_id": 1604,
+      "title": "Оптим про",
+      "archived_html_blocks": 8,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 62
+    },
+    {
+      "landing_id": 1610,
+      "title": "Приложения Оптим Про",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 5
+    },
+    {
+      "landing_id": 1620,
+      "title": "Интеграция: Телемост",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 5
+    },
+    {
+      "landing_id": 1736,
+      "title": "Безопасность IT-систем",
+      "archived_html_blocks": 3,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 0
+    },
+    {
+      "landing_id": 1754,
+      "title": "Евгений Носов",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1756,
+      "title": "Наша команда",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 65
+    },
+    {
+      "landing_id": 1760,
+      "title": "Ольга",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1770,
+      "title": "Станислав Лаванов",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1772,
+      "title": "Сергей Ревуцкий",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1774,
+      "title": "Максим Головин",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1776,
+      "title": "Глеб Древаль",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1778,
+      "title": "Данила Лебедев",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1780,
+      "title": "Виталий Минич",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1782,
+      "title": "Илья Романюк",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1784,
+      "title": "Владислав Просеков",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1786,
+      "title": "Арина Потапова",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1788,
+      "title": "Диляра Фатихова",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1790,
+      "title": "Полина Татаренкова",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1792,
+      "title": "Михаил Вишняков",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1794,
+      "title": "Марк Антонов",
+      "archived_html_blocks": 1,
+      "js_url_count": 0,
+      "css_url_count": 0,
+      "image_url_count": 1
+    },
+    {
+      "landing_id": 1796,
+      "title": "Header",
+      "archived_html_blocks": 2,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 0
+    },
+    {
+      "landing_id": 1828,
+      "title": "СК «Богатырь»: продажи, документы и работа бригад в Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 12
+    },
+    {
+      "landing_id": 1830,
+      "title": "ИП Авдонин: кандидаты и коммуникации в одной CRM",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 9
+    },
+    {
+      "landing_id": 1832,
+      "title": "ИП Катаев: управление строительными проектами по сценарию",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 0,
+      "image_url_count": 11
+    },
+    {
+      "landing_id": 1834,
+      "title": "Альфа Квест: сбор обратной связи в Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 11
+    },
+    {
+      "landing_id": 1836,
+      "title": "Альфа Квест: поломки и отчёты по паркам в одной системе",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 10
+    },
+    {
+      "landing_id": 1838,
+      "title": "Бест Импортейд Карс: автомобили и сделки — в одном Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 0
+    },
+    {
+      "landing_id": 1840,
+      "title": "Альфа Квест: руководитель анализирует продажи в одном BI-отчёте",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 4
+    },
+    {
+      "landing_id": 1842,
+      "title": "Мельцер Групп: письма клиентов превращаются в задачи с ответственными",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 3
+    },
+    {
+      "landing_id": 1844,
+      "title": "НИИ ЭМ: проект, договоры и расчёты связали в Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 3
+    },
+    {
+      "landing_id": 1846,
+      "title": "ФК «Сибирь»: документы согласуют по маршрутам в Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 4
+    },
+    {
+      "landing_id": 1848,
+      "title": "Альфа Квест: работу с клиентами перенесли из amoCRM в Битрикс24",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 4
+    },
+    {
+      "landing_id": 1850,
+      "title": "НИИ ЭМ: договорные документы формируются из данных CRM",
+      "archived_html_blocks": 1,
+      "js_url_count": 2,
+      "css_url_count": 0,
+      "image_url_count": 2
+    },
+    {
+      "landing_id": 1856,
+      "title": "NG Kids: заявки четырёх филиалов собрали в одной CRM",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 1,
+      "image_url_count": 2
+    },
+    {
+      "landing_id": 1858,
+      "title": "Поверители.рф: заявки мастерам и результаты выездов в одной системе",
+      "archived_html_blocks": 1,
+      "js_url_count": 1,
+      "css_url_count": 1,
+      "image_url_count": 2
+    }
+  ],
+  "inventories": [
+    "site-live/external-assets/inventory-01.json",
+    "site-live/external-assets/inventory-02.json",
+    "site-live/external-assets/inventory-03.json",
+    "site-live/external-assets/inventory-04.json",
+    "site-live/external-assets/inventory-05.json",
+    "site-live/external-assets/inventory-06.json"
+  ]
+}
