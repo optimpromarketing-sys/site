@@ -1,18 +1,20 @@
 {
-  "generated_at": "2026-12-08T10:05:47.192710+00:00",
+  "generated_at": "2026-12-08T10:07:54.728448+00:00",
   "basis": "archived published page HTML, not native editable block HTML",
   "source_pages_snapshot_at": "2026-12-08T09:13:24.142996+00:00",
   "original_missing_blocks": 331,
   "status_counts": {
-    "anchor_verified": 166,
+    "anchor_verified": 165,
     "position_inferred": 162,
     "anchor_not_found": 2,
     "page_unavailable": 1,
-    "count_mismatch": 0
+    "count_mismatch": 0,
+    "rendered_empty": 1
   },
   "limitations": [
     "anchor_verified means the published DOM wrapper ID matched Bitrix block metadata; it does not prove editable source equality",
     "position_inferred means the number and order of page block wrappers matched; the mapping to Bitrix block IDs is not independently verified",
+    "A rendered_empty wrapper may indicate that actual content is injected dynamically or is absent",
     "External scripts, CSS, fonts, and dynamic content might not be embedded",
     "Snapshots reflect the archived time and are not continuously synchronized"
   ],
@@ -4002,7 +4004,7 @@
     {
       "landing_id": 1798,
       "block_id": 31474,
-      "status": "anchor_verified",
+      "status": "rendered_empty",
       "block_code": "html",
       "public_wrapper_id": "b31466",
       "expected_anchor": "b31466",
