@@ -1,0 +1,242 @@
+{
+  "range": [
+    49,
+    60
+  ],
+  "status": "url_inventory_only_not_downloaded",
+  "blocks": [
+    {
+      "lid": 1790,
+      "title": "Полина Татаренкова",
+      "block_id": 30974,
+      "path": "site-live/pages/1790/block-30974.html",
+      "html_sha": "27c7ca98ddbbcc0b9441db7bd600c4ed9a6d980b",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&family=open-sans:400,600,700&display=swap"
+        ]
+      }
+    },
+    {
+      "lid": 1792,
+      "title": "Михаил Вишняков",
+      "block_id": 30976,
+      "path": "site-live/pages/1792/block-30976.html",
+      "html_sha": "9b98db387db525af5706ed2673273f43a1ca9740",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&family=open-sans:400,600,700&display=swap"
+        ]
+      }
+    },
+    {
+      "lid": 1794,
+      "title": "Марк Антонов",
+      "block_id": 30982,
+      "path": "site-live/pages/1794/block-30982.html",
+      "html_sha": "8e786cefac497a250410b6d1128db02cb6afced4",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&family=open-sans:400,600,700&display=swap"
+        ]
+      }
+    },
+    {
+      "lid": 1796,
+      "title": "Header",
+      "block_id": 31472,
+      "path": "site-live/pages/1796/block-31472.html",
+      "html_sha": "2bed23c2d7c1d1f389d9745e071a71083515bc5e",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1796,
+      "title": "Header",
+      "block_id": 31480,
+      "path": "site-live/pages/1796/block-31480.html",
+      "html_sha": "0625abad1d8bc17c765cb4c925ccbc3ed1b8a279",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team/crew_project_roles_v1.bf41986e97.js"
+        ],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1828,
+      "title": "СК «Богатырь»: продажи, документы и работа бригад в Битрикс24",
+      "block_id": 32562,
+      "path": "site-live/pages/1828/block-32562.html",
+      "html_sha": "7bd89ac556646eb621c706e9588880b7d055fad9",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/bogatyr-logo.73ca03ec54.svg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/1dd/1ddc88d0441555ac60b8f506b1e4d381/4_2x.jpg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/293/2938fbbcfb34de16c5b81856ee674ac4/stanislav_lavanov.webp",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/5e9/5e99fc2f4833df3dd453fdef9b45127c/5_2x.jpg",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1830,
+      "title": "ИП Авдонин: кандидаты и коммуникации в одной CRM",
+      "block_id": 32946,
+      "path": "site-live/pages/1830/block-32946.html",
+      "html_sha": "4aa965084f79351a2c7034873a7ddaa7112b0316",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/ip-avdonin/candidate-register-anonymous.0b81669f5e.jpg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/d8b/d8bae2a3106d195155cdfe057a094629/danila_lebedev.webp",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1832,
+      "title": "ИП Катаев: управление строительными проектами по сценарию",
+      "block_id": 32578,
+      "path": "site-live/pages/1832/block-32578.html",
+      "html_sha": "f44232957473ea6af6e37fbd165d47cb83fb7afa",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/ip-kataev/automation-original-frame.7367f0faa1.jpg",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/ip-kataev/projects-anonymous.66d000706d.jpg",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/dart-logo.bab363940a.svg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1834,
+      "title": "Альфа Квест: сбор обратной связи в Битрикс24",
+      "block_id": 32586,
+      "path": "site-live/pages/1834/block-32586.html",
+      "html_sha": "a7af9627a90830b417f05bc789cbbd9565dc317d",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-feedback/feedback-business.92aa9ea20f.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-20261123/feedback-questions-safe.63625379c5.jpg",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-feedback/feedback-list-local-blur.e51f327e5a.jpg",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/parks-logo.649382fb3e.svg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1836,
+      "title": "Альфа Квест: поломки и отчёты по паркам в одной системе",
+      "block_id": 32594,
+      "path": "site-live/pages/1836/block-32594.html",
+      "html_sha": "a7cc5e8d6603d8a48a96378a171b4a8c494e0691",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-maintenance/maintenance-business.4f75e15f19.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-maintenance/maintenance-priority-blur.2b018bd6ce.jpg",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/parks-logo.649382fb3e.svg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2",
+          "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2"
+        ]
+      }
+    },
+    {
+      "lid": 1838,
+      "title": "Бест Импортейд Карс: автомобили и сделки — в одном Битрикс24",
+      "block_id": 32648,
+      "path": "site-live/pages/1838/block-32648.html",
+      "html_sha": "ebe8d86d0c253e45c107721e9643a9e177cf1f39",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases/best-imported-cars/best-cars-fast-entry.2f525f5b84.js"
+        ],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1840,
+      "title": "Альфа Квест: руководитель анализирует продажи в одном BI-отчёте",
+      "block_id": 32610,
+      "path": "site-live/pages/1840/block-32610.html",
+      "html_sha": "f0198720a4dacefa77e278568933ce9add051247",
+      "urls": {
+        "js": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/optim-case-runtime.470de13277.js"
+        ],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/sales-report-public.2fe02b1849.png",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/parks-logo.649382fb3e.svg",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png",
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png"
+        ]
+      }
+    }
+  ]
+}
