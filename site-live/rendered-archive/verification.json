@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-08",
+  "original_missing_block_count": 331,
+  "source_export_block_data_saved": 169,
+  "from_extra_pages": 162,
+  "public_rendered_page_snapshots": {
+    "target": 80,
+    "saved": 79,
+    "failed": 1,
+    "blocks_on_saved_pages": 330
+  },
+  "matched_original_page_block_anchors": 166,
+  "original_page_block_anchors_not_found": 2,
+  "extra_pages": {
+    "count": 15,
+    "blocks": 162,
+    "observed_public_section_counts_match_block_counts": true,
+    "verification_method": "count b<digits> anchors in each rendered page, excluding globally shared header/footer anchors when present; not a per-block content hash"
+  },
+  "unresolved": {
+    "not_publicly_matching": [
+      {
+        "landing_id": 1064,
+        "block_ids": [
+          21606,
+          21594
+        ],
+        "details": "Saved public HTML does not include expected block anchors; detected other page anchors instead. Original serialized nodes are preserved in exported-block-data."
+      }
+    ],
+    "not_publicly_accessible": [
+      {
+        "landing_id": 1796,
+        "block_id": 31470,
+        "details": "Separate Header page returns HTTP 404. Other published HTML code blocks for Header are separately archived in site-live/pages/1796."
+      }
+    ]
+  },
+  "limitations": [
+    "Rendered full-page HTML is not the editable original HTML of a block.",
+    "At the time of archive external JS/CSS/assets remained linked, not vendored.",
+    "For additional 162 blocks equality of counts is verified; exact per-block IDs are not independently embedded in the published DOM.",
+    "Published versus unpublished editor-state difference remains.",
+    "Some HTML content may be generated client-side and absent from static responses."
+  ],
+  "source_files": [
+    "site-live/rendered-archive/result.json",
+    "site-live/rendered-archive/targets.json",
+    "site-live/exported-block-data/blocks-01.json",
+    "site-live/exported-block-data/blocks-02.json",
+    "site-live/exported-block-data/blocks-03.json"
+  ]
+}
