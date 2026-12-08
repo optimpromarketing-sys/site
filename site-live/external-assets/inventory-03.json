@@ -1,0 +1,232 @@
+{
+  "range": [
+    25,
+    36
+  ],
+  "status": "url_inventory_only_not_downloaded",
+  "blocks": [
+    {
+      "lid": 1604,
+      "title": "Оптим про",
+      "block_id": 29156,
+      "path": "site-live/pages/1604/block-29156.html",
+      "html_sha": "33f8e4627ad1d49c5080dc9d88fa1ec21ff82211",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://cdn-ru.bitrix24.ru/b1445091/landing/e40/e40adbfbbecbe1c346beed1e6ea3862c/frame_13_1x.png"
+        ]
+      }
+    },
+    {
+      "lid": 1604,
+      "title": "Оптим про",
+      "block_id": 29006,
+      "path": "site-live/pages/1604/block-29006.html",
+      "html_sha": "4532ab0cba8e33ee9302629621631cfb7a69eee6",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/home-certificates-20261127/cert-1-thumb.836d660381.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/home-certificates-20261127/cert-2-thumb.8b0f749ab5.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/home-certificates-20261127/cert-3-thumb.f519a3bf92.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/home-certificates-20261127/cert-4-thumb.489ef18a88.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/home-staff-certificates-20261127/evgeny-cert-2.d0e46d7edb.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/home-staff-certificates-20261127/evgeny-cert-7.0a84c42221.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-01.dd336ea7c8.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-03.e9f76ef8ea.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-04.53a86e2bd4.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-05.e2a21f359d.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-06.723f2d34a3.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-08.63a08ff216.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-09.d4763c9b57.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-10.ba8466f81d.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-11.abffff1f92.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-12.ec5b406079.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-13.f0e22d0a35.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-14.612d95a97b.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-15.475bfbff30.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-16.977df62746.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-17.2da87d1105.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-18.18dda668d4.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-19.7d83603740.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-20.766c78f830.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-21.2a5ea581ae.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-22.6401fe32e1.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-24.ac70934b37.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-25.aa473da007.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-26.01c990340b.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-32.643133a414.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-33.24a8a51a8c.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-34.8b600da220.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-35.24c33f23ae.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-36.59f017b00e.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-37.e261e0be5b.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-38.1400e05a1f.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-39.c34e800eb6.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-40.02e3e69460.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-41.60371dc5e2.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-42.dd0cd8d376.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-43.89e8e99b99.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-44.402fa6666f.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-45.ddbc994837.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-46.723855217f.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-47.e8db92dd05.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-48.587ec8569d.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-49.d929f9a6b6.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-50.33b95d18b1.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-51.989b354c65.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-52.a6103330ce.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-53.73d75c5582.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-54.b913aac1c9.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-55.88680adfab.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-56.9928b3900c.webp",
+          "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-57.89618a0951.webp"
+        ]
+      }
+    },
+    {
+      "lid": 1604,
+      "title": "Оптим про",
+      "block_id": 28990,
+      "path": "site-live/pages/1604/block-28990.html",
+      "html_sha": "3f6c3e3f2972b88ee049b007d9ae465988e725c0",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://util.1c-bitrix.ru/upload/bx24vendor/209/0i7kp7gyeo7quxm18wy1h4oftqj95r7f/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/4da/52usp5c3dt5cgs4qzoq3936di0wzqrqg/Frame%2012.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/565/l6swp29d1zw51xbi4grxg353kfxc2ddc/%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA_%20%D0%9A%D0%B2%D0%B0%D0%BB%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%20(1).png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/aef/o0c6ube2seax7oo17wjruh60wsu1vt4m/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/e0b/74f608ilmfw4e3yy50diwq0ftum2xarq/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/ef2/97qopyudy046e4xjf26jyk5ttqvp55ry/Frame%2012%20(1).png"
+        ]
+      }
+    },
+    {
+      "lid": 1604,
+      "title": "Оптим про",
+      "block_id": 29092,
+      "path": "site-live/pages/1604/block-29092.html",
+      "html_sha": "daf9f038bdede18ba3a1c1d97e1dbb0306b6f0ea",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1604,
+      "title": "Оптим про",
+      "block_id": 29010,
+      "path": "site-live/pages/1604/block-29010.html",
+      "html_sha": "7f26ef1c8673d06964c83eb93acbcfb25c8dbebb",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1604,
+      "title": "Оптим про",
+      "block_id": 29096,
+      "path": "site-live/pages/1604/block-29096.html",
+      "html_sha": "4099d4c4f2e6411c056f78968eacce5999d2bca7",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1610,
+      "title": "Приложения Оптим Про",
+      "block_id": 29058,
+      "path": "site-live/pages/1610/block-29058.html",
+      "html_sha": "489e6efef85b19a9ad24fac8b516c9f7e098780a",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://b24sites.storage.yandexcloud.net/b24.pro/apps/gallery/decor-preview.b26ec1317a.webp",
+          "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Bar%20chart/3D/bar_chart_3d.png",
+          "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Globe%20showing%20Europe-Africa/3D/globe_showing_europe-africa_3d.png",
+          "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Globe%20with%20meridians/3D/globe_with_meridians_3d.png",
+          "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Identification%20card/3D/identification_card_3d.png"
+        ]
+      }
+    },
+    {
+      "lid": 1620,
+      "title": "Интеграция: Телемост",
+      "block_id": 29144,
+      "path": "site-live/pages/1620/block-29144.html",
+      "html_sha": "fc8afe9d05115d900a0b71c718149bed0e2ac701",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://util.1c-bitrix.ru/upload/bx24vendor/209/0i7kp7gyeo7quxm18wy1h4oftqj95r7f/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/4da/52usp5c3dt5cgs4qzoq3936di0wzqrqg/Frame%2012.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/aef/o0c6ube2seax7oo17wjruh60wsu1vt4m/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/e0b/74f608ilmfw4e3yy50diwq0ftum2xarq/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%20%D0%B3%D0%B5%D0%BE%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80.png",
+          "https://util.1c-bitrix.ru/upload/bx24vendor/ef2/97qopyudy046e4xjf26jyk5ttqvp55ry/Frame%2012%20(1).png"
+        ]
+      }
+    },
+    {
+      "lid": 1736,
+      "title": "Безопасность IT-систем",
+      "block_id": 30812,
+      "path": "site-live/pages/1736/block-30812.html",
+      "html_sha": "05371c3bbe489c40b5d00062b0dbc8f3fcfb26cc",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1736,
+      "title": "Безопасность IT-систем",
+      "block_id": 30490,
+      "path": "site-live/pages/1736/block-30490.html",
+      "html_sha": "98f8aee8a1b3cc7f095a4e29fe8b8d07aae4c7d6",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1736,
+      "title": "Безопасность IT-систем",
+      "block_id": 30816,
+      "path": "site-live/pages/1736/block-30816.html",
+      "html_sha": "7c46323afdc775dfe56aa7b7b4e2651be69c7cf0",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": []
+      }
+    },
+    {
+      "lid": 1754,
+      "title": "Евгений Носов",
+      "block_id": 30826,
+      "path": "site-live/pages/1754/block-30826.html",
+      "html_sha": "43facaddf7723eadaac1f4e0d6514ff9532238ba",
+      "urls": {
+        "js": [],
+        "css": [],
+        "images": [
+          "https://fonts.bunny.net/css?family=montserrat:400,600,700,800&family=open-sans:400,600,700&display=swap"
+        ]
+      }
+    }
+  ]
+}
