@@ -4,7 +4,7 @@ import json
 import pathlib
 import time
 import urllib.request
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlsplit, urlunsplit, quote
 from html.parser import HTMLParser
 from datetime import datetime, timezone
 
@@ -20,9 +20,23 @@ class Ids(HTMLParser):
         value=dict(attrs).get("id")
         if value:self.ids.add(value)
 results=[]
+previous={}
+if (ROOT/"result.json").exists():
+    try:
+        for old in json.loads((ROOT/"result.json").read_text(encoding="utf-8")).get("results",[]):
+            previous[old["landing_id"]]=old
+    except (ValueError, KeyError):
+        pass
 for index,p in enumerate(TARGETS,1):
-    url=p["url"]
-    rec={"landing_id":p["landing_id"],"title":p["title"],"url":url,"missing_html_block_ids":[b["id"] for b in p["published_blocks_with_missing_html"]]}
+    original_url=p["url"]
+    u=urlsplit(original_url)
+    url=urlunsplit((u.scheme,u.netloc,quote(u.path,safe="/%"),u.query,u.fragment))
+    cached=previous.get(p["landing_id"])
+    if cached and cached.get("status")=="saved_rendered_html" and (ROOT/cached.get("path","").replace("site-live/rendered-archive/","")).is_file():
+        results.append(cached)
+        print(f"{index}/{len(TARGETS)} {p['landing_id']} cached",flush=True)
+        continue
+    rec={"landing_id":p["landing_id"],"title":p["title"],"url":original_url,"requested_url":url,"missing_html_block_ids":[b["id"] for b in p["published_blocks_with_missing_html"]]}
     if urlparse(url).hostname!="b24.pro" or not url.startswith("https://"):
         rec["status"]="invalid_url";results.append(rec);continue
     for attempt in range(3):
