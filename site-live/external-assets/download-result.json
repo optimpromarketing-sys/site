@@ -1,0 +1,1882 @@
+{
+  "generated_at": "2026-12-08T10:05:22.688112+00:00",
+  "scope": "owned files from b24sites.storage.yandexcloud.net/b24.pro/ only",
+  "source": "site-live/external-assets/inventory-*.json",
+  "disclaimer": "Only file bytes and hashes are backed up; no URLs in site HTML are rewritten.",
+  "target_urls": 119,
+  "saved": 119,
+  "failed": 0,
+  "saved_bytes": 7223092,
+  "files": [
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/apps/gallery/decor-preview.b26ec1317a.webp",
+      "path": "site-live/external-assets/downloaded/0cc737feb7500e7b4eb8.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1610
+      ],
+      "status": "saved",
+      "sha256": "b26ec1317a551d695b3faaca8e357056d8e06a3180e488bdaf40f47e8c2075f6",
+      "bytes": 14404,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js",
+      "path": "site-live/external-assets/downloaded/79f1fb7fbbea421de5ce.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1434,
+        1438,
+        1440,
+        1442,
+        1444,
+        1446,
+        1448,
+        1456,
+        1458,
+        1460,
+        1588,
+        1590,
+        1828,
+        1830,
+        1832,
+        1834,
+        1836,
+        1838,
+        1840,
+        1842,
+        1844,
+        1846,
+        1848,
+        1850
+      ],
+      "status": "saved",
+      "sha256": "7280ecc422e6a2ef58a768f254cf0b849eb282af117d3f48c697c3d43790d328",
+      "bytes": 4566,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-20261123/feedback-questions-safe.63625379c5.jpg",
+      "path": "site-live/external-assets/downloaded/ab5011ef2ba0a6dbb9e1.jpg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1834
+      ],
+      "status": "saved",
+      "sha256": "63625379c5f90df8a86b271db4c0833864f9fab332a83fd07904a46d671e3001",
+      "bytes": 58531,
+      "content_type": "image/jpeg",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-01.85e3c05cfc.webp",
+      "path": "site-live/external-assets/downloaded/27c6664b63ea6a33cb73.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "85e3c05cfcb172cb8399e560934581b53debd1a3a2fc3883de993617559f0442",
+      "bytes": 48724,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-02.d3edca0d94.webp",
+      "path": "site-live/external-assets/downloaded/725e092ba10251bc5697.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "d3edca0d94c6eec6e5fe71fa2f247c45ec767b7ea5516b67009f99fec2f4408e",
+      "bytes": 71154,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-03.a8047b6273.webp",
+      "path": "site-live/external-assets/downloaded/13d3bfb032d1f2db76e1.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "a8047b6273e093c7e73882e8739279b729d80866a000abdc07af15dc50601341",
+      "bytes": 54612,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-04.377e24924e.webp",
+      "path": "site-live/external-assets/downloaded/325e3a395eaa0d27bcf5.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "377e24924e29945e3d9fedc2057aae0100ad43510596488048e915d08105ccd5",
+      "bytes": 63826,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-06.a93ea142e5.webp",
+      "path": "site-live/external-assets/downloaded/116d492eb9d1670b3cca.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "a93ea142e57d504fc4dd7c0f8bbb7e109f15543d99335998a99ec0633d654369",
+      "bytes": 102426,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-08.c3efeffac2.webp",
+      "path": "site-live/external-assets/downloaded/5eda717b7139cb7833ec.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "c3efeffac2c703c2a59e354da48aa0e63d562162ad056f3ffe2772d3512dd31e",
+      "bytes": 8266,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-09.06a2975094.webp",
+      "path": "site-live/external-assets/downloaded/04cefbc9b4ba951d4afa.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "06a297509464ef8688a7eb6518d767372d678b1da0153182fe630f088aae3a0d",
+      "bytes": 4644,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-10.9ef12a1518.webp",
+      "path": "site-live/external-assets/downloaded/2961ff8b8c42d9a8964f.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "9ef12a15181ed8449c3cfd620e2b0ed299435d0cd6123dbda1050ffda4355ec9",
+      "bytes": 143634,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-12.4fbecd7a24.webp",
+      "path": "site-live/external-assets/downloaded/6115137e9f37b3ac5467.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "4fbecd7a24f0812de79e4ecd8221c25faff4081864119f68b58e3a7a9f78ccd3",
+      "bytes": 71446,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-13.21340af54d.webp",
+      "path": "site-live/external-assets/downloaded/5a07bb82fc25d6823401.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "21340af54d18c56b0daaa06f85bab92f01ce8cc85798eb1422e8102fc03fcc0b",
+      "bytes": 27298,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-14.765771e12d.webp",
+      "path": "site-live/external-assets/downloaded/dc31651c5733c8899e25.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "765771e12d334fcef0fbad46dfc6c317587e07309578efcadd235dd49366051e",
+      "bytes": 91488,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-15.ed5fa8b987.webp",
+      "path": "site-live/external-assets/downloaded/23066cbe7095022ee3b6.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "ed5fa8b98712fe2538a7cfaff3262c5bbfbafa232c921740af9d2b9e415c9fab",
+      "bytes": 54190,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-16.eb3c90f6d9.webp",
+      "path": "site-live/external-assets/downloaded/95646c52e53a2f8da999.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "eb3c90f6d9929e5d061c3b2f976ef48d9e7b37a5e5ef1343321c05df20a81df7",
+      "bytes": 24148,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-17.3b544fae6d.webp",
+      "path": "site-live/external-assets/downloaded/111fe81e58e0a4b28f51.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "3b544fae6db4cddf6290a2b669f3b78302742ab978e015b6b51827bfab38a5c9",
+      "bytes": 107618,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-18.d09715ad63.webp",
+      "path": "site-live/external-assets/downloaded/4df87795620e97239dc7.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "d09715ad633433ac19dd7bae47c42f190377e0c3dfc2f4ec3d591f84ec98be52",
+      "bytes": 78620,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-19.c7f66e645c.webp",
+      "path": "site-live/external-assets/downloaded/52676033ab69f439f86e.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "c7f66e645c59c67660290471f345242db48c4b111a546800f523e9538ca7bcdc",
+      "bytes": 121758,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-20.9594af4eb3.webp",
+      "path": "site-live/external-assets/downloaded/73cd0a472780dbbc6f8b.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "9594af4eb3e8d2bf418dde8b7cf8e426b6b581d852b629923a6449adc07a26a5",
+      "bytes": 33068,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-22.803306185b.webp",
+      "path": "site-live/external-assets/downloaded/6d0579e181c926751e4c.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "803306185bb25e15afd50e0f9599c0235906538491219d8e597fd14d101db768",
+      "bytes": 20490,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-23.a4dac49a63.webp",
+      "path": "site-live/external-assets/downloaded/42e5d74e92dbb6aca492.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "a4dac49a633ba9b2dc641ea0fe4db1f45238f3f1ca3862266a251af081f3eff3",
+      "bytes": 107712,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-24.eca69d75de.webp",
+      "path": "site-live/external-assets/downloaded/05c09bffaf5fa4fd5a96.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "eca69d75de1fc1598019b880746d10aa9066de2a6e80da4882556220888ec907",
+      "bytes": 15902,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-compressed-20261126/case-25.c498686f51.webp",
+      "path": "site-live/external-assets/downloaded/43c5537ca23dfac18f1b.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "c498686f51c5172ea15ee1cad2b8c1711c5c0e2bed581e518e30370b4bc512e2",
+      "bytes": 10858,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-performance-20261126/catalog.eb44f4ac04.css",
+      "path": "site-live/external-assets/downloaded/82d91a0baa9c40f41610.css",
+      "categories": [
+        "css"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "eb44f4ac0403cf23a2ad083625eda2a9fba953b0cfc677c62e74a76ceb50e9fa",
+      "bytes": 31505,
+      "content_type": "text/css",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-performance-20261126/effects.b8e0f9c592.js",
+      "path": "site-live/external-assets/downloaded/09b55dae84a47d573656.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "b8e0f9c59267eae653acbf13dd9a44fb592531a273badfe77b092f30d0c24883",
+      "bytes": 10408,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-performance-20261126/search.9d3083bc28.js",
+      "path": "site-live/external-assets/downloaded/71c9ca26824b98ba3be9.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "9d3083bc283bce4bbb76e7a255a58ecf7fed120fae223db05ef674d198177577",
+      "bytes": 7325,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-performance-20261126/view.8ddb418991.js",
+      "path": "site-live/external-assets/downloaded/d9db2c896f452fe79a66.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "8ddb4189912b33a03093a087eb6cb0e27d7c7c563f48c11c1021ac0cd9d684e9",
+      "bytes": 2815,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/booking-calendar-public.4857807983.png",
+      "path": "site-live/external-assets/downloaded/67bb08eb6a6a1803fb00.png",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1846
+      ],
+      "status": "saved",
+      "sha256": "485780798386199f5f80a77c6bd60c70b710e0e5b78e56182e72e23f3ecb2c38",
+      "bytes": 158170,
+      "content_type": "image/png",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/email-process-public.8599a550bb.png",
+      "path": "site-live/external-assets/downloaded/fa08bd5c233d8134f9d0.png",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1842
+      ],
+      "status": "saved",
+      "sha256": "8599a550bb6c7c70cd873541351f877a978df02188598411facd93ed6eea68c4",
+      "bytes": 686920,
+      "content_type": "image/png",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/messenger-channels-public.5f61ab7a11.png",
+      "path": "site-live/external-assets/downloaded/278d73a982c9b8c21edd.png",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1848
+      ],
+      "status": "saved",
+      "sha256": "5f61ab7a11c3500f7aaf374e634b50538e9e297f6993d26855d54a4e6c4a2f07",
+      "bytes": 125906,
+      "content_type": "image/png",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/optim-case-runtime.470de13277.js",
+      "path": "site-live/external-assets/downloaded/6aa0dae6a889587f069e.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1840,
+        1842,
+        1844,
+        1846,
+        1848,
+        1850
+      ],
+      "status": "saved",
+      "sha256": "470de13277a03602680cd85bc2f2627bd0e05db3a4618601910b3fdc51f10327",
+      "bytes": 18637,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/project-stages-public.7745a5daba.png",
+      "path": "site-live/external-assets/downloaded/a7c00f4a61e93cb7ae91.png",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1844
+      ],
+      "status": "saved",
+      "sha256": "7745a5daba21111c2d09348b9547b9846e7f9a04eec237295eac96611a9039e3",
+      "bytes": 610602,
+      "content_type": "image/png",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases-prepared-20261125/sales-report-public.2fe02b1849.png",
+      "path": "site-live/external-assets/downloaded/2aa56d3bc7a379e1a0b9.png",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1840
+      ],
+      "status": "saved",
+      "sha256": "2fe02b1849bcb458c6a27e75e27b8cb9eeacba0f0555e22693e529f0d2b91e96",
+      "bytes": 255575,
+      "content_type": "image/png",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-feedback/feedback-business.92aa9ea20f.js",
+      "path": "site-live/external-assets/downloaded/b6c979571802af113e49.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1834
+      ],
+      "status": "saved",
+      "sha256": "92aa9ea20fc69dcde3d98e01a01befce6cf045797134f955a05469becedfa5a8",
+      "bytes": 10338,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-feedback/feedback-list-local-blur.e51f327e5a.jpg",
+      "path": "site-live/external-assets/downloaded/1bbc7b680f46d7feffcc.jpg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1834
+      ],
+      "status": "saved",
+      "sha256": "e51f327e5ade0d4acfad8c04515647b90b8c8bd8702f0e40a6fcbe9d8e23a022",
+      "bytes": 292948,
+      "content_type": "image/jpeg",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-maintenance/maintenance-business.4f75e15f19.js",
+      "path": "site-live/external-assets/downloaded/d35235d4409d9f9f11c2.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1836
+      ],
+      "status": "saved",
+      "sha256": "4f75e15f196c2547ad2169491ec53022ac14a63a28dbb56119099604172cf253",
+      "bytes": 12773,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-maintenance/maintenance-priority-blur.2b018bd6ce.jpg",
+      "path": "site-live/external-assets/downloaded/9eff88ff4763922eb170.jpg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1836
+      ],
+      "status": "saved",
+      "sha256": "2b018bd6cecd9b9ce60e5523fba5918406b52c8845bf787951cf8f84b5af6a5e",
+      "bytes": 186334,
+      "content_type": "image/jpeg",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/best-imported-cars/best-cars-fast-entry.2f525f5b84.js",
+      "path": "site-live/external-assets/downloaded/515bfd38036118e5ad08.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1838
+      ],
+      "status": "saved",
+      "sha256": "2f525f5b84629e4b8618ed50935420d41fdcd6e50047865a2c3f443726993300",
+      "bytes": 27671,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/ip-avdonin/candidate-register-anonymous.0b81669f5e.jpg",
+      "path": "site-live/external-assets/downloaded/40936f943d34920edd14.jpg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1830
+      ],
+      "status": "saved",
+      "sha256": "0b81669f5e0848f35f22c5c3d272ce050aba1b3dfbfcf7109b17272fa9dd2c3d",
+      "bytes": 145328,
+      "content_type": "image/jpeg",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/ip-kataev/automation-original-frame.7367f0faa1.jpg",
+      "path": "site-live/external-assets/downloaded/4f814d2accb3e2607086.jpg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1832
+      ],
+      "status": "saved",
+      "sha256": "7367f0faa16fc954f9d0121e1dd22b38c723ae618c260aa9603f094df034a3f2",
+      "bytes": 63171,
+      "content_type": "image/jpeg",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/ip-kataev/projects-anonymous.66d000706d.jpg",
+      "path": "site-live/external-assets/downloaded/703cd36a9d9c802bd6f3.jpg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1832
+      ],
+      "status": "saved",
+      "sha256": "66d000706d56855da3ae915277f561bcf0ae5fdff5541ae53b11cb3ce49218e7",
+      "bytes": 367935,
+      "content_type": "image/jpeg",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/mir-ng-kids.835b3baae1.js",
+      "path": "site-live/external-assets/downloaded/76292799aabf325ccb43.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1856
+      ],
+      "status": "saved",
+      "sha256": "835b3baae1fd95f0d5ed931c1d230353dfad32d55dbdfa917eacab7a0df57c61",
+      "bytes": 11589,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/mir-ng-kids.b8e9505733.css",
+      "path": "site-live/external-assets/downloaded/8ef1a242f1f2d29b76a7.css",
+      "categories": [
+        "css"
+      ],
+      "landing_ids": [
+        1856
+      ],
+      "status": "saved",
+      "sha256": "b8e9505733839d4b3843b53f1c5c2e8c7d9ebe4cd223c59af413871910b5241f",
+      "bytes": 55528,
+      "content_type": "text/css",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/poveriteli.runtime.835b3baae1.js",
+      "path": "site-live/external-assets/downloaded/99df95591f748b6b8cf6.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1858
+      ],
+      "status": "saved",
+      "sha256": "835b3baae1fd95f0d5ed931c1d230353dfad32d55dbdfa917eacab7a0df57c61",
+      "bytes": 11589,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/cases/poveriteli.style.3449c357f7.css",
+      "path": "site-live/external-assets/downloaded/ddd110309a192a425851.css",
+      "categories": [
+        "css"
+      ],
+      "landing_ids": [
+        1858
+      ],
+      "status": "saved",
+      "sha256": "3449c357f78ebd0e1063dfbb4fa4ac090e289ce575243f74b2dc0d02cd90eaf7",
+      "bytes": 54842,
+      "content_type": "text/css",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/bic-logo.2beac4a8b0.svg",
+      "path": "site-live/external-assets/downloaded/cb0af1c7b0ddba214b1c.svg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "2beac4a8b042c63c75226cf085898d078fa83f32a4c11c8d49e01652c9758a73",
+      "bytes": 6899,
+      "content_type": "image/svg+xml",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/bogatyr-logo.73ca03ec54.svg",
+      "path": "site-live/external-assets/downloaded/ffecbda314abade0c7bf.svg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420,
+        1828
+      ],
+      "status": "saved",
+      "sha256": "73ca03ec541968d2357d3044ad73dcb32699b1ff9c7198636d2ff057a299ba8e",
+      "bytes": 12506,
+      "content_type": "image/svg+xml",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/case-11.26eae6ccc3.webp",
+      "path": "site-live/external-assets/downloaded/712ba96851e73d9645d8.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "26eae6ccc35a6c27e8d3f0ae249b3ea2ccfa86cea247c8fb4e326687d9f51255",
+      "bytes": 28872,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/case-5.a8c0778550.webp",
+      "path": "site-live/external-assets/downloaded/d4bce1ff7451ede17f9a.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "a8c07785501b0de972c5a1d95f7442cfa22063457ccf6e99ee9b223e12538865",
+      "bytes": 24532,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/case-7.88b2292693.webp",
+      "path": "site-live/external-assets/downloaded/1ed6f7231144077bfc62.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "88b229269312c5736d21f153e5b1f6f3efa725ca9611223b0dec51cc17d0277b",
+      "bytes": 22796,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/dart-logo.bab363940a.svg",
+      "path": "site-live/external-assets/downloaded/a9afb50e7902930d7e79.svg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420,
+        1832
+      ],
+      "status": "saved",
+      "sha256": "bab363940ac13e46884b781ee6176b954c51d0edd61dde92c6062368ba008f78",
+      "bytes": 19515,
+      "content_type": "image/svg+xml",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/magicrot-logo.fc1824bdc9.png",
+      "path": "site-live/external-assets/downloaded/a727f65ed1f0d2dd8d35.png",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420
+      ],
+      "status": "saved",
+      "sha256": "fc1824bdc900389ef6a99721b2669e37757cb0a2cc4c5695602740931a13c380",
+      "bytes": 42199,
+      "content_type": "image/png",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/parks-logo.649382fb3e.svg",
+      "path": "site-live/external-assets/downloaded/9526770a9587c81c84e8.svg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420,
+        1834,
+        1836,
+        1840,
+        1848
+      ],
+      "status": "saved",
+      "sha256": "649382fb3ec68a01433d663785d7853598cc892ca5b2627819a27de820cd78ba",
+      "bytes": 7524,
+      "content_type": "image/svg+xml",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/pizza-logo.318a062915.svg",
+      "path": "site-live/external-assets/downloaded/96db288e0682d1b8ba04.svg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420,
+        1422
+      ],
+      "status": "saved",
+      "sha256": "318a06291515a03d3a9134b96cb587a986924d826c4c8625aa17e58226f617a1",
+      "bytes": 6109,
+      "content_type": "image/svg+xml",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/sibir-logo.9bb5e714d6.svg",
+      "path": "site-live/external-assets/downloaded/f925b42f1194da990577.svg",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1420,
+        1846
+      ],
+      "status": "saved",
+      "sha256": "9bb5e714d6c878051052e8a531bcde8329e89d715dfe5b7062cc4f94010433bb",
+      "bytes": 7922,
+      "content_type": "image/svg+xml",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/home-certificates-20261127/cert-1-thumb.836d660381.webp",
+      "path": "site-live/external-assets/downloaded/563ea80da28d205c1d1c.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604
+      ],
+      "status": "saved",
+      "sha256": "836d660381f51a21e18f064465bf2568685403df761e65089530dffc2c8819a7",
+      "bytes": 29720,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/home-certificates-20261127/cert-2-thumb.8b0f749ab5.webp",
+      "path": "site-live/external-assets/downloaded/146ee86f6c3b24074131.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604
+      ],
+      "status": "saved",
+      "sha256": "8b0f749ab5b8c8896dbe7bd8745f159b004cd5c45a6dfe264aaa385dbd96aae4",
+      "bytes": 27282,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/home-certificates-20261127/cert-3-thumb.f519a3bf92.webp",
+      "path": "site-live/external-assets/downloaded/143fab43e9ba2f89da84.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604
+      ],
+      "status": "saved",
+      "sha256": "f519a3bf92f0403ae6d3e90dae0becbf8df70226330300baddff11229094de5a",
+      "bytes": 26882,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/home-certificates-20261127/cert-4-thumb.489ef18a88.webp",
+      "path": "site-live/external-assets/downloaded/5e0fa947ed6ff48a3f8f.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604
+      ],
+      "status": "saved",
+      "sha256": "489ef18a88b16846ebedae1415e454945c973fa68da2ce6713d79935d86f4dfb",
+      "bytes": 26738,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/home-staff-certificates-20261127/evgeny-cert-2.d0e46d7edb.webp",
+      "path": "site-live/external-assets/downloaded/416e3409f495aeb4619d.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604
+      ],
+      "status": "saved",
+      "sha256": "d0e46d7edbcb2ce65f1031a64ac3cf87c743120744c4514bc7c4a79b07ec4780",
+      "bytes": 41246,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/home-staff-certificates-20261127/evgeny-cert-7.0a84c42221.webp",
+      "path": "site-live/external-assets/downloaded/0b2e5a88ecaf6bb62269.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604
+      ],
+      "status": "saved",
+      "sha256": "0a84c42221b625e7603e3d3be43aaea72115758826cc4370eb401d1ddc76deeb",
+      "bytes": 41500,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-01.dd336ea7c8.webp",
+      "path": "site-live/external-assets/downloaded/6894aafc0e0e0449c5c8.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "dd336ea7c83f4cfa9043fccc9c2dcba7a9cec3ef79b5d8abfff83a3de0131d92",
+      "bytes": 42948,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-02.d0e46d7edb.webp",
+      "path": "site-live/external-assets/downloaded/00d8342757c208ed57b5.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1756
+      ],
+      "status": "saved",
+      "sha256": "d0e46d7edbcb2ce65f1031a64ac3cf87c743120744c4514bc7c4a79b07ec4780",
+      "bytes": 41246,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-03.e9f76ef8ea.webp",
+      "path": "site-live/external-assets/downloaded/fdf2ee9aef86116dbac5.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "e9f76ef8eaa36ee542676ea4cb90cbcfddee14704595973d22d4abe101ea2a12",
+      "bytes": 40226,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-04.53a86e2bd4.webp",
+      "path": "site-live/external-assets/downloaded/8e05617d5990053ec4db.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "53a86e2bd417263a6e6fe012f5e31d4fc2b73846a2c7498c20f680788e522ba8",
+      "bytes": 42268,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-05.e2a21f359d.webp",
+      "path": "site-live/external-assets/downloaded/cf98ddb58b08755cf668.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "e2a21f359d7093cd98f91723e1862958a3799bd5ee8a922f5f7d5b9e1461feb0",
+      "bytes": 43000,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-06.723f2d34a3.webp",
+      "path": "site-live/external-assets/downloaded/e704c6df6e21218a6873.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "723f2d34a3c085514692e1aa48af2a0828f02fa6c20aed613c25907ad8d93b69",
+      "bytes": 45944,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-07.0a84c42221.webp",
+      "path": "site-live/external-assets/downloaded/46ecdb3d1a5d7b8475b5.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1756
+      ],
+      "status": "saved",
+      "sha256": "0a84c42221b625e7603e3d3be43aaea72115758826cc4370eb401d1ddc76deeb",
+      "bytes": 41500,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-08.63a08ff216.webp",
+      "path": "site-live/external-assets/downloaded/77a2b468d2c874018cb5.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "63a08ff216ab9f03ca8c502d0e4a824037ad35d56cc83479ccdb38cee3ce11a6",
+      "bytes": 42892,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-09.d4763c9b57.webp",
+      "path": "site-live/external-assets/downloaded/fdb208ee7131c6f3a4f4.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "d4763c9b579233fdbbc2a473b341cc4b2dbf9b9a586290df49969bded7a1ee87",
+      "bytes": 35928,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-10.ba8466f81d.webp",
+      "path": "site-live/external-assets/downloaded/749d9cb3d8534e9400db.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "ba8466f81dbf8cd01aaa397849e2cd6d486977950eac5992d91252706e833b38",
+      "bytes": 42944,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-11.abffff1f92.webp",
+      "path": "site-live/external-assets/downloaded/ee19447651b4eabf01bd.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "abffff1f9292adcccff18c55da3a5cbfa2d27a6d966366837a6af727fcb15848",
+      "bytes": 45220,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-12.ec5b406079.webp",
+      "path": "site-live/external-assets/downloaded/d0b27298189fd24b9812.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "ec5b406079277cfb8f1f149aa3c896702249ce5b7575352bc40045456d8cf941",
+      "bytes": 41504,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-13.f0e22d0a35.webp",
+      "path": "site-live/external-assets/downloaded/453c807fe099e12b40b0.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "f0e22d0a350540d5c46192182c361764207bbdbc1d61a60ac31d1602134aa3d1",
+      "bytes": 41602,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-14.612d95a97b.webp",
+      "path": "site-live/external-assets/downloaded/39aeeed615123f59e296.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "612d95a97b1278df972944b4617fc99b5d18ffed7894e0b6f92cf917e039fb15",
+      "bytes": 40894,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-15.475bfbff30.webp",
+      "path": "site-live/external-assets/downloaded/4d7a2e2171561c1d38b9.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "475bfbff300234a4cefb1e299d4cb73079091502ed92dd5ba606ea558eacd157",
+      "bytes": 42248,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-16.977df62746.webp",
+      "path": "site-live/external-assets/downloaded/d353f1cd31825831cf88.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "977df627467c91a5173c5f0f88bf1d88841b72db7e8424ba44b77da13609752c",
+      "bytes": 38978,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-17.2da87d1105.webp",
+      "path": "site-live/external-assets/downloaded/5fd5866c2cdc2eb05b10.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "2da87d1105bc8ad9b5adf64ddfdffdca030dba8ef011da7aa178508b714fa741",
+      "bytes": 43006,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-18.18dda668d4.webp",
+      "path": "site-live/external-assets/downloaded/a7a1a3ae2272975c3e0d.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "18dda668d468bf3fa387573e7acaf350794c05fdcf5db52c4976ae2f4c0df9ff",
+      "bytes": 42152,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-19.7d83603740.webp",
+      "path": "site-live/external-assets/downloaded/d83895e46a94ab1c18dd.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "7d83603740919d84dfdfb316ff4a018df942c4a48aa5db292a227412613982e2",
+      "bytes": 40472,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-20.766c78f830.webp",
+      "path": "site-live/external-assets/downloaded/8a0030a752a795cbd849.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "766c78f8304d0dd84d4f69296b7408ea68f0dcac487f68fece2db888bcde241e",
+      "bytes": 45786,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-21.2a5ea581ae.webp",
+      "path": "site-live/external-assets/downloaded/d9e1bfd8015edb683b9a.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "2a5ea581aebaa2fa06b1e6483b0064df0a1236a0dc08010a6cab5d8baf344219",
+      "bytes": 46358,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-22.6401fe32e1.webp",
+      "path": "site-live/external-assets/downloaded/1ea5040efdf4bd7fa61c.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "6401fe32e134e6626a8ec0b0db1dde90dc95f5ef555931495d207d4b11fd78a9",
+      "bytes": 40970,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-23.b8e9cfe3ec.webp",
+      "path": "site-live/external-assets/downloaded/1939d2abaa008d541fda.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1756
+      ],
+      "status": "saved",
+      "sha256": "b8e9cfe3ecad003c3000e04772ce069adf6c65fed4a850a77ece8b378f81e9aa",
+      "bytes": 52180,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-24.ac70934b37.webp",
+      "path": "site-live/external-assets/downloaded/073d09565388120c7272.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "ac70934b3742c06c6c6de29097544d2859f232eb3b9060a901392abdeb4ac059",
+      "bytes": 40628,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-25.aa473da007.webp",
+      "path": "site-live/external-assets/downloaded/fbc589be80d75e911800.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "aa473da00792bc5a3bcf96c962edd455b6995906ee9fdfe122716ed79ec9e35b",
+      "bytes": 40820,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-26.01c990340b.webp",
+      "path": "site-live/external-assets/downloaded/426535bf8346f1e3b3fd.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "01c990340b070ea7cd0d98fdaa9a74975f78042f98f3a98467f359172b9a3224",
+      "bytes": 42752,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-27.be8e904d62.webp",
+      "path": "site-live/external-assets/downloaded/9654d1ec64c0bcb1d430.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1756
+      ],
+      "status": "saved",
+      "sha256": "be8e904d620dbb8a3d9282d122ceb0611cef844b42a37b4e7f6fa71a24db06f3",
+      "bytes": 38392,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-28.5cefdc54e4.webp",
+      "path": "site-live/external-assets/downloaded/573e3d405f676f1a6de2.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1756
+      ],
+      "status": "saved",
+      "sha256": "5cefdc54e49b1fbd331b93da5f064511e753486524b90c4f60b4b8ea31f9aa22",
+      "bytes": 77146,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-32.643133a414.webp",
+      "path": "site-live/external-assets/downloaded/166e9892fecfc5b8fc0c.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "643133a414524c7653bd3b24c3971f74580e910f29d1e77f9ca9b82f9284617d",
+      "bytes": 41572,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-33.24a8a51a8c.webp",
+      "path": "site-live/external-assets/downloaded/53934e0d7643410a8639.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "24a8a51a8c729199e27b0ee7de58d6e4eeb0fa701bb81f8a3331b42cdc9537ed",
+      "bytes": 40504,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-34.8b600da220.webp",
+      "path": "site-live/external-assets/downloaded/8ff0a4a8c56450185118.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "8b600da2202b9c955355a8040dca719d917f0e6379a1058fd44bf995929f2306",
+      "bytes": 43138,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-35.24c33f23ae.webp",
+      "path": "site-live/external-assets/downloaded/70763451374df395fce8.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "24c33f23ae6918c7c9ac4f4069ac792444b402d23bb6bf778c1fa13088476533",
+      "bytes": 42576,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-36.59f017b00e.webp",
+      "path": "site-live/external-assets/downloaded/9b43f517fc172e432638.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "59f017b00ef1d9f4ba42be22896816ad21fac43976522872a54369021151c51b",
+      "bytes": 41358,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-37.e261e0be5b.webp",
+      "path": "site-live/external-assets/downloaded/5047dfead356351b61bd.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "e261e0be5b8c60d67bd335d4daf0f7cd089ef46293369acdb7fe5a2cb3f01257",
+      "bytes": 39110,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-38.1400e05a1f.webp",
+      "path": "site-live/external-assets/downloaded/21aa742e528b47dd8d1d.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "1400e05a1f7ac06546837d08ee0f4fb490a70109115b41d7d90a2a6a18d9e23c",
+      "bytes": 42074,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-39.c34e800eb6.webp",
+      "path": "site-live/external-assets/downloaded/65f385f134d6177f9746.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "c34e800eb69f46a0814b2e1e9ed3ccc3898e69b21c21ba4af07b1fa4b9a57567",
+      "bytes": 43516,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-40.02e3e69460.webp",
+      "path": "site-live/external-assets/downloaded/16a2d8c5459f86b5f052.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "02e3e6946049a1476e0ab0742bf5733fc5fa8adbcfddba49e33d36c594b1479a",
+      "bytes": 41836,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-41.60371dc5e2.webp",
+      "path": "site-live/external-assets/downloaded/a4c2bfe867c82cd07040.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "60371dc5e254cd63c9317de52dd6f0dee05bf1718edb460c5359590bef683299",
+      "bytes": 43018,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-42.dd0cd8d376.webp",
+      "path": "site-live/external-assets/downloaded/013470cfd4762c2fac5d.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "dd0cd8d376043ec7e69445177a7032158ca2f4186affd156acd311be1550f6bd",
+      "bytes": 38594,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-43.89e8e99b99.webp",
+      "path": "site-live/external-assets/downloaded/7b3c176a160d41c882e7.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "89e8e99b99ae65df0be13acd149fb1e77c4842ed76231912c1ec60deaed690d9",
+      "bytes": 41792,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-44.402fa6666f.webp",
+      "path": "site-live/external-assets/downloaded/27df7a6246be3679bbb0.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "402fa6666f42b1893e63c0d37bca62db3303e9aa09fda9bd0a349acee9e680fb",
+      "bytes": 35734,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-45.ddbc994837.webp",
+      "path": "site-live/external-assets/downloaded/c1a8bc8a31bb1002ec53.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "ddbc994837de6100239ad4ee1ea78aa267117a6753c0da43f84f01beba283fe3",
+      "bytes": 41618,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-46.723855217f.webp",
+      "path": "site-live/external-assets/downloaded/fe3c5ef1b1489a18bf8e.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "723855217f66465c48209c14143fbc161fee8ecedc031bb85cdfbc348569b185",
+      "bytes": 42188,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-47.e8db92dd05.webp",
+      "path": "site-live/external-assets/downloaded/fd41c2e56f9882d73462.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "e8db92dd057780c73d4c78d92a56821ac31c84a86636042a23134918bbd6bcb7",
+      "bytes": 35812,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-48.587ec8569d.webp",
+      "path": "site-live/external-assets/downloaded/66b127ece047816f63e2.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "587ec8569d50a421592c0d3b127cc77797171f2991989875f3ce1bf79bef557c",
+      "bytes": 37572,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-49.d929f9a6b6.webp",
+      "path": "site-live/external-assets/downloaded/ef00c0ae8387872dc222.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "d929f9a6b6ce29afcd17f1b28d43af68c080a962707d8a4754e616b51825d4e8",
+      "bytes": 35988,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-50.33b95d18b1.webp",
+      "path": "site-live/external-assets/downloaded/a58f45eb5e5f31dbbc8b.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "33b95d18b12903a621110726383c3df6bab483e0899f1aed5a1704312558f6d6",
+      "bytes": 36550,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-51.989b354c65.webp",
+      "path": "site-live/external-assets/downloaded/53c929ed79d3cd12d701.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "989b354c655879573a579b14bda4d27ff5eb9d72637772c8024ae4f84ecf3c91",
+      "bytes": 36290,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-52.a6103330ce.webp",
+      "path": "site-live/external-assets/downloaded/e3c9d93537361395c88b.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "a6103330cea5b5c4295a1d539ec8513378af349b443d2be8df0cc37ac6704a9b",
+      "bytes": 36238,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-53.73d75c5582.webp",
+      "path": "site-live/external-assets/downloaded/689828f3b443f9b51529.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "73d75c5582d46dbe07effc23e2e5be1cb22c2388a2a6ffba84c3553dccf03907",
+      "bytes": 40684,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-54.b913aac1c9.webp",
+      "path": "site-live/external-assets/downloaded/40842d66906ad06cd4e4.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "b913aac1c9c52d70f42e196330f33ff69616b3757165ba1c0fed419b78869d1d",
+      "bytes": 38912,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-55.88680adfab.webp",
+      "path": "site-live/external-assets/downloaded/9c515612b66426bc5da7.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "88680adfabcfaade506bb85198bb3e350a2141e42b5683429bddf8f348cc2578",
+      "bytes": 42218,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-56.9928b3900c.webp",
+      "path": "site-live/external-assets/downloaded/42e52b4e2812d194bcf8.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "9928b3900cd680f616a8ac01e279ea08a0a4de19a49fc73d89e08d25bdff517e",
+      "bytes": 40982,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team-certificates-20261126/cert-57.89618a0951.webp",
+      "path": "site-live/external-assets/downloaded/85ec17e24016e9d96780.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1604,
+        1756
+      ],
+      "status": "saved",
+      "sha256": "89618a095180821fb5b15043d158f7d615e3962a4480d6c7f937ddb24abf499b",
+      "bytes": 42300,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/team/crew_project_roles_v1.bf41986e97.js",
+      "path": "site-live/external-assets/downloaded/11276bd206ccac129075.js",
+      "categories": [
+        "js"
+      ],
+      "landing_ids": [
+        1796
+      ],
+      "status": "saved",
+      "sha256": "e5239de871a1cc53bb8d67c75530e66c8ca8155a7c15a2fd584b5f1b7be63ea0",
+      "bytes": 4920,
+      "content_type": "application/javascript",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/vitaliy-certificates-20261126/vitaliy-seo-thumb.ed96acf816.webp",
+      "path": "site-live/external-assets/downloaded/f317a0692cfbf0b17aec.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1756
+      ],
+      "status": "saved",
+      "sha256": "ed96acf816e447324eac2ad19ebaf33da03894f73a2edd69b1368598d0fbecec",
+      "bytes": 50004,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    },
+    {
+      "url": "https://b24sites.storage.yandexcloud.net/b24.pro/vitaliy-certificates-20261126/vitaliy-target-thumb.3ff82c8396.webp",
+      "path": "site-live/external-assets/downloaded/0c7e164ea8933e2c5275.webp",
+      "categories": [
+        "images"
+      ],
+      "landing_ids": [
+        1756
+      ],
+      "status": "saved",
+      "sha256": "3ff82c83968a9df125b7f39ea869661b89082cf2ddcb96163412b496ab951ece",
+      "bytes": 46456,
+      "content_type": "image/webp",
+      "source": "downloaded"
+    }
+  ]
+}
