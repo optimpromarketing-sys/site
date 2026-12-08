@@ -15,15 +15,18 @@ from urllib.parse import urlsplit
 ROOT = pathlib.Path("site-live/external-assets")
 DEST = ROOT / "downloaded"
 INDEX = ROOT / "download-result.json"
-ALLOWED_HOST = "b24sites.storage.yandexcloud.net"
+ALLOWED_PREFIXES = {
+    "b24sites.storage.yandexcloud.net": "/b24.pro/",
+    "cdn-ru.bitrix24.ru": "/b1445091/",
+    "cases.b24.pro": "/wp-content/uploads/",
+}
 EXTENSIONS = {".js", ".css", ".png", ".jpg", ".jpeg", ".webp", ".svg", ".gif", ".avif"}
 MAX_FILE_BYTES = 12 * 1024 * 1024
 MAX_TOTAL_BYTES = 175 * 1024 * 1024
 
 class SafeRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        parsed = urlsplit(newurl)
-        if parsed.scheme != "https" or parsed.hostname != ALLOWED_HOST or not parsed.path.startswith("/b24.pro/"):
+        if not allowed(newurl):
             raise ValueError("redirect leaves b24.pro-owned storage")
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
@@ -35,8 +38,8 @@ def digest(data):
 def allowed(url):
     p = urlsplit(url)
     suffix = pathlib.PurePosixPath(p.path).suffix.lower()
-    return (p.scheme == "https" and p.hostname == ALLOWED_HOST
-            and p.path.startswith("/b24.pro/") and p.username is None
+    return (p.scheme == "https" and p.hostname in ALLOWED_PREFIXES
+            and p.path.startswith(ALLOWED_PREFIXES[p.hostname]) and p.username is None
             and p.password is None and p.port is None and suffix in EXTENSIONS)
 
 def gather():
@@ -75,7 +78,7 @@ def main():
                     req = urllib.request.Request(url, headers={
                         "User-Agent": "OptimPro-site-backup/1.0", "Accept": "*/*"})
                     with OPENER.open(req, timeout=30) as resp:
-                        if urlsplit(resp.url).hostname != ALLOWED_HOST:
+                        if not allowed(resp.url):
                             raise ValueError("unexpected origin")
                         content_type = resp.headers.get("Content-Type", "").split(";")[0].strip().lower()
                         body = resp.read(MAX_FILE_BYTES + 1)
@@ -101,7 +104,7 @@ def main():
 
     result = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "scope": "owned files from b24sites.storage.yandexcloud.net/b24.pro/ only",
+        "scope": "b24.pro-owned object storage, site-portal Bitrix24 CDN uploads, and cases.b24.pro uploads",
         "source": "site-live/external-assets/inventory-*.json",
         "disclaimer": "Only file bytes and hashes are backed up; no URLs in site HTML are rewritten.",
         "target_urls": len(urls),
