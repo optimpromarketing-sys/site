@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T09:12:08.985939+00:00",
+  "generated_at": "2026-12-08T09:13:24.142996+00:00",
   "source": "public HTML response from b24.pro; no authenticated editor source",
   "pages_targeted": 80,
   "blocks_targeted": 331,
-  "pages_saved": 70,
-  "pages_failed": 10,
-  "matched_anchor_count": 148,
+  "pages_saved": 79,
+  "pages_failed": 1,
+  "matched_anchor_count": 166,
   "missing_anchor_count": 2,
   "notes": [
     "These are full published pages, including shared header and footer, not editor block source.",
@@ -111,6 +111,7 @@
       "landing_id": 1362,
       "title": "Оптим|Трудозатраты Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/optimtrudozatraty/Litsenzionnoesoglashenie /",
+      "requested_url": "https://b24.pro/prilozheniya/optimtrudozatraty/Litsenzionnoesoglashenie%20/",
       "missing_html_block_ids": [
         26772,
         26630,
@@ -122,8 +123,22 @@
         26662,
         26666
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/optimtrudozatraty/Litsenzionnoesoglashenie /' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1362.html",
+      "bytes": 146107,
+      "block_anchors_matched": [],
+      "block_anchors_unchecked": [
+        26772,
+        26630,
+        26638,
+        26642,
+        26650,
+        26654,
+        26658,
+        26662,
+        26666
+      ],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1366,
@@ -193,6 +208,7 @@
       "landing_id": 1370,
       "title": "Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/optimgpt/Litsenzionnoesoglashenie /",
+      "requested_url": "https://b24.pro/prilozheniya/optimgpt/Litsenzionnoesoglashenie%20/",
       "missing_html_block_ids": [
         26848,
         26850,
@@ -204,8 +220,22 @@
         26862,
         26864
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/optimgpt/Litsenzionnoesoglashenie /' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1370.html",
+      "bytes": 145813,
+      "block_anchors_matched": [],
+      "block_anchors_unchecked": [
+        26848,
+        26850,
+        26852,
+        26854,
+        26856,
+        26858,
+        26860,
+        26862,
+        26864
+      ],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1380,
@@ -243,6 +273,7 @@
       "landing_id": 1382,
       "title": "Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/tetris/Litsenzionnoesoglashenie /",
+      "requested_url": "https://b24.pro/prilozheniya/tetris/Litsenzionnoesoglashenie%20/",
       "missing_html_block_ids": [
         27052,
         27054,
@@ -254,13 +285,28 @@
         27066,
         27068
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/tetris/Litsenzionnoesoglashenie /' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1382.html",
+      "bytes": 145937,
+      "block_anchors_matched": [],
+      "block_anchors_unchecked": [
+        27052,
+        27054,
+        27056,
+        27058,
+        27060,
+        27062,
+        27064,
+        27066,
+        27068
+      ],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1386,
       "title": "Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/optimperevodchikvol/Litsenzionnoesoglashenie /",
+      "requested_url": "https://b24.pro/prilozheniya/optimperevodchikvol/Litsenzionnoesoglashenie%20/",
       "missing_html_block_ids": [
         27092,
         27094,
@@ -272,8 +318,22 @@
         27106,
         27108
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/optimperevodchikvol/Litsenzionnoesoglashenie /' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1386.html",
+      "bytes": 146058,
+      "block_anchors_matched": [],
+      "block_anchors_unchecked": [
+        27092,
+        27094,
+        27096,
+        27098,
+        27100,
+        27102,
+        27104,
+        27106,
+        27108
+      ],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1388,
@@ -399,6 +459,7 @@
       "landing_id": 1416,
       "title": "Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/geotreker/Litsenzionnoesoglashenie /",
+      "requested_url": "https://b24.pro/prilozheniya/geotreker/Litsenzionnoesoglashenie%20/",
       "missing_html_block_ids": [
         27482,
         27484,
@@ -410,8 +471,22 @@
         27496,
         27498
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/geotreker/Litsenzionnoesoglashenie /' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1416.html",
+      "bytes": 145978,
+      "block_anchors_matched": [],
+      "block_anchors_unchecked": [
+        27482,
+        27484,
+        27486,
+        27488,
+        27490,
+        27492,
+        27494,
+        27496,
+        27498
+      ],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1424,
@@ -589,6 +664,7 @@
       "landing_id": 1476,
       "title": "Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/optimraspoznavaniedokumentovrf/Litsenzionnoesoglashenie /",
+      "requested_url": "https://b24.pro/prilozheniya/optimraspoznavaniedokumentovrf/Litsenzionnoesoglashenie%20/",
       "missing_html_block_ids": [
         27974,
         27976,
@@ -600,8 +676,22 @@
         27988,
         27990
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/optimraspoznavaniedokumentovrf/Litsenzionnoesoglashenie /' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1476.html",
+      "bytes": 146217,
+      "block_anchors_matched": [],
+      "block_anchors_unchecked": [
+        27974,
+        27976,
+        27978,
+        27980,
+        27982,
+        27984,
+        27986,
+        27988,
+        27990
+      ],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1478,
@@ -639,6 +729,7 @@
       "landing_id": 1482,
       "title": "Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/optimtsifrovoysotrudnikkvalifikator/Litsenzionnoesoglashenie /",
+      "requested_url": "https://b24.pro/prilozheniya/optimtsifrovoysotrudnikkvalifikator/Litsenzionnoesoglashenie%20/",
       "missing_html_block_ids": [
         28082,
         28084,
@@ -650,8 +741,22 @@
         28096,
         28098
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/optimtsifrovoysotrudnikkvalifikator/Litsenzionnoesoglashenie /' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1482.html",
+      "bytes": 146214,
+      "block_anchors_matched": [],
+      "block_anchors_unchecked": [
+        28082,
+        28084,
+        28086,
+        28088,
+        28090,
+        28092,
+        28094,
+        28096,
+        28098
+      ],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1484,
@@ -1149,6 +1254,7 @@
       "landing_id": 1554,
       "title": "Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/podgotovkakp/Litsenzionnoesoglashenie _kjlv/",
+      "requested_url": "https://b24.pro/prilozheniya/podgotovkakp/Litsenzionnoesoglashenie%20_kjlv/",
       "missing_html_block_ids": [
         28520,
         28522,
@@ -1160,8 +1266,22 @@
         28534,
         28536
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/podgotovkakp/Litsenzionnoesoglashenie _kjlv/' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1554.html",
+      "bytes": 146026,
+      "block_anchors_matched": [
+        28520,
+        28522,
+        28524,
+        28526,
+        28528,
+        28530,
+        28532,
+        28534,
+        28536
+      ],
+      "block_anchors_unchecked": [],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1564,
@@ -1231,6 +1351,7 @@
       "landing_id": 1570,
       "title": "Лицензионное соглашение",
       "url": "https://b24.pro/prilozheniya/optimtelemost/Litsenzionnoesoglashenie /",
+      "requested_url": "https://b24.pro/prilozheniya/optimtelemost/Litsenzionnoesoglashenie%20/",
       "missing_html_block_ids": [
         28660,
         28662,
@@ -1242,8 +1363,22 @@
         28674,
         28676
       ],
-      "status": "failed",
-      "error": "URL can't contain control characters. '/prilozheniya/optimtelemost/Litsenzionnoesoglashenie /' (found at least ' ')"
+      "status": "saved_rendered_html",
+      "path": "site-live/rendered-archive/pages/1570.html",
+      "bytes": 146033,
+      "block_anchors_matched": [
+        28660,
+        28662,
+        28664,
+        28666,
+        28668,
+        28670,
+        28672,
+        28674,
+        28676
+      ],
+      "block_anchors_unchecked": [],
+      "block_anchors_not_found": []
     },
     {
       "landing_id": 1590,
@@ -1387,6 +1522,7 @@
       "landing_id": 1796,
       "title": "Header",
       "url": "https://b24.pro/team/header_jidz/",
+      "requested_url": "https://b24.pro/team/header_jidz/",
       "missing_html_block_ids": [
         31470
       ],
