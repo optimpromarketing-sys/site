@@ -1,0 +1,30 @@
+name: Archive public b24.pro pages
+on:
+  push:
+    paths:
+      - ".github/workflows/archive-b24-public.yml"
+      - "scripts/archive_b24_public.py"
+      - "site-live/rendered-archive/targets.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch published page HTML
+        run: python scripts/archive_b24_public.py
+      - name: Commit verified fetched pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site-live/rendered-archive/pages site-live/rendered-archive/result.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive published HTML of b24.pro pages with missing block source"
+            git push
+          fi

@@ -1,0 +1,2301 @@
+{
+  "site_id": 238,
+  "source": "Bitrix24 published page URLs",
+  "pages": [
+    {
+      "landing_id": 1036,
+      "title": "Коробочная версия Битрикс24",
+      "url": "https://b24.pro/box/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 21274,
+          "anchor": "b21260",
+          "code": "27.one_col_fix_title_and_text_2"
+        },
+        {
+          "id": 32734,
+          "anchor": "b32732",
+          "code": "11.3.tariffs24"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1064,
+      "title": "Блог",
+      "url": "https://b24.pro/blog/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 21606,
+          "anchor": "b21604",
+          "code": "27.3.one_col_fix_title"
+        },
+        {
+          "id": 21594,
+          "anchor": "b21592",
+          "code": "20.1.two_cols_fix_img_title_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1066,
+      "title": "Пост",
+      "url": "https://b24.pro/blog/novostdetalno/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27206,
+          "anchor": "b27204",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 27190,
+          "anchor": "b27188",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 27202,
+          "anchor": "b27200",
+          "code": "27.4.one_col_fix_text"
+        },
+        {
+          "id": 27184,
+          "anchor": "b27182",
+          "code": "15.3.social_circles_black_white"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1068,
+      "title": "Снимок дня",
+      "url": "https://b24.pro/stati/day_photo/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 21626,
+          "anchor": "b21624",
+          "code": "01.big_with_text_2"
+        },
+        {
+          "id": 21630,
+          "anchor": "b21628",
+          "code": "08.4.fix_title_and_text"
+        },
+        {
+          "id": 21638,
+          "anchor": "b21636",
+          "code": "57.text_with_factoid_right"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1180,
+      "title": "Договора - оферты компании Оптим Про",
+      "url": "https://b24.pro/oferta_all/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 23160,
+          "anchor": "b23158",
+          "code": "37.1.two_img_with_text_blocks"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1362,
+      "title": "Оптим|Трудозатраты Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/optimtrudozatraty/Litsenzionnoesoglashenie /",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 26772,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 26630,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26638,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26642,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26650,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26654,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26658,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26662,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26666,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1366,
+      "title": "Оптим|Трудозатраты Политика конфиденциальности",
+      "url": "https://b24.pro/prilozheniya/optimtrudozatraty/Politikakonfidentsialnosti/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 26776,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 26730,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26732,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26734,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26736,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26738,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26740,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26742,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26744,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1368,
+      "title": "Политика конфиденциальности",
+      "url": "https://b24.pro/prilozheniya/optimgpt/Politikakonfidentsialnosti/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 26812,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 26814,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26816,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26818,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26820,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26822,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26824,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26826,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26828,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1370,
+      "title": "Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/optimgpt/Litsenzionnoesoglashenie /",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 26848,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 26850,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26852,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26854,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26856,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26858,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26860,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26862,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 26864,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1380,
+      "title": "Политика конфиденциальности",
+      "url": "https://b24.pro/prilozheniya/tetris/Politikakonfidentsialnosti/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27016,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 27018,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27020,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27022,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27024,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27026,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27028,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27030,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27032,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1382,
+      "title": "Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/tetris/Litsenzionnoesoglashenie /",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27052,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 27054,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27056,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27058,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27060,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27062,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27064,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27066,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27068,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1386,
+      "title": "Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/optimperevodchikvol/Litsenzionnoesoglashenie /",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27092,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 27094,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27096,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27098,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27100,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27102,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27104,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27106,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27108,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1388,
+      "title": "Политика конфиденциальности",
+      "url": "https://b24.pro/prilozheniya/optimperevodchikvol/Politikakonfidentsialnosti/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27128,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 27130,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27132,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27134,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27136,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27138,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27140,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27142,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27144,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1390,
+      "title": "Блог",
+      "url": "https://b24.pro/blog_hqom/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 33082,
+          "anchor": "b33080",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1394,
+      "title": "Пост 5 точек, где HR-процесс теряет деньги прямо сейчас",
+      "url": "https://b24.pro/blog/post_qsdc/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27210,
+          "anchor": "b27208",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 27214,
+          "anchor": "b27212",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 27218,
+          "anchor": "b27216",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1396,
+      "title": "Пост Сотрудник вышел, а доступов нет. Уже третий день",
+      "url": "https://b24.pro/blog/post_qsdc_bgdk/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27232,
+          "anchor": "b27224",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 27234,
+          "anchor": "b27226",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 27236,
+          "anchor": "b27228",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1414,
+      "title": "Политика конфиденциальности",
+      "url": "https://b24.pro/prilozheniya/geotreker/Politikakonfidentsialnosti/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27446,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 27448,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27450,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27452,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27454,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27456,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27458,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27460,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27462,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1416,
+      "title": "Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/geotreker/Litsenzionnoesoglashenie /",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27482,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 27484,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27486,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27488,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27490,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27492,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27494,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27496,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27498,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1424,
+      "title": "«25% сотрудников увольняются на испытательном. И никто не знает почему»",
+      "url": "https://b24.pro/blog/post_qsdc_bgdk_thec/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27682,
+          "anchor": "b27676",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 27684,
+          "anchor": "b27678",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 27686,
+          "anchor": "b27680",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1426,
+      "title": "HR-портал — это дорого и долго. Нам пока не нужно",
+      "url": "https://b24.pro/blog/post_qsdc_reib/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27710,
+          "anchor": "b27708",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 27696,
+          "anchor": "b27690",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 27698,
+          "anchor": "b27692",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1428,
+      "title": "Зарплата идет, работы нет. Почему так происходит?",
+      "url": "https://b24.pro/blog/post_qsdc_bgdk_thec_dymn/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27718,
+          "anchor": "b27712",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 27720,
+          "anchor": "b27714",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 27722,
+          "anchor": "b27716",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1430,
+      "title": "Каждый второй зумер меняет работу раз в год. Средний срок на одном месте — чуть больше года.",
+      "url": "https://b24.pro/blog/post_qsdc_bgdk_thec_dymn_hvcq/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27730,
+          "anchor": "b27724",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 27732,
+          "anchor": "b27726",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 27734,
+          "anchor": "b27728",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1432,
+      "title": "Что делать с Hr процессом в битрикс24",
+      "url": "https://b24.pro/blog/post_qsdc_reib_cygu/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27742,
+          "anchor": "b27736",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 27744,
+          "anchor": "b27738",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 27746,
+          "anchor": "b27740",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1468,
+      "title": "Мессенджер",
+      "url": "https://b24.pro/instrumenty/Messenger/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28154,
+          "anchor": "b28152",
+          "code": "html"
+        },
+        {
+          "id": 32872,
+          "anchor": "b32756",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1470,
+      "title": "Video calls",
+      "url": "https://b24.pro/instrumenty/Videocalls/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27946,
+          "anchor": "b27944",
+          "code": "html"
+        },
+        {
+          "id": 32882,
+          "anchor": "b32778",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1472,
+      "title": "Коллабы",
+      "url": "https://b24.pro/instrumenty/Collaborations/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27950,
+          "anchor": "b27948",
+          "code": "html"
+        },
+        {
+          "id": 32874,
+          "anchor": "b32764",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1474,
+      "title": "AI in Bitrix24",
+      "url": "https://b24.pro/instrumenty/AIinBitrix24/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27954,
+          "anchor": "b27952",
+          "code": "html"
+        },
+        {
+          "id": 32866,
+          "anchor": "b32784",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1476,
+      "title": "Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/optimraspoznavaniedokumentovrf/Litsenzionnoesoglashenie /",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 27974,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 27976,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27978,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27980,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27982,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27984,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27986,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27988,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 27990,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1478,
+      "title": "Политика конфиденциальности",
+      "url": "https://b24.pro/prilozheniya/optimraspoznavaniedokumentovrf/Politikakonfidentsialnosti/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28010,
+          "anchor": "b27992",
+          "code": "repo_978"
+        },
+        {
+          "id": 28012,
+          "anchor": "b27994",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28014,
+          "anchor": "b27996",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28016,
+          "anchor": "b27998",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28018,
+          "anchor": "b28000",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28020,
+          "anchor": "b28002",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28022,
+          "anchor": "b28004",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28024,
+          "anchor": "b28006",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28026,
+          "anchor": "b28008",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1482,
+      "title": "Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/optimtsifrovoysotrudnikkvalifikator/Litsenzionnoesoglashenie /",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28082,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 28084,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28086,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28088,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28090,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28092,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28094,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28096,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28098,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1484,
+      "title": " нормальный процесс выхода нового сотрудника",
+      "url": "https://b24.pro/blog/post_qsdc_reib_cygu_gfyo/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28106,
+          "anchor": "b28100",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 28108,
+          "anchor": "b28102",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 28110,
+          "anchor": "b28104",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1486,
+      "title": "Вебинар Цифровой HR портал",
+      "url": "https://b24.pro/blog/post_qsdc_reib_cygu_gfyo_vdca/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28118,
+          "anchor": "b28112",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 28120,
+          "anchor": "b28114",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 28122,
+          "anchor": "b28116",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1488,
+      "title": "99% работодателей сталкивались с накруткой опыта в резюме.",
+      "url": "https://b24.pro/blog/post_qsdc_reib_cygu_gfyo_vdca_ifsx/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28134,
+          "anchor": "b28128",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 28136,
+          "anchor": "b28130",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 28138,
+          "anchor": "b28132",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1490,
+      "title": "Вебинар Цифровой HR портал",
+      "url": "https://b24.pro/blog/post_qsdc_reib_cygu_gfyo_vdca_ifsx_nyiv/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28146,
+          "anchor": "b28140",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 28148,
+          "anchor": "b28142",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 28150,
+          "anchor": "b28144",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1492,
+      "title": "AI-агенты",
+      "url": "https://b24.pro/instrumenty/AIinBitrix24_xwfb/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28158,
+          "anchor": "b28156",
+          "code": "html"
+        },
+        {
+          "id": 32864,
+          "anchor": "b32758",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1494,
+      "title": "MCP",
+      "url": "https://b24.pro/instrumenty/AIinBitrix24_MCP/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28162,
+          "anchor": "b28160",
+          "code": "html"
+        },
+        {
+          "id": 32868,
+          "anchor": "b32762",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1498,
+      "title": "BitrixGPT + маркетплейс",
+      "url": "https://b24.pro/instrumenty/BitrixGPT+Marketplace/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28174,
+          "anchor": "b28172",
+          "code": "html"
+        },
+        {
+          "id": 32892,
+          "anchor": "b32890",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1502,
+      "title": "Совместная работа",
+      "url": "https://b24.pro/instrumenty/Collaboration/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28182,
+          "anchor": "b28180",
+          "code": "html"
+        },
+        {
+          "id": 32838,
+          "anchor": "b32806",
+          "code": "html"
+        },
+        {
+          "id": 32836,
+          "anchor": "b32770",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1508,
+      "title": "CRM",
+      "url": "https://b24.pro/instrumenty/CRM/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28258,
+          "anchor": "b28256",
+          "code": "html"
+        },
+        {
+          "id": 32796,
+          "anchor": "b32794",
+          "code": "html"
+        },
+        {
+          "id": 32750,
+          "anchor": "b32746",
+          "code": "html"
+        },
+        {
+          "id": 32748,
+          "anchor": "b32740",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1518,
+      "title": "1С",
+      "url": "https://b24.pro/instrumenty/1C/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28302,
+          "anchor": "b28300",
+          "code": "html"
+        },
+        {
+          "id": 32846,
+          "anchor": "b32810",
+          "code": "html"
+        },
+        {
+          "id": 32844,
+          "anchor": "b32766",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1520,
+      "title": "Складской учёт",
+      "url": "https://b24.pro/instrumenty/Warehouse_accounting/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28306,
+          "anchor": "b28304",
+          "code": "html"
+        },
+        {
+          "id": 32854,
+          "anchor": "b32814",
+          "code": "html"
+        },
+        {
+          "id": 32852,
+          "anchor": "b32782",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1522,
+      "title": "Онлайн-запись",
+      "url": "https://b24.pro/instrumenty/booking_full/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28310,
+          "anchor": "b28308",
+          "code": "html"
+        },
+        {
+          "id": 32858,
+          "anchor": "b32816",
+          "code": "html"
+        },
+        {
+          "id": 32856,
+          "anchor": "b32788",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1524,
+      "title": "BI конструктор",
+      "url": "https://b24.pro/instrumenty/bi_full/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28314,
+          "anchor": "b28312",
+          "code": "html"
+        },
+        {
+          "id": 32826,
+          "anchor": "b32800",
+          "code": "html"
+        },
+        {
+          "id": 32824,
+          "anchor": "b32752",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1526,
+      "title": "Сквозная аналитика",
+      "url": "https://b24.pro/instrumenty/analytics/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28318,
+          "anchor": "b28316",
+          "code": "html"
+        },
+        {
+          "id": 32842,
+          "anchor": "b32802",
+          "code": "html"
+        },
+        {
+          "id": 32840,
+          "anchor": "b32776",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1528,
+      "title": "Скрам",
+      "url": "https://b24.pro/instrumenty/scrum/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28322,
+          "anchor": "b28320",
+          "code": "html"
+        },
+        {
+          "id": 32878,
+          "anchor": "b32772",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1530,
+      "title": "Мобильное приложение",
+      "url": "https://b24.pro/instrumenty/mobile/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28326,
+          "anchor": "b28324",
+          "code": "html"
+        },
+        {
+          "id": 32876,
+          "anchor": "b32786",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1532,
+      "title": "Битрикс24 Потоки + AI",
+      "url": "https://b24.pro/instrumenty/flowAI/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32880,
+          "anchor": "b32780",
+          "code": "html"
+        },
+        {
+          "id": 32998,
+          "anchor": "b32948",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1534,
+      "title": "Таск-менеджер",
+      "url": "https://b24.pro/instrumenty/tasks/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28334,
+          "anchor": "b28332",
+          "code": "html"
+        },
+        {
+          "id": 32834,
+          "anchor": "b32808",
+          "code": "html"
+        },
+        {
+          "id": 32832,
+          "anchor": "b32790",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1536,
+      "title": "Автоматизация и роботизация",
+      "url": "https://b24.pro/instrumenty/robotization/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28338,
+          "anchor": "b28336",
+          "code": "html"
+        },
+        {
+          "id": 32822,
+          "anchor": "b32798",
+          "code": "html"
+        },
+        {
+          "id": 32820,
+          "anchor": "b32792",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1538,
+      "title": "Цифровое рабочее место",
+      "url": "https://b24.pro/instrumenty/Digital_Workplace/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28342,
+          "anchor": "b28340",
+          "code": "html"
+        },
+        {
+          "id": 32850,
+          "anchor": "b32812",
+          "code": "html"
+        },
+        {
+          "id": 32848,
+          "anchor": "b32774",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1540,
+      "title": "Битрикс24 КЭДО",
+      "url": "https://b24.pro/instrumenty/KEDO/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28346,
+          "anchor": "b28344",
+          "code": "html"
+        },
+        {
+          "id": 32862,
+          "anchor": "b32818",
+          "code": "html"
+        },
+        {
+          "id": 32860,
+          "anchor": "b32754",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1542,
+      "title": "Конструктор сайтов",
+      "url": "https://b24.pro/instrumenty/Website_Builder/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28350,
+          "anchor": "b28348",
+          "code": "html"
+        },
+        {
+          "id": 32870,
+          "anchor": "b32768",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1550,
+      "title": "Политика конфиденциальности копия",
+      "url": "https://b24.pro/prilozheniya/optimtsifrovoysotrudnikkvalifikator/Politikakonfidentsialnosti_esjz/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28448,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 28450,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28452,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28454,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28456,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28458,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28460,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28462,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28464,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1552,
+      "title": "Политика конфиденциальности копия",
+      "url": "https://b24.pro/prilozheniya/podgotovkakp/Politikakonfidentsialnosti_esjz/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28484,
+          "anchor": null,
+          "code": "repo_978"
+        },
+        {
+          "id": 28486,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28488,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28490,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28492,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28494,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28496,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28498,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28500,
+          "anchor": null,
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1554,
+      "title": "Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/podgotovkakp/Litsenzionnoesoglashenie _kjlv/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28520,
+          "anchor": "b28502",
+          "code": "repo_978"
+        },
+        {
+          "id": 28522,
+          "anchor": "b28504",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28524,
+          "anchor": "b28506",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28526,
+          "anchor": "b28508",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28528,
+          "anchor": "b28510",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28530,
+          "anchor": "b28512",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28532,
+          "anchor": "b28514",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28534,
+          "anchor": "b28516",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28536,
+          "anchor": "b28518",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1564,
+      "title": "Возможности Битрикс24",
+      "url": "https://b24.pro/instrumenty/All/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32744,
+          "anchor": "b32742",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1566,
+      "title": "Политика конфиденциальности",
+      "url": "https://b24.pro/partner_tg_policy/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28604,
+          "anchor": "b28602",
+          "code": "27.4.one_col_fix_text"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1568,
+      "title": "Политика конфиденциальности копия",
+      "url": "https://b24.pro/prilozheniya/optimtelemost/Politikakonfidentsialnosti_esjz/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28624,
+          "anchor": "b28606",
+          "code": "repo_978"
+        },
+        {
+          "id": 28626,
+          "anchor": "b28608",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28628,
+          "anchor": "b28610",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28630,
+          "anchor": "b28612",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28632,
+          "anchor": "b28614",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28634,
+          "anchor": "b28616",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28636,
+          "anchor": "b28618",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28638,
+          "anchor": "b28620",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28640,
+          "anchor": "b28622",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1570,
+      "title": "Лицензионное соглашение",
+      "url": "https://b24.pro/prilozheniya/optimtelemost/Litsenzionnoesoglashenie /",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 28660,
+          "anchor": "b28642",
+          "code": "repo_978"
+        },
+        {
+          "id": 28662,
+          "anchor": "b28644",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28664,
+          "anchor": "b28646",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28666,
+          "anchor": "b28648",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28668,
+          "anchor": "b28650",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28670,
+          "anchor": "b28652",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28672,
+          "anchor": "b28654",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28674,
+          "anchor": "b28656",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        },
+        {
+          "id": 28676,
+          "anchor": "b28658",
+          "code": "04.7.one_col_fix_with_title_and_text_2"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1590,
+      "title": "21 смарт-процесс",
+      "url": "https://b24.pro/keysy/21_smart_processes/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32712,
+          "anchor": "b32710",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1604,
+      "title": "Оптим про",
+      "url": "https://b24.pro/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32730,
+          "anchor": "b32728",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1612,
+      "title": "Контакт центр",
+      "url": "https://b24.pro/instrumenty/contact-center/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 29064,
+          "anchor": "b29062",
+          "code": "html"
+        },
+        {
+          "id": 32830,
+          "anchor": "b32804",
+          "code": "html"
+        },
+        {
+          "id": 32828,
+          "anchor": "b32760",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1758,
+      "title": "Фотографии",
+      "url": "https://b24.pro/team/photo_111/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 30860,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31402,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31518,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31404,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31406,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31438,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31408,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31410,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31516,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31412,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31416,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31440,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31414,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31418,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31442,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31420,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31422,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31444,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31424,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31426,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31446,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31428,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31430,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31448,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31432,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31434,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31450,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31436,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31512,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31514,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31454,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31452,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31456,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31460,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        },
+        {
+          "id": 31458,
+          "anchor": null,
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 31462,
+          "anchor": null,
+          "code": "45.2.gallery_app_with_slider"
+        }
+      ],
+      "from_additional_pages": true
+    },
+    {
+      "landing_id": 1796,
+      "title": "Header",
+      "url": "https://b24.pro/team/header_jidz/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 31470,
+          "anchor": "b31464",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1798,
+      "title": "Footer",
+      "url": "https://b24.pro/team/footer/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 31474,
+          "anchor": "b31466",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1828,
+      "title": "СК «Богатырь»: продажи, документы и работа бригад в Битрикс24",
+      "url": "https://b24.pro/keysy/sk-bogatyr/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32664,
+          "anchor": "b32662",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1830,
+      "title": "ИП Авдонин: кандидаты и коммуникации в одной CRM",
+      "url": "https://b24.pro/keysy/ip-avdonin/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32668,
+          "anchor": "b32666",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1832,
+      "title": "ИП Катаев: управление строительными проектами по сценарию",
+      "url": "https://b24.pro/keysy/ip-kataev/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32672,
+          "anchor": "b32670",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1834,
+      "title": "Альфа Квест: сбор обратной связи в Битрикс24",
+      "url": "https://b24.pro/keysy/alfa-kvest-feedback/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32676,
+          "anchor": "b32674",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1836,
+      "title": "Альфа Квест: поломки и отчёты по паркам в одной системе",
+      "url": "https://b24.pro/keysy/alfa-kvest-maintenance/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32680,
+          "anchor": "b32678",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1838,
+      "title": "Бест Импортейд Карс: автомобили и сделки — в одном Битрикс24",
+      "url": "https://b24.pro/keysy/best-imported-cars/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32602,
+          "anchor": "b32598",
+          "code": "html"
+        },
+        {
+          "id": 32684,
+          "anchor": "b32682",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1840,
+      "title": "Альфа Квест: руководитель анализирует продажи в одном BI-отчёте",
+      "url": "https://b24.pro/keysy/alfa-kvest-sales-bi/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32688,
+          "anchor": "b32686",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1842,
+      "title": "Мельцер Групп: письма клиентов превращаются в задачи с ответственными",
+      "url": "https://b24.pro/keysy/meltser-client-requests/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32692,
+          "anchor": "b32690",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1844,
+      "title": "НИИ ЭМ: проект, договоры и расчёты связали в Битрикс24",
+      "url": "https://b24.pro/keysy/nii-em-project-finance/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32696,
+          "anchor": "b32694",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1846,
+      "title": "ФК «Сибирь»: документы согласуют по маршрутам в Битрикс24",
+      "url": "https://b24.pro/keysy/fc-sibir-approvals/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32700,
+          "anchor": "b32698",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1848,
+      "title": "Альфа Квест: работу с клиентами перенесли из amoCRM в Битрикс24",
+      "url": "https://b24.pro/keysy/alfa-kvest-migration/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32704,
+          "anchor": "b32702",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1850,
+      "title": "НИИ ЭМ: договорные документы формируются из данных CRM",
+      "url": "https://b24.pro/keysy/nii-em-document-templates/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 32708,
+          "anchor": "b32706",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1860,
+      "title": "Согласие на обработку персональных данных",
+      "url": "https://b24.pro/personal-data-consent/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 33046,
+          "anchor": "b33044",
+          "code": "html"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1862,
+      "title": "Пост копия",
+      "url": "https://b24.pro/blog/vnedrenie-bitriks24-v-srednem-i-krupnom-biznese/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 33056,
+          "anchor": "b33048",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 33058,
+          "anchor": "b33050",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 33060,
+          "anchor": "b33052",
+          "code": "27.4.one_col_fix_text"
+        },
+        {
+          "id": 33062,
+          "anchor": "b33054",
+          "code": "15.3.social_circles_black_white"
+        }
+      ],
+      "from_additional_pages": false
+    },
+    {
+      "landing_id": 1864,
+      "title": "Пост копия",
+      "url": "https://b24.pro/blog/prava-dostupa-bitriks24-nastroyka-roley/",
+      "published_blocks_with_missing_html": [
+        {
+          "id": 33072,
+          "anchor": "b33064",
+          "code": "32.2.2.img_one_big_full__contain"
+        },
+        {
+          "id": 33074,
+          "anchor": "b33066",
+          "code": "04.1.one_col_fix_with_title"
+        },
+        {
+          "id": 33076,
+          "anchor": "b33068",
+          "code": "27.4.one_col_fix_text"
+        },
+        {
+          "id": 33078,
+          "anchor": "b33070",
+          "code": "15.3.social_circles_black_white"
+        }
+      ],
+      "from_additional_pages": false
+    }
+  ]
+}
