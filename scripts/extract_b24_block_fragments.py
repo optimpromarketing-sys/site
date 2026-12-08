@@ -23,7 +23,7 @@ def extract():
     results = []
     statuses = {"anchor_verified": 0, "position_inferred": 0,
                 "anchor_not_found": 0, "page_unavailable": 0,
-                "count_mismatch": 0}
+                "count_mismatch": 0, "rendered_empty": 0}
     OUT.mkdir(parents=True, exist_ok=True)
     for page in targets:
         lid = int(page["landing_id"])
@@ -68,6 +68,8 @@ def extract():
         for block, el, status in fragments:
             block_id = int(block["id"])
             fragment = str(el)
+            if len(fragment) < 100 and not el.get_text(strip=True) and not el.find(["img", "script", "style", "svg", "iframe", "video", "canvas", "form"]):
+                status = "rendered_empty"
             if len(fragment) < 20:
                 results.append({"landing_id": lid, "block_id": block_id,
                                 "status": "anchor_not_found", "reason": "empty fragment"})
@@ -94,6 +96,7 @@ def extract():
         "limitations": [
             "anchor_verified means the published DOM wrapper ID matched Bitrix block metadata; it does not prove editable source equality",
             "position_inferred means the number and order of page block wrappers matched; the mapping to Bitrix block IDs is not independently verified",
+            "A rendered_empty wrapper may indicate that actual content is injected dynamically or is absent",
             "External scripts, CSS, fonts, and dynamic content might not be embedded",
             "Snapshots reflect the archived time and are not continuously synchronized",
         ],
