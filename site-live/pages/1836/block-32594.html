@@ -1,0 +1,567 @@
+<style>.case-page .team-card{margin-top:28px;display:flex;align-items:center;gap:24px;border:1px solid rgba(47,199,247,.55);border-radius:12px;padding:20px 24px;max-width:920px}.case-page .team-photo{width:112px;height:112px;object-fit:cover;border-radius:8px;flex-shrink:0}.case-page .team-info{flex:1}.case-page .team-info h3{font-size:20px}.case-page .team-info p{font-size:14px;line-height:1.5;margin-top:7px}.case-page .team-card .btn{font-size:13px;padding:13px 20px}@media(max-width:600px){.case-page .team-card{flex-wrap:wrap;gap:16px;padding:18px}.case-page .team-photo{width:88px;height:100px}.case-page .team-card .btn{margin-left:104px}}</style><style>
+@font-face{font-family:Montserrat;font-style:normal;font-weight:800;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr70w-Y3tcoqK5.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Montserrat;font-style:normal;font-weight:800;font-display:swap;src:url(https://fonts.gstatic.com/s/montserrat/v29/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCvr73w-Y3tcoqK5.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Open Sans;font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4nY1M2xLER.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Open Sans;font-style:normal;font-weight:400;font-display:swap;src:url(https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4nY1M2xLER.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Open Sans;font-style:normal;font-weight:700;font-display:swap;src:url(https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4nY1M2xLER.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Open Sans;font-style:normal;font-weight:700;font-display:swap;src:url(https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1S4nY1M2xLER.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}#alfakvest-maintenance *{ box-sizing: border-box; margin: 0; padding: 0; }#alfakvest-maintenance.case-page{
+    --bg: linear-gradient(180deg, #ffffff 0%, #eef7fd 100%);
+    --surface: #ffffff;
+    --surface-2: #f5fafe;
+    --border: rgba(47,199,247,0.1);
+    --border-hover: rgba(47,199,247,0.55);
+    --shadow: 0 2px 14px rgba(47,199,247,0.06);
+    --shadow-hover: 0 16px 40px rgba(47,199,247,0.16);
+    --title: #2FC7F7;
+    --eyebrow: #2FC7F7;
+    --heading: #2FC7F7;
+    --text: #44525f;
+    --text-strong: #1b2a3a;
+    --muted: #8a98a8;
+    --accent: #0066CC;
+    --accent-2: #2FC7F7;
+    --divider: rgba(47,199,247,0.1);
+    --glow: rgba(47,199,247,0.12);
+    --chip-bg: #ffffff;
+    --chip-border: rgba(47,199,247,0.15);
+    --toggle-bg: #ffffff;
+    --toggle-border: rgba(47,199,247,0.15);
+    --bad: #7c8a99;
+    --good: #0066CC;
+    --track: rgba(47,199,247,0.07);
+    --quote-bg: linear-gradient(135deg, rgba(47,199,247,0.06), rgba(47,199,247,0.08));
+  }#alfakvest-maintenance.case-page{
+    --bg: linear-gradient(180deg, #0d1b2e 0%, #0a1422 100%);
+    --surface: rgba(255,255,255,0.04);
+    --surface-2: rgba(255,255,255,0.03);
+    --border: rgba(255,255,255,0.1);
+    --border-hover: rgba(47,199,247,0.55);
+    --shadow: 0 2px 14px rgba(0,0,0,0.3);
+    --shadow-hover: 0 16px 46px rgba(0,0,0,0.5);
+    --title: #ffffff;
+    --eyebrow: #2FC7F7;
+    --heading: #ffffff;
+    --text: rgba(255,255,255,0.62);
+    --text-strong: #eaf2ff;
+    --muted: rgba(255,255,255,0.42);
+    --accent: #2FC7F7;
+    --accent-2: #2FC7F7;
+    --divider: rgba(255,255,255,0.1);
+    --glow: rgba(47,199,247,0.16);
+    --chip-bg: rgba(255,255,255,0.05);
+    --chip-border: rgba(255,255,255,0.14);
+    --toggle-bg: rgba(255,255,255,0.06);
+    --toggle-border: rgba(255,255,255,0.16);
+    --bad: rgba(255,255,255,0.45);
+    --good: #2FC7F7;
+    --track: rgba(255,255,255,0.08);
+    --quote-bg: linear-gradient(135deg, rgba(47,199,247,0.1), rgba(47,199,247,0.06));
+  }#alfakvest-maintenance.case-page{
+    font-family: Open Sans, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    padding-top: 100pt;
+    transition: background 0.45s ease, color 0.45s ease;
+  }#alfakvest-maintenance #bg-canvas{ position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }#alfakvest-maintenance .wrap{ max-width: 1040px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }#alfakvest-maintenance h1,#alfakvest-maintenance h2,#alfakvest-maintenance h3,#alfakvest-maintenance .sec-title,#alfakvest-maintenance .cta h2,#alfakvest-maintenance .ft-brand{ font-family: Montserrat, sans-serif; font-weight: 600; }#alfakvest-maintenance .case-topbar{ position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 16px; max-width: 1040px; margin: 0 auto; padding: 0 24px 8px; }#alfakvest-maintenance .back-link{ display: inline-flex; align-items: center; gap: 8px; font-family: Montserrat, sans-serif; font-size: 14px; font-weight: 700; color: var(--accent); text-decoration: none; transition: gap 0.25s ease, color 0.25s ease; }#alfakvest-maintenance .back-link:hover{ gap: 12px; color: var(--accent-2); }#alfakvest-maintenance .back-link svg{ width: 16px; height: 16px; }#alfakvest-maintenance .hero{ padding: 30px 0 60px; }#alfakvest-maintenance .tagrow{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }#alfakvest-maintenance .tag{ font-family: Montserrat, sans-serif; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--chip-bg); border: 1px solid var(--chip-border); border-radius: 999px; padding: 6px 14px; }#alfakvest-maintenance .hero h1{ font-size: clamp(31px, 5vw, 50px); line-height: 1.1; color: var(--title); letter-spacing: -0.015em; max-width: 900px; transition: color 0.4s ease; }#alfakvest-maintenance .hero .lead{ margin-top: 20px; font-size: clamp(16px, 2vw, 19px); line-height: 1.65; color: var(--text); max-width: 720px; }#alfakvest-maintenance .hero-grid{ margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr 0.95fr; gap: 18px; align-items: stretch; }#alfakvest-maintenance .ps-card{ background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 24px; box-shadow: var(--shadow); transition: transform 0.35s cubic-bezier(.23,1,.32,1), box-shadow 0.35s ease; }#alfakvest-maintenance .ps-card:hover{ transform: translateY(-5px); box-shadow: var(--shadow-hover); }#alfakvest-maintenance .ps-card .ps-label{ font-family: Montserrat, sans-serif; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; }#alfakvest-maintenance .ps-card.problem .ps-label{ color: var(--bad); }#alfakvest-maintenance .ps-card.solution .ps-label{ color: var(--good); }#alfakvest-maintenance .ps-card p{ font-size: 15px; line-height: 1.6; color: var(--text-strong); }#alfakvest-maintenance .hero-stat{ background: linear-gradient(120deg, #0066CC, #2FC7F7 90%); background-size: 200% 200%; animation: shimmer 7s ease infinite; border-radius: 10px; padding: 28px 24px; color: #fff; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 14px 36px rgba(47,199,247,0.3); }#alfakvest-maintenance .hero-stat .num{ font-family: Open Sans, sans-serif; font-weight: 800; font-size: 58px; line-height: 1; }#alfakvest-maintenance .hero-stat .cap{ margin-top: 8px; font-size: 14px; line-height: 1.45; opacity: 0.95; }@keyframes shimmer{ 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }#alfakvest-maintenance section.block{ padding: 56px 0; }#alfakvest-maintenance .sec-eyebrow{ font-family: Montserrat, sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--eyebrow); margin-bottom: 12px; }#alfakvest-maintenance .sec-title{ font-size: clamp(24px, 3.4vw, 34px); line-height: 1.18; color: var(--heading); max-width: 760px; transition: color 0.4s ease; }#alfakvest-maintenance .prose{ margin-top: 18px; font-size: 16px; line-height: 1.7; color: var(--text); max-width: 760px; }#alfakvest-maintenance .prose b,#alfakvest-maintenance .prose strong{ color: var(--text-strong); font-weight: 700; }#alfakvest-maintenance .figure{ margin-top: 28px; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--surface-2); box-shadow: var(--shadow); transition: transform 0.4s cubic-bezier(.23,1,.32,1), box-shadow 0.4s ease; }#alfakvest-maintenance .figure:hover{ transform: translateY(-4px) scale(1.005); box-shadow: var(--shadow-hover); }#alfakvest-maintenance .figure img{ display: block; width: 100%; height: auto; }#alfakvest-maintenance .figcap{ padding: 12px 16px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--divider); font-family: Montserrat, sans-serif; font-weight: 600; }#alfakvest-maintenance .fig-2{ margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }#alfakvest-maintenance .en-note{ margin-top: 14px; font-size: 13px; color: var(--muted); }#alfakvest-maintenance .cards-3{ margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }#alfakvest-maintenance .info-card{ background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 24px; box-shadow: var(--shadow); transition: transform 0.35s cubic-bezier(0.23,1,0.32,1), box-shadow 0.35s ease, border-color 0.35s ease; }#alfakvest-maintenance .info-card:hover{ transform: translateY(-6px); box-shadow: var(--shadow-hover); border-color: var(--border-hover); }#alfakvest-maintenance .info-card .ic-ico{ width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: var(--quote-bg); color: var(--accent-2); margin-bottom: 16px; transition: transform 0.35s ease; }#alfakvest-maintenance .info-card:hover .ic-ico{ transform: scale(1.12) rotate(-6deg); }#alfakvest-maintenance .info-card .ic-ico svg{ width: 22px; height: 22px; }#alfakvest-maintenance .info-card h3{ font-size: 17px; color: var(--heading); margin-bottom: 8px; }#alfakvest-maintenance .info-card p{ font-size: 14px; line-height: 1.6; color: var(--text); }#alfakvest-maintenance .quote{ margin-top: 32px; background: var(--quote-bg); border: 1px solid var(--border); border-left: 4px solid var(--accent-2); border-radius: 8px; padding: 24px 26px; }#alfakvest-maintenance .quote .q-label{ font-family: Montserrat, sans-serif; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 8px; }#alfakvest-maintenance .quote p{ font-size: 17px; line-height: 1.55; color: var(--text-strong); font-style: italic; }#alfakvest-maintenance .qlist{ margin-top: 28px; display: flex; flex-direction: column; gap: 12px; max-width: 760px; }#alfakvest-maintenance .qlist li{ list-style: none; display: flex; gap: 14px; align-items: flex-start; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; font-size: 15px; line-height: 1.5; color: var(--text-strong); transition: transform 0.3s ease, border-color 0.3s ease; }#alfakvest-maintenance .qlist li:hover{ transform: translateX(6px); border-color: var(--border-hover); }#alfakvest-maintenance .qlist .qmark{ flex-shrink: 0; font-family: Montserrat, sans-serif; font-weight: 800; color: var(--accent-2); width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; }#alfakvest-maintenance .steps{ margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }#alfakvest-maintenance .step{ background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 24px; box-shadow: var(--shadow); transition: transform 0.35s cubic-bezier(0.23,1,0.32,1), box-shadow 0.35s ease, border-color 0.35s ease; }#alfakvest-maintenance .step:hover{ transform: translateY(-6px); box-shadow: var(--shadow-hover); border-color: var(--border-hover); }#alfakvest-maintenance .step .step-n{ font-family: Open Sans, sans-serif; font-weight: 800; font-size: 28px; background: linear-gradient(135deg, #0066CC, #2FC7F7); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; line-height: 1; margin-bottom: 12px; }#alfakvest-maintenance .step h3{ font-size: 16px; color: var(--heading); margin-bottom: 8px; }#alfakvest-maintenance .step p{ font-size: 14px; line-height: 1.6; color: var(--text); }#alfakvest-maintenance .proc-wrap{ margin-top: 32px; }#alfakvest-maintenance .proc-wrap .pw-label{ font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; color: var(--heading); margin-bottom: 14px; }#alfakvest-maintenance .badges{ display: flex; flex-wrap: wrap; gap: 12px; }#alfakvest-maintenance .badge{ display: inline-flex; align-items: center; gap: 8px; font-family: Montserrat, sans-serif; font-size: 14px; font-weight: 600; color: var(--text-strong); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 10px 18px; transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; }#alfakvest-maintenance .badge:hover{ transform: translateY(-4px); border-color: var(--border-hover); box-shadow: var(--shadow); }#alfakvest-maintenance .badge .dot{ width: 8px; height: 8px; border-radius: 50%; background: linear-gradient(135deg, #0066CC, #2FC7F7); }#alfakvest-maintenance .results{ margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; }#alfakvest-maintenance .result{ background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 26px 22px; box-shadow: var(--shadow); transition: transform 0.35s cubic-bezier(.23,1,.32,1), box-shadow 0.35s ease, border-color 0.35s ease; }#alfakvest-maintenance .result:hover{ transform: translateY(-6px); box-shadow: var(--shadow-hover); border-color: var(--border-hover); }#alfakvest-maintenance .result .r-num{ font-family: Open Sans, sans-serif; font-weight: 800; font-size: clamp(40px, 7vw, 58px); line-height: 1; background: linear-gradient(135deg, #0066CC, #2FC7F7); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }#alfakvest-maintenance .result .r-cap{ margin-top: 10px; font-size: 14px; line-height: 1.4; color: var(--text); font-family: Montserrat, sans-serif; font-weight: 600; }#alfakvest-maintenance .ba-toggle{ margin-top: 30px; position: relative; display: inline-flex; width: 360px; max-width: 100%; background: var(--track); border-radius: 999px; padding: 5px; overflow: hidden; }#alfakvest-maintenance .ba-toggle button{ flex: 1 1 0; text-align: center; white-space: nowrap; position: relative; z-index: 1; border: none; background: none; cursor: pointer; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 14px; padding: 10px 18px; border-radius: 999px; color: var(--text); transition: color 0.3s ease; }#alfakvest-maintenance .ba-toggle button:focus,#alfakvest-maintenance .ba-toggle button:focus-visible{ outline: none; }#alfakvest-maintenance .ba-toggle button.active{ color: #fff; }#alfakvest-maintenance .ba-slider{ position: absolute; top: 5px; left: 5px; height: calc(100% - 10px); width: calc(50% - 5px); border-radius: 999px; background: linear-gradient(135deg, #0066CC, #2FC7F7); transition: transform 1.4s cubic-bezier(.2,.85,.25,1); z-index: 0; }#alfakvest-maintenance .ba-toggle.show-after .ba-slider{ transform: translateX(100%); }#alfakvest-maintenance .ba-panels{ position: relative; margin-top: 22px; }#alfakvest-maintenance .ba-panel{ display: none; }#alfakvest-maintenance .ba-panel.active{ display: block; }#alfakvest-maintenance .ba-panel ul{ list-style: none; display: grid; gap: 14px; }#alfakvest-maintenance .ba-panel li{ display: flex; gap: 14px; align-items: flex-start; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid; border-radius: 8px; padding: 18px 20px; font-size: 15.5px; line-height: 1.55; color: var(--text-strong); opacity: 0; transform: translateY(14px); }#alfakvest-maintenance .ba-panel.active li{ animation: baIn 0.5s cubic-bezier(.23,1,.32,1) forwards; }#alfakvest-maintenance .ba-panel.active li:nth-child(1){animation-delay:.04s}#alfakvest-maintenance .ba-panel.active li:nth-child(2){animation-delay:.13s}#alfakvest-maintenance .ba-panel.active li:nth-child(3){animation-delay:.22s}@keyframes baIn{ to { opacity:1; transform:none; } }#alfakvest-maintenance .ba-panel.before li{ border-left-color: var(--bad); }#alfakvest-maintenance .ba-panel.after li{ border-left-color: var(--good); }#alfakvest-maintenance .ba-panel li .mk{ flex-shrink: 0; font-weight: 800; font-size: 17px; }#alfakvest-maintenance .ba-panel.before li .mk{ color: var(--bad); }#alfakvest-maintenance .ba-panel.after li .mk{ color: var(--good); }#alfakvest-maintenance .chart-card{ margin-top: 36px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 30px 26px 24px; box-shadow: var(--shadow); }#alfakvest-maintenance .chart-head{ font-family: Montserrat, sans-serif; font-weight: 600; font-size: 16px; color: var(--heading); margin-bottom: 4px; }#alfakvest-maintenance .chart-sub{ font-size: 13px; color: var(--muted); margin-bottom: 26px; }#alfakvest-maintenance .bars{ display: flex; align-items: flex-end; justify-content: space-around; gap: 16px; height: 260px; border-bottom: 2px solid var(--divider); position: relative; }#alfakvest-maintenance .bars::before,#alfakvest-maintenance .bars::after{ content:''; position:absolute; left:0; right:0; border-top:1px dashed var(--divider); }#alfakvest-maintenance .bars::before{ top: 0; }#alfakvest-maintenance .bars::after{ top: 50%; }#alfakvest-maintenance .bar-group{ flex: 1; max-width: 110px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }#alfakvest-maintenance .bar{ width: 100%; max-width: 84px; height: 0; border-radius: 8px 8px 0 0; background: linear-gradient(180deg, #2FC7F7, #0066CC); position: relative; transition: height 1.4s cubic-bezier(.2,.85,.25,1); box-shadow: 0 -2px 18px rgba(47,199,247,0.35) inset; }#alfakvest-maintenance .bar .bar-num{ position: absolute; top: -30px; left: 50%; transform: translateX(-50%); font-family: Open Sans, sans-serif; font-weight: 800; font-size: 22px; color: var(--accent); white-space: nowrap; }#alfakvest-maintenance .bar .was{ position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); font-size: 10px; color: rgba(255,255,255,0.85); font-family:Montserrat,sans-serif; font-weight:600; }#alfakvest-maintenance .bar-label{ margin-top: 14px; font-family: Montserrat, sans-serif; font-weight: 600; font-size: 13px; text-align: center; color: var(--text); line-height: 1.3; }#alfakvest-maintenance .final-stat{ margin-top: 40px; text-align: center; background: linear-gradient(120deg, #0066CC, #2FC7F7 95%); background-size: 200% 200%; animation: shimmer 8s ease infinite; border-radius: 14px; padding: 50px 24px; color: #fff; box-shadow: 0 16px 44px rgba(47,199,247,0.3); }#alfakvest-maintenance .final-stat .num{ font-family: Open Sans, sans-serif; font-weight: 800; font-size: clamp(64px, 14vw, 120px); line-height: 1; }#alfakvest-maintenance .final-stat .cap{ margin-top: 10px; font-size: 17px; opacity: 0.95; }#alfakvest-maintenance .cta-block{ padding: 64px 0; }#alfakvest-maintenance .cta{ background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 48px 40px; text-align: center; box-shadow: var(--shadow); }#alfakvest-maintenance .cta h2{ font-size: clamp(22px, 3.2vw, 30px); color: var(--heading); max-width: 640px; margin: 0 auto; line-height: 1.25; }#alfakvest-maintenance .cta p{ margin: 18px auto 28px; max-width: 620px; font-size: 16px; line-height: 1.65; color: var(--text); }#alfakvest-maintenance .btn{ display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #0066CC 0%, #2FC7F7 100%); color: #fff; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 600; padding: 16px 34px; border-radius: 10px; text-decoration: none; box-shadow: 0 8px 22px rgba(47,199,247,0.3); transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease; }#alfakvest-maintenance .btn:hover{ transform: translateY(-2px); filter: brightness(1.06); box-shadow: 0 12px 30px rgba(47,199,247,0.42); }#alfakvest-maintenance .btn:focus,#alfakvest-maintenance .btn:focus-visible{ outline: none; }#alfakvest-maintenance .btn svg{ width: 18px; height: 18px; transition: transform 0.3s; }#alfakvest-maintenance .btn:hover svg{ transform: translateX(4px); }#alfakvest-maintenance .case-footer{ border-top: 1px solid var(--divider); padding: 36px 0 56px; }#alfakvest-maintenance .ft-row{ display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: baseline; }#alfakvest-maintenance .ft-brand{ color: var(--heading); font-size: 16px; }#alfakvest-maintenance .ft-item{ font-size: 14px; color: var(--text); }#alfakvest-maintenance .ft-item a{ color: var(--accent); text-decoration: none; font-weight: 600; }#alfakvest-maintenance .ft-item a:hover{ color: var(--accent-2); }#alfakvest-maintenance .ft-legal{ margin-top: 16px; font-size: 12px; color: var(--muted); }#alfakvest-maintenance .reveal{ opacity: 0; transform: translateY(26px); transition: opacity 0.7s cubic-bezier(.23,1,.32,1), transform 0.7s cubic-bezier(.23,1,.32,1); }#alfakvest-maintenance .reveal.in{ opacity: 1; transform: none; }#alfakvest-maintenance .cards-3 > .reveal:nth-child(2),#alfakvest-maintenance .steps > .reveal:nth-child(2),#alfakvest-maintenance .results > .reveal:nth-child(2){ transition-delay: .08s; }#alfakvest-maintenance .cards-3 > .reveal:nth-child(3),#alfakvest-maintenance .steps > .reveal:nth-child(3),#alfakvest-maintenance .results > .reveal:nth-child(3){ transition-delay: .16s; }#alfakvest-maintenance .steps > .reveal:nth-child(4),#alfakvest-maintenance .results > .reveal:nth-child(4){ transition-delay: .24s; }@media (max-width: 880px){#alfakvest-maintenance .hero-grid{ grid-template-columns: 1fr; }#alfakvest-maintenance .fig-2{ grid-template-columns: 1fr; }}@media (max-width: 560px){#alfakvest-maintenance.case-page{ padding-top: 70pt; }#alfakvest-maintenance section.block{ padding: 44px 0; }#alfakvest-maintenance .cta{ padding: 36px 22px; }#alfakvest-maintenance .bars{ height: 220px; }#alfakvest-maintenance .bar .bar-num{ font-size: 18px; }#alfakvest-maintenance .ba-toggle button{ padding: 10px 12px; font-size: 13px; }}@media (prefers-reduced-motion: reduce){#alfakvest-maintenance .reveal{ opacity: 1; transform: none; transition: none; }#alfakvest-maintenance .hero-stat,#alfakvest-maintenance .final-stat{ animation: none; }#alfakvest-maintenance .ba-panel.active li{ animation: none; opacity: 1; transform: none; }#alfakvest-maintenance .bar{ transition: none; }#alfakvest-maintenance .info-card:hover,#alfakvest-maintenance .step:hover,#alfakvest-maintenance .badge:hover,#alfakvest-maintenance .result:hover,#alfakvest-maintenance .ps-card:hover,#alfakvest-maintenance .figure:hover,#alfakvest-maintenance .qlist li:hover{ transform: none; }}#alfakvest-maintenance .figure{ position: relative; }#alfakvest-maintenance .figure img{ cursor: zoom-in; }#alfakvest-maintenance .fig-zoom-ico{ position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border-radius: 8px; background: rgba(13,27,46,0.55); color: #fff; display: flex; align-items: center; justify-content: center; opacity: 0; transform: scale(.9); transition: opacity .3s ease, transform .3s ease; pointer-events: none; backdrop-filter: blur(4px); z-index: 3; }#alfakvest-maintenance .figure:hover .fig-zoom-ico{ opacity: 1; transform: none; }#alfakvest-maintenance .fig-zoom-ico svg{ width: 18px; height: 18px; }#alfakvest-maintenance .lightbox{ position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 4vh 4vw; background: rgba(6,12,22,0.93); backdrop-filter: blur(8px); }#alfakvest-maintenance .lightbox.open{ display: flex; animation: lbFade .25s ease; }@keyframes lbFade{ from { opacity: 0; } to { opacity: 1; } }#alfakvest-maintenance .lb-figure{ margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; gap: 14px; align-items: center; animation: lbZoom .3s cubic-bezier(.2,.9,.3,1); }@keyframes lbZoom{ from { transform: scale(.92); opacity: 0; } to { transform: none; opacity: 1; } }#alfakvest-maintenance .lb-figure img{ max-width: 92vw; max-height: 80vh; border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.55); object-fit: contain; }#alfakvest-maintenance .lb-cap{ color: rgba(255,255,255,.86); font-family: Montserrat, sans-serif; font-weight: 600; font-size: 14px; display: flex; gap: 12px; align-items: center; text-align: center; flex-wrap: wrap; justify-content: center; }#alfakvest-maintenance .lb-count{ color: rgba(255,255,255,.5); font-weight: 600; }#alfakvest-maintenance .lb-close{ position: absolute; top: 18px; right: 18px; width: 46px; height: 46px; border-radius: 10px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.08); color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .2s ease, transform .15s ease; }#alfakvest-maintenance .lb-close:hover{ background: rgba(255,255,255,.18); }#alfakvest-maintenance .lb-close:active{ transform: scale(.92); }#alfakvest-maintenance .lb-close svg{ width: 22px; height: 22px; }#alfakvest-maintenance .lb-nav{ position: absolute; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.08); color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .2s ease; }#alfakvest-maintenance .lb-nav:hover{ background: rgba(255,255,255,.2); }#alfakvest-maintenance .lb-nav svg{ width: 24px; height: 24px; }#alfakvest-maintenance .lb-prev{ left: 18px; }#alfakvest-maintenance .lb-next{ right: 18px; }@media (max-width: 560px){#alfakvest-maintenance .lb-nav{ width: 42px; height: 42px; }#alfakvest-maintenance .lb-figure img{ max-height: 72vh; }}  #alfakvest-maintenance .client-strip { margin-top: 36px; display: flex; align-items: center; gap: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; box-shadow: var(--shadow); transition: border-color 0.35s ease; }
+  #alfakvest-maintenance .client-strip:hover { border-color: var(--border-hover); }
+  #alfakvest-maintenance .client-meta { display: flex; flex-direction: column; gap: 6px; }
+  #alfakvest-maintenance .client-label { font-family: Montserrat, sans-serif; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.10em; color: var(--muted); }
+  #alfakvest-maintenance .client-name { font-family: Montserrat, sans-serif; font-size: 17px; font-weight: 700; color: var(--heading); }
+  #alfakvest-maintenance .client-desc { font-size: 14px; line-height: 1.55; color: var(--text); max-width: 680px; }
+  #alfakvest-maintenance .client-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  #alfakvest-maintenance .client-chip { font-family: Montserrat, sans-serif; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--chip-bg); border: 1px solid rgba(47,199,247,0.2); border-radius: 999px; padding: 4px 12px; }
+  @media (max-width: 620px) { #alfakvest-maintenance .client-strip { flex-direction: column; align-items: flex-start; } }
+
+
+  #alfakvest-maintenance .summary-block { padding: 10px 0 0; }
+  #alfakvest-maintenance .summary { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  #alfakvest-maintenance .sum-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 26px; box-shadow: var(--shadow); transition: transform .35s cubic-bezier(.23,1,.32,1), box-shadow .35s ease, border-color .35s ease; }
+  #alfakvest-maintenance .sum-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: var(--border-hover); }
+  #alfakvest-maintenance .sum-card h3 { font-family: Montserrat, sans-serif; font-weight: 600 !important; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin-bottom: 16px; }
+  #alfakvest-maintenance .sum-list { list-style: none; display: grid; gap: 12px; }
+  #alfakvest-maintenance .sum-list li { display: flex; gap: 12px; font-size: 15px; line-height: 1.5; color: var(--text-strong); }
+  #alfakvest-maintenance .sum-list li svg { flex-shrink: 0; width: 20px; height: 20px; color: var(--accent-2); margin-top: 1px; }
+  @media (max-width: 880px) { #alfakvest-maintenance .summary { grid-template-columns: 1fr; } }
+
+#alfakvest-maintenance{--bg:radial-gradient(1200px 620px at 82% -10%,rgba(47,199,247,.16),transparent 60%),radial-gradient(900px 520px at -5% 8%,rgba(47,199,247,.12),transparent 55%),linear-gradient(180deg,#0d1b2e,#0a1422);isolation:isolate;font-family:Open Sans,Arial,sans-serif!important}
+#alfakvest-maintenance h1,#alfakvest-maintenance h2,#alfakvest-maintenance h3{font-family:Montserrat,Open Sans,sans-serif!important;font-weight:800!important}
+#alfakvest-maintenance p,#alfakvest-maintenance li{word-break:normal;overflow-wrap:break-word}
+#alfakvest-maintenance button{font:inherit;cursor:pointer}
+#alfakvest-maintenance a:focus-visible,#alfakvest-maintenance button:focus-visible{outline:2px solid #2fc7f7!important;outline-offset:5px}
+#alfakvest-maintenance .wrap{max-width:1240px}
+#alfakvest-maintenance .case-topbar{max-width:1240px}
+#alfakvest-maintenance .hero h1{max-width:1100px;text-shadow:0 0 30px rgba(47,199,247,.2)}
+#alfakvest-maintenance .hero .lead{max-width:920px}
+#alfakvest-maintenance .client-desc{max-width:1000px}
+#alfakvest-maintenance .client-strip{border-color:rgba(47,199,247,.6);padding:24px}
+#alfakvest-maintenance .ps-card.problem{border-top:2px solid var(--bad)}
+#alfakvest-maintenance .hero-stat{background-image:linear-gradient(120deg,#0066cc,#2fc7f7 90%)}
+#alfakvest-maintenance .btn{border:0!important;text-decoration:none!important;color:white!important;background:linear-gradient(135deg,#0066cc,#2fc7f7)!important}
+#alfakvest-maintenance .btn:before,#alfakvest-maintenance .btn:after{display:none!important}
+#alfakvest-maintenance .quote{margin-top:26px}
+#alfakvest-maintenance .prose.wide{max-width:1000px}
+#alfakvest-maintenance .section-intro{display:flex;gap:24px;align-items:end;justify-content:space-between}
+#alfakvest-maintenance .two-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+#alfakvest-maintenance .step-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+#alfakvest-maintenance .step-tags span{font-size:12px;border:1px solid rgba(47,199,247,.25);border-radius:6px;padding:5px 9px;color:var(--text-strong)}
+#alfakvest-maintenance .step .step-n{font-size:32px;margin-bottom:14px}
+#alfakvest-maintenance .step h3{font-size:18px;line-height:1.4}
+#alfakvest-maintenance .step p{font-size:15px;line-height:1.6}
+#alfakvest-maintenance .feature{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+#alfakvest-maintenance .feature.flip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#alfakvest-maintenance .feature .figure{margin-top:0}
+#alfakvest-maintenance .feature h3{font-size:22px;color:white;line-height:1.35}
+#alfakvest-maintenance .feature p{font-size:15px;line-height:1.7;margin-top:14px}
+#alfakvest-maintenance .mini-result{margin-top:20px;display:flex;gap:16px;align-items:center;padding-top:18px;border-top:1px solid var(--border)}
+#alfakvest-maintenance .mini-result strong{font-size:38px;line-height:1;color:var(--accent);white-space:nowrap}
+#alfakvest-maintenance .mini-result span{font-size:13px;line-height:1.5;color:var(--text-strong)}
+#alfakvest-maintenance .figure>a{display:block;position:relative;background:#fff}
+#alfakvest-maintenance .zoom-label{position:absolute;bottom:10px;right:10px;color:white;background:#0d1b2ee8;font-size:11px;padding:6px 10px;border-radius:6px}
+#alfakvest-maintenance .diagram-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:26px;margin-top:28px}
+#alfakvest-maintenance .diagram-card h3{font-size:18px;color:white;margin-bottom:10px}
+#alfakvest-maintenance .diagram-card>p{font-size:14px;line-height:1.6;max-width:900px}
+#alfakvest-maintenance .flow{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:90px;align-items:center;margin-top:24px}
+#alfakvest-maintenance .flow-sources{display:grid;gap:10px}
+#alfakvest-maintenance .flow-node{border:1px solid rgba(47,199,247,.32);border-radius:8px;padding:14px 16px;background:#142b3c;position:relative;z-index:1;color:var(--text-strong);font-size:14px;line-height:1.5}
+#alfakvest-maintenance .flow-node b{display:block;color:white;font-family:Montserrat,sans-serif;font-size:15px}
+#alfakvest-maintenance .flow-node small{display:block;color:var(--text);font-size:12px;margin-top:4px}
+#alfakvest-maintenance .flow-target{background:linear-gradient(120deg,rgba(47,199,247,.23),rgba(47,199,247,.12));padding:24px}
+#alfakvest-maintenance .flow-target b{font-size:21px;color:#2fc7f7}
+#alfakvest-maintenance .flow-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#alfakvest-maintenance .flow-path{fill:none;stroke:#2fc7f7;stroke-width:1.7;opacity:.6}
+#alfakvest-maintenance .flow-pulse{fill:none;stroke:#2fc7f7;stroke-width:2.3;stroke-dasharray:9 100;animation:flowPulse 3.8s linear infinite}
+@keyframes flowPulse{to{stroke-dashoffset:-436}}
+#alfakvest-maintenance .metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+#alfakvest-maintenance .metric-chart{margin-top:0;padding:26px}
+#alfakvest-maintenance .metric-heading{display:flex;gap:16px;justify-content:space-between;align-items:start;margin-bottom:25px}
+#alfakvest-maintenance .metric-heading h3{font-size:17px;line-height:1.45;color:white}
+#alfakvest-maintenance .metric-change{color:var(--accent);font-size:28px;font-weight:700;white-space:nowrap;line-height:1.1}
+#alfakvest-maintenance .speed-result{text-align:right;flex-shrink:0}
+#alfakvest-maintenance .speed-result .metric-change{display:block;font-size:56px}
+#alfakvest-maintenance .speed-result>span{display:block;margin-top:6px;font-size:14px;color:var(--text-strong)}
+#alfakvest-maintenance .measure{display:grid;grid-template-columns:52px 1fr 50px;gap:12px;align-items:center;margin-top:16px;color:var(--text-strong);font-size:13px}
+#alfakvest-maintenance .measure .track{height:32px;background:rgba(255,255,255,.04);border-radius:5px;overflow:hidden}
+#alfakvest-maintenance .measure .fill{height:100%;width:0;transition:width 1.6s cubic-bezier(.2,.85,.25,1);border-radius:5px;background:linear-gradient(90deg,#0066cc,#2fc7f7)}
+#alfakvest-maintenance .measure.before .fill{background:#647184}
+#alfakvest-maintenance .metric-foot{font-size:12px;margin-top:20px;line-height:1.6;color:var(--text)}
+#alfakvest-maintenance .data-note{font-size:12px;line-height:1.6;margin-top:18px;color:var(--text)}
+#alfakvest-maintenance .ba-heading{margin-top:42px;font-size:24px;color:white}
+#alfakvest-maintenance .ba-toggle{width:450px;min-height:58px}
+#alfakvest-maintenance .ba-toggle button{padding:14px 20px}
+#alfakvest-maintenance .ba-panel li{font-size:17px;padding:22px 24px;min-height:78px}
+#alfakvest-maintenance .ba-panel.active li{animation-delay:0s}
+#alfakvest-maintenance .ba-panel.active li:nth-child(2){animation-delay:.1s}
+#alfakvest-maintenance .ba-panel.active li:nth-child(3){animation-delay:.2s}
+#alfakvest-maintenance .ba-panel.active li:nth-child(4){animation-delay:.3s}
+#alfakvest-maintenance .ba-panel li b{color:white}
+#alfakvest-maintenance .ba-toggle .ba-slider{transition:transform .6s cubic-bezier(.2,.85,.25,1)}
+#alfakvest-maintenance .ba-panels{transition:opacity .22s ease;min-height:365px}
+#alfakvest-maintenance .ba-panels.changing{opacity:0}
+#alfakvest-maintenance .team-card{margin-top:28px;display:flex;align-items:center;gap:24px;border:1px solid rgba(47,199,247,.55);border-radius:12px;padding:20px 24px;max-width:780px;background:var(--surface)}
+#alfakvest-maintenance .team-photo{width:112px;height:112px;object-fit:cover;object-position:center 22%;border-radius:8px;display:block}
+#alfakvest-maintenance .team-info{flex:1;min-width:0}
+#alfakvest-maintenance .team-info h3{color:white;font-size:22px;line-height:1.35}
+#alfakvest-maintenance .team-info p{font-size:14px;line-height:1.5;margin-top:7px}
+#alfakvest-maintenance .team-card .btn{font-size:13px;padding:13px 20px}
+#alfakvest-maintenance .lightbox.open{z-index:2147483645}
+#alfakvest-maintenance:has(.lightbox.open){z-index:2147483644;overflow:visible}
+#b32558:has(.lightbox.open){position:relative;z-index:2147483644!important}
+#alfakvest-maintenance .lb-close{z-index:2;font-size:32px;line-height:1}
+#alfakvest-maintenance .lightbox .lb-cap{max-width:850px;font-size:13px;line-height:1.5}
+#alfakvest-maintenance .reveal{opacity:1;transform:none}
+#alfakvest-maintenance.motion .reveal{opacity:0;transform:translateY(20px)}
+#alfakvest-maintenance.motion .reveal.in{opacity:1;transform:none}
+#alfakvest-maintenance .countup{font-variant-numeric:tabular-nums}
+#alfakvest-maintenance .client-desc{font-size:16px;line-height:1.65}
+#alfakvest-maintenance .ps-card p,#alfakvest-maintenance .sum-list li{font-size:17px;line-height:1.6}
+#alfakvest-maintenance .info-card p{font-size:16px;line-height:1.65}
+#alfakvest-maintenance .info-card h3{font-size:19px;line-height:1.4}
+#alfakvest-maintenance .badge{font-size:15px}
+#alfakvest-maintenance .step p,#alfakvest-maintenance .feature p{font-size:16px}
+#alfakvest-maintenance .hero-stat .cap{font-size:16px}
+#alfakvest-maintenance .client-name{font-size:20px}
+#alfakvest-maintenance .client-label,#alfakvest-maintenance .sum-card h3,#alfakvest-maintenance .ps-label{font-size:13px}
+@media(max-width:880px){#alfakvest-maintenance .hero{padding-bottom:36px}#alfakvest-maintenance .feature,#alfakvest-maintenance .feature.flip{grid-template-columns:1fr;gap:22px}#alfakvest-maintenance .feature.flip .figure{order:2}#alfakvest-maintenance .metric-grid{grid-template-columns:1fr}#alfakvest-maintenance .team-card{flex-wrap:wrap}#alfakvest-maintenance .team-card .btn{margin-left:136px}}
+@media(max-width:600px){#alfakvest-maintenance .wrap,#alfakvest-maintenance .case-topbar{padding-left:20px;padding-right:20px}#alfakvest-maintenance .hero h1{font-size:32px}#alfakvest-maintenance .hero .lead{font-size:16px}#alfakvest-maintenance .hero-grid{gap:14px;margin-top:24px}#alfakvest-maintenance .client-strip{padding:20px}#alfakvest-maintenance .two-steps{grid-template-columns:1fr}#alfakvest-maintenance .step,#alfakvest-maintenance .sum-card,#alfakvest-maintenance .ps-card{padding:22px}#alfakvest-maintenance .sec-title{font-size:26px}#alfakvest-maintenance .flow{column-gap:36px;grid-template-columns:1fr 1fr}#alfakvest-maintenance .diagram-card{padding:20px 16px}#alfakvest-maintenance .flow-node{padding:10px;font-size:12px}#alfakvest-maintenance .flow-node b{font-size:12px}#alfakvest-maintenance .flow-node small{font-size:11px}#alfakvest-maintenance .flow-target{padding:14px 10px}#alfakvest-maintenance .flow-target b{font-size:16px}#alfakvest-maintenance .metric-chart{padding:22px 18px}#alfakvest-maintenance .metric-heading h3{font-size:16px}#alfakvest-maintenance .metric-change{font-size:26px}#alfakvest-maintenance .measure{grid-template-columns:46px 1fr 43px;gap:8px}#alfakvest-maintenance .results{grid-template-columns:1fr 1fr;gap:12px}#alfakvest-maintenance .result{padding:22px 16px}#alfakvest-maintenance .result .r-num{font-size:44px}#alfakvest-maintenance .result .r-cap{font-size:12px}#alfakvest-maintenance .ba-panel li{padding:18px 16px;font-size:15px}#alfakvest-maintenance .ba-panels{min-height:450px}#alfakvest-maintenance .team-card{gap:16px;padding:18px}#alfakvest-maintenance .team-photo{width:88px;height:100px}#alfakvest-maintenance .team-info h3{font-size:18px}#alfakvest-maintenance .team-info p{font-size:12px}#alfakvest-maintenance .team-card .btn{margin-left:104px}#alfakvest-maintenance .cta p{font-size:15px}}
+@media(prefers-reduced-motion:reduce){#alfakvest-maintenance.motion .reveal{opacity:1;transform:none}#alfakvest-maintenance .flow-pulse{animation:none}#alfakvest-maintenance .fill,#alfakvest-maintenance .ba-panels,#alfakvest-maintenance .ba-slider{transition:none}}
+
+#alfakvest-maintenance .client-meta{width:100%}
+#alfakvest-maintenance .step .step-n,#alfakvest-maintenance .result .r-num{background:none!important;color:#2FC7F7!important;-webkit-text-fill-color:#2FC7F7!important}
+#alfakvest-maintenance .client-scale{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:24px;margin-top:22px;padding-top:22px;border-top:1px solid rgba(47,199,247,.24)}
+#alfakvest-maintenance .client-scale strong{display:block;color:#2FC7F7;font-size:42px;font-weight:800;line-height:1.15}
+#alfakvest-maintenance .client-scale .scale-text{font-size:25px;line-height:1.3}
+#alfakvest-maintenance .client-scale span{display:block;max-width:270px;margin-top:8px;color:var(--text-strong);font-size:14px;line-height:1.5}
+#alfakvest-maintenance .client-source{display:inline-block;margin-top:18px;color:#2FC7F7;font-size:12px;text-decoration:none}
+@media(max-width:600px){#alfakvest-maintenance .client-scale{grid-template-columns:1fr;gap:20px}#alfakvest-maintenance .client-scale strong{font-size:36px}#alfakvest-maintenance .client-scale .scale-text{font-size:24px}}
+
+
+#alfakvest-maintenance .ak-sources{display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:10px}
+#alfakvest-maintenance .ak-sources .client-source{margin-top:6px}
+#alfakvest-maintenance .hero-stat{background:#12243a;background-image:linear-gradient(145deg,#0066cc33,#2fc7f72c);border:1px solid #2fc7f780;animation:none}
+#alfakvest-maintenance .hero-stat .ps-label{font:800 12px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.09em;margin-bottom:8px;color:#2fc7f7}
+#alfakvest-maintenance .hero-stat .num{color:#2fc7f7;white-space:nowrap}
+#alfakvest-maintenance .ak-check{display:grid;place-items:center;color:#2fc7f7;border:1.5px solid currentColor;border-radius:50%;font-size:12px;font-weight:800;width:18px;height:18px;flex:0 0 18px;margin-top:4px}
+#alfakvest-maintenance .ak-form-image img{max-height:440px;width:100%;object-fit:contain;background:#f8fafc}
+#alfakvest-maintenance .ak-image-dialog{position:fixed;inset:0;margin:auto;max-width:min(96vw,1240px);max-height:95dvh;padding:44px 16px 16px;background:#101f31;color:#fff;border:1px solid #2fc7f7;border-radius:10px;z-index:99999}
+#alfakvest-maintenance .ak-image-dialog::backdrop{background:#030914e6}
+#alfakvest-maintenance .ak-image-dialog img{display:block;max-width:100%;max-height:75dvh;object-fit:contain;margin:auto}
+#alfakvest-maintenance .ak-image-dialog button{position:absolute;right:8px;top:6px;background:transparent;color:#fff;padding:3px 10px;border:1px solid #8cdfff;border-radius:4px;cursor:pointer}
+#alfakvest-maintenance .ak-image-dialog figcaption{margin-top:10px;font-size:13px}
+
+@media(max-width:620px){#alfakvest-maintenance .feature.flip>div{grid-row:1}#alfakvest-maintenance .hero-stat .num{font-size:46px}}
+@media(prefers-reduced-motion:reduce){#alfakvest-maintenance *,#alfakvest-maintenance *::before,#alfakvest-maintenance *::after{animation:none!important;transition:none!important}}
+
+/* The slider and rows follow the case UI used on Bogatyr. */
+#alfakvest-maintenance .feedback-results { margin-top: 42px; }
+#alfakvest-maintenance .feedback-comparison .ba-heading {
+  margin-top: 0;
+  font-size: clamp(21px, 3vw, 28px);
+  line-height: 1.25;
+  color: #fff;
+}
+#alfakvest-maintenance .feedback-comparison-note { margin-top: 10px; }
+#alfakvest-maintenance .feedback-comparison .ba-toggle {
+  display: none;
+  isolation: isolate;
+  width: min(450px, 100%);
+  margin-top: 20px;
+}
+#alfakvest-maintenance .feedback-comparison[data-ready] .ba-toggle { display: inline-flex; }
+#alfakvest-maintenance .feedback-comparison .ba-toggle button { min-width: 0; padding: 12px 8px; }
+#alfakvest-maintenance .feedback-comparison .ba-toggle button:focus-visible {
+  outline: 2px solid #2fc7f7;
+  outline-offset: -2px;
+}
+#alfakvest-maintenance .feedback-comparison .ba-panels {
+  min-height: var(--feedback-panel-height, 0px);
+  position: relative;
+  margin-top: 20px;
+  transition: none;
+}
+#alfakvest-maintenance .feedback-comparison .ba-panel { display: block; }
+#alfakvest-maintenance .feedback-comparison .ba-panel + .ba-panel { margin-top: 18px; }
+#alfakvest-maintenance .feedback-comparison[data-ready] .ba-panel { margin-top: 0; }
+#alfakvest-maintenance .feedback-comparison .ba-panel[hidden] { display: none; }
+#alfakvest-maintenance .feedback-comparison .ba-panel[data-measuring] {
+  display: block !important;
+  position: absolute;
+  inset: 0 0 auto;
+  visibility: hidden;
+  pointer-events: none;
+}
+#alfakvest-maintenance .feedback-state-label {
+  margin-bottom: 12px;
+  color: var(--muted);
+  font: 700 13px/1.3 Montserrat, sans-serif;
+}
+#alfakvest-maintenance .feedback-comparison[data-ready] .feedback-state-label { display: none; }
+#alfakvest-maintenance .feedback-comparison .ba-panel li {
+  opacity: 1;
+  transform: none;
+  min-height: 0;
+  animation: none;
+}
+#alfakvest-maintenance .feedback-comparison .ba-panels[data-phase=leaving] {
+  animation: feedback-exit 180ms ease-in both;
+}
+#alfakvest-maintenance .feedback-comparison .ba-panels[data-phase=entering] :is(li,.feedback-node) {
+  animation: feedback-enter 420ms cubic-bezier(.23,1,.32,1) both;
+}
+#alfakvest-maintenance .feedback-comparison .ba-panels[data-phase=entering]
+:is(li,.feedback-node):nth-of-type(2) { animation-delay: 75ms; }
+#alfakvest-maintenance .feedback-comparison .ba-panels[data-phase=entering]
+:is(li,.feedback-node):nth-of-type(3) { animation-delay: 150ms; }
+#alfakvest-maintenance .feedback-route {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px;
+  align-items: stretch;
+  position: relative;
+}
+#alfakvest-maintenance .feedback-node {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+  min-width: 0;
+  padding: 16px;
+  border: 1px dashed rgba(255,255,255,.32);
+  border-radius: 10px;
+  background: #15283c;
+  z-index: 1;
+  overflow-wrap: anywhere;
+}
+#alfakvest-maintenance .after .feedback-node { border: 1px solid rgba(47,199,247,.72); }
+#alfakvest-maintenance .feedback-node b { color: #fff; font: 700 15px/1.35 Montserrat, sans-serif; }
+#alfakvest-maintenance .feedback-node small { color: var(--text-strong); font-size: 14px; line-height: 1.5; }
+#alfakvest-maintenance .feedback-arrows {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+#alfakvest-maintenance .feedback-arrow {
+  fill: none;
+  stroke: #2fc7f7;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+#alfakvest-maintenance .ba-panels[data-phase=entering] .feedback-arrow {
+  stroke-dasharray: 1;
+  animation: feedback-connect .34s ease-out .34s both;
+}
+@keyframes feedback-exit { to { opacity: 0; transform: translateY(-4px); } }
+@keyframes feedback-enter { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+@keyframes feedback-connect { from { opacity: 0; stroke-dashoffset: 1; } to { opacity: 1; stroke-dashoffset: 0; } }
+@media (max-width: 680px) {
+  #alfakvest-maintenance .feedback-route { grid-template-columns: 1fr; gap: 25px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #alfakvest-maintenance .feedback-comparison *,
+  #alfakvest-maintenance .feedback-comparison .ba-panels[data-phase] { animation: none !important; transition: none !important; }
+}
+#alfakvest-maintenance .feedback-hero-result {font-size:clamp(28px,3vw,40px);line-height:1.15}
+#alfakvest-maintenance .feedback-outcomes {display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:20px;margin:28px 0 36px}
+#alfakvest-maintenance .feedback-outcomes .chart-card {padding:26px;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+#alfakvest-maintenance .feedback-result-label {font:700 13px/1.4 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+#alfakvest-maintenance .feedback-counter {display:block;color:#2FC7F7;font:800 clamp(48px,6vw,76px)/1.1 Montserrat,sans-serif;margin:12px 0}
+#alfakvest-maintenance .feedback-outcomes h3 {color:#fff;font-size:20px;line-height:1.35;margin:0 0 10px}
+#alfakvest-maintenance .feedback-outcomes p {font-size:15px;line-height:1.6;margin:0;color:var(--text-strong)}
+#alfakvest-maintenance .feedback-result-symbol {font:700 32px/1 Montserrat,sans-serif;color:#2FC7F7;margin-bottom:18px}
+#alfakvest-maintenance #feedback-team {margin-top:36px}
+#alfakvest-maintenance .feedback-comparison-note {max-width:900px;font-size:16px;line-height:1.6;margin-bottom:0}
+#alfakvest-maintenance .feedback-comparison[data-ready] .feedback-state-label {display:block;margin:0 0 16px;font-size:13px;color:var(--muted)}
+#alfakvest-maintenance .feedback-map {position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;column-gap:48px;align-items:center;isolation:isolate}
+#alfakvest-maintenance .feedback-column {display:flex;flex-direction:column;gap:12px;min-width:0;align-self:stretch;justify-content:center;position:relative;z-index:1}
+#alfakvest-maintenance .feedback-node {padding:17px;gap:6px;background:#14283c;border-radius:8px}
+#alfakvest-maintenance .feedback-node b {font-size:16px}
+#alfakvest-maintenance .feedback-node small {font-size:14px}
+#alfakvest-maintenance .feedback-hub {border-color:#2FC7F7;box-shadow:0 0 24px rgba(47,199,247,.06);padding:25px 18px}
+#alfakvest-maintenance .feedback-mini {display:block;border-top:1px solid rgba(47,199,247,.28);margin-top:14px;padding-top:12px;color:#fff}
+#alfakvest-maintenance .before .feedback-arrow {stroke:#718aa1;stroke-dasharray:4 5;opacity:.7}
+#alfakvest-maintenance .feedback-arrow {stroke-width:1.8}
+#alfakvest-maintenance .feedback-map .feedback-arrows {z-index:0;overflow:visible}
+#alfakvest-maintenance .ba-panels[data-phase=entering] .feedback-column:nth-child(2) .feedback-node {animation-delay:160ms}
+#alfakvest-maintenance .ba-panels[data-phase=entering] .feedback-column:nth-child(3) .feedback-node {animation-delay:300ms}
+#alfakvest-maintenance .ba-panels[data-phase=entering] .feedback-map .feedback-arrow {stroke-dasharray:1;animation:feedback-connect .65s ease-out .3s both}
+#alfakvest-maintenance .feedback-counter[data-counting] {font-variant-numeric:tabular-nums}
+#alfakvest-maintenance .cta h2 {max-width:1000px;margin-left:auto;margin-right:auto}
+#alfakvest-maintenance .cta p {max-width:850px;margin-left:auto;margin-right:auto;line-height:1.6}
+@media(max-width:900px){#alfakvest-maintenance .feedback-outcomes{grid-template-columns:1fr 1fr}#alfakvest-maintenance .feedback-total{grid-column:1/-1}#alfakvest-maintenance .feedback-map{column-gap:34px}#alfakvest-maintenance .feedback-node{padding:14px}}
+@media(max-width:680px){#alfakvest-maintenance .feedback-outcomes{grid-template-columns:1fr}#alfakvest-maintenance .feedback-total{grid-column:auto}#alfakvest-maintenance .feedback-map{grid-template-columns:1fr;row-gap:38px}#alfakvest-maintenance .feedback-column{gap:12px}#alfakvest-maintenance .feedback-node{padding:17px}#alfakvest-maintenance .feedback-comparison{padding:20px 16px}#alfakvest-maintenance .feedback-comparison .ba-toggle{width:100%}#alfakvest-maintenance .feedback-comparison .ba-toggle button{font-size:13px}#alfakvest-maintenance .feedback-comparison .ba-panels{min-height:0}#alfakvest-maintenance .cta p{font-size:16px}}
+
+#alfakvest-maintenance .hero-stat {background:linear-gradient(120deg,#0066CC,#2FC7F7);background-size:100% 100%;border:0;box-shadow:0 14px 36px rgba(47,199,247,.2);padding:30px 26px}
+#alfakvest-maintenance .hero-stat .num {color:#fff;font:800 clamp(58px,6vw,76px)/1.05 Open Sans,sans-serif;white-space:nowrap}
+#alfakvest-maintenance .hero-stat .cap {color:#fff;font-size:20px;line-height:1.4;margin-top:10px;opacity:1}
+#alfakvest-maintenance .hero-stat .feedback-hero-source {display:block;margin-top:4px;font-size:15px;line-height:1.45}
+#alfakvest-maintenance .feedback-outcomes {grid-template-columns:repeat(2,minmax(0,1fr))}
+#alfakvest-maintenance .feedback-map .feedback-wire {fill:none;stroke:#2FC7F7;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#alfakvest-maintenance .feedback-map .feedback-tip {fill:#2FC7F7;stroke:none}
+#alfakvest-maintenance .before .feedback-map .feedback-wire {stroke:#8ca1b7}
+#alfakvest-maintenance .before .feedback-map .feedback-tip {fill:#8ca1b7}
+#alfakvest-maintenance .ba-panels[data-phase=entering] .feedback-wire {stroke-dasharray:1;animation:feedback-wire-draw .55s ease-out .35s both}
+#alfakvest-maintenance .ba-panels[data-phase=entering] .feedback-tip {animation:feedback-tip-in .18s ease-out .8s both}
+@keyframes feedback-wire-draw {from{stroke-dashoffset:1;opacity:0}to{stroke-dashoffset:0;opacity:1}}
+@keyframes feedback-tip-in {from{opacity:0}to{opacity:1}}
+@media(max-width:680px){#alfakvest-maintenance .feedback-outcomes{grid-template-columns:1fr}#alfakvest-maintenance .hero-stat .num{font-size:64px}#alfakvest-maintenance .hero-stat .cap{font-size:18px}#alfakvest-maintenance .feedback-column:has(>.feedback-node:nth-child(2)){border:1px solid rgba(140,161,183,.35);padding:12px;border-radius:10px}#alfakvest-maintenance .feedback-comparison .ba-panels{min-height:var(--feedback-panel-height,0px)}}
+
+
+#alfakvest-maintenance .maintenance-roadmap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:24px}
+#alfakvest-maintenance .maintenance-roadmap article{padding:20px 16px;border:1px solid var(--border);border-radius:10px;background:var(--surface)}
+#alfakvest-maintenance .maintenance-roadmap strong{display:block;color:#2FC7F7;font:800 28px Montserrat,sans-serif;margin-bottom:12px}
+#alfakvest-maintenance .maintenance-roadmap p{font-size:15px;line-height:1.6;color:var(--text-strong)}
+#alfakvest-maintenance .feedback-comparison{margin-top:36px}
+#alfakvest-maintenance .client-scale strong{white-space:nowrap}
+#alfakvest-maintenance .client-strip .client-desc{font-size:16px;line-height:1.7}
+@media(max-width:900px){#alfakvest-maintenance .maintenance-roadmap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){#alfakvest-maintenance .maintenance-roadmap{grid-template-columns:1fr}}
+#alfakvest-maintenance .maintenance-morph{margin-top:36px}
+#alfakvest-maintenance .maintenance-morph h3{font-size:clamp(21px,3vw,28px);line-height:1.3;color:#fff;margin:10px 0 0}
+#alfakvest-maintenance .morph-toggle{display:none;gap:4px;width:min(400px,100%);padding:5px;border-radius:40px;background:rgba(255,255,255,.08);margin-top:24px}
+#alfakvest-maintenance [data-morph-ready] .morph-toggle{display:inline-flex}
+#alfakvest-maintenance .morph-toggle button{flex:1;border:0;border-radius:32px;padding:15px 12px;background:transparent;color:#c7d0dc;font:700 16px Montserrat,sans-serif;cursor:pointer}
+#alfakvest-maintenance .morph-toggle button[aria-pressed=true]{background:linear-gradient(120deg,#0066CC,#2FC7F7);color:#fff}
+#alfakvest-maintenance .morph-toggle button:focus-visible{outline:2px solid #2FC7F7;outline-offset:3px}
+#alfakvest-maintenance .morph-stage{position:relative;margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;min-height:0}
+#alfakvest-maintenance .morph-item,#alfakvest-maintenance .morph-hub{box-sizing:border-box;border:1px dashed rgba(255,255,255,.32);border-radius:8px;padding:18px;background:#192b3e;z-index:1;min-width:0}
+#alfakvest-maintenance .morph-item b,#alfakvest-maintenance .morph-hub b{font:700 19px/1.35 Montserrat,sans-serif;display:block;color:#fff}
+#alfakvest-maintenance .morph-item small,#alfakvest-maintenance .morph-hub small{font:400 16px/1.5 Open Sans,sans-serif;display:block;color:#c7d0dc;margin-top:8px}
+#alfakvest-maintenance .morph-hub{grid-column:1/-1;border:1px solid rgba(47,199,247,.65);background:linear-gradient(120deg,#103e68,#174053)}
+#alfakvest-maintenance .morph-hub b{color:#2FC7F7;font-size:25px}
+#alfakvest-maintenance [data-morph-ready] .morph-stage{display:block}
+#alfakvest-maintenance [data-morph-ready] .morph-item,#alfakvest-maintenance [data-morph-ready] .morph-hub{position:absolute;min-height:110px;transition:left .95s cubic-bezier(.2,.75,.25,1),top .95s cubic-bezier(.2,.75,.25,1),width .95s cubic-bezier(.2,.75,.25,1),height .95s cubic-bezier(.2,.75,.25,1),transform .95s cubic-bezier(.2,.75,.25,1),border-color .5s,opacity .5s}
+#alfakvest-maintenance [data-morph-ready][data-state=before] .morph-item:nth-of-type(1){transform:rotate(-2deg)}
+#alfakvest-maintenance [data-morph-ready][data-state=before] .morph-item:nth-of-type(2){transform:rotate(1.5deg)}
+#alfakvest-maintenance [data-morph-ready][data-state=before] .morph-item:nth-of-type(3){transform:rotate(-1deg)}
+#alfakvest-maintenance [data-morph-ready][data-state=after] .morph-item{border-style:solid;border-color:rgba(47,199,247,.65);transform:none;background:#142f42}
+#alfakvest-maintenance [data-morph-ready] .morph-hub{opacity:0;transform:scale(.9);pointer-events:none}
+#alfakvest-maintenance [data-morph-ready][data-state=after] .morph-hub{opacity:1;transform:scale(1)}
+#alfakvest-maintenance .morph-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#alfakvest-maintenance .morph-line{fill:none;stroke:#2FC7F7;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#alfakvest-maintenance .morph-tip{fill:#2FC7F7;stroke:none}
+#alfakvest-maintenance .morph-lines{opacity:0;transition:opacity .3s}
+#alfakvest-maintenance [data-state=after][data-morph-settled] .morph-lines{opacity:1}
+#alfakvest-maintenance .morph-caption{margin-top:20px!important;min-height:44px;font-size:15px!important;line-height:1.6!important;color:var(--text-strong)}
+#alfakvest-maintenance .control-estimate{margin:32px 0;padding:28px}
+#alfakvest-maintenance .control-estimate .metric-heading{display:flex;justify-content:space-between;gap:28px;align-items:flex-start;margin-bottom:24px}
+#alfakvest-maintenance .control-estimate h3{font:800 25px/1.35 Montserrat,sans-serif;color:#fff;max-width:650px;margin:0}
+#alfakvest-maintenance .control-estimate .metric-change{font:800 62px/1 Montserrat,sans-serif;white-space:nowrap;color:#2FC7F7}
+#alfakvest-maintenance .estimate-description{font-size:18px;line-height:1.65;color:var(--text-strong);margin:0 0 30px}
+#alfakvest-maintenance .control-estimate .measure{grid-template-columns:62px minmax(0,1fr) 54px;gap:15px;font-size:15px;margin-top:20px}
+#alfakvest-maintenance .control-estimate .track{height:38px}
+#alfakvest-maintenance .control-estimate .fill{width:var(--bar-width);transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+#alfakvest-maintenance .control-estimate[data-chart-motion]:not([data-chart-visible]) .fill{width:0}
+#alfakvest-maintenance .control-estimate .metric-foot{font-size:14px;color:var(--muted);line-height:1.5;margin-top:26px}
+#alfakvest-maintenance .estimate-scale{font-size:14px;color:var(--muted);line-height:1.6;margin-top:10px}
+#alfakvest-maintenance .maintenance-text-compare{margin-top:42px}
+#alfakvest-maintenance .maintenance-text-compare .ba-toggle{margin-top:22px;width:min(560px,100%)}
+#alfakvest-maintenance .maintenance-text-compare .ba-panels{position:relative;margin-top:24px;min-height:var(--text-panel-height,0px)}
+#alfakvest-maintenance .maintenance-text-compare .ba-panel{display:block}
+#alfakvest-maintenance .maintenance-text-compare .ba-panel[hidden]{display:none}
+#alfakvest-maintenance .maintenance-text-compare .ba-panel[data-measuring]{display:block!important;position:absolute;inset:0 0 auto;visibility:hidden}
+#alfakvest-maintenance .maintenance-text-compare .ba-panel li{opacity:1;transform:none}
+#alfakvest-maintenance .maintenance-text-compare [data-text-phase=exit]{animation:feedback-exit .18s ease-in both}
+#alfakvest-maintenance .maintenance-text-compare [data-text-phase=enter] li{animation:feedback-enter .4s ease-out both}
+#alfakvest-maintenance .maintenance-text-compare [data-text-phase=enter] li:nth-child(2){animation-delay:.07s}
+#alfakvest-maintenance .maintenance-text-compare [data-text-phase=enter] li:nth-child(3){animation-delay:.14s}
+#alfakvest-maintenance .maintenance-text-compare [data-text-phase=enter] li:nth-child(4){animation-delay:.21s}
+@media(max-width:680px){#alfakvest-maintenance .morph-stage{grid-template-columns:1fr}#alfakvest-maintenance .morph-item,#alfakvest-maintenance .morph-hub{padding:16px}#alfakvest-maintenance .morph-item b{font-size:17px}#alfakvest-maintenance .morph-hub b{font-size:21px}#alfakvest-maintenance .morph-caption{font-size:14px!important}#alfakvest-maintenance .control-estimate{padding:22px 18px}#alfakvest-maintenance .control-estimate .metric-heading{flex-direction:column;gap:16px}#alfakvest-maintenance .control-estimate h3{font-size:21px}#alfakvest-maintenance .control-estimate .metric-change{font-size:52px}#alfakvest-maintenance .estimate-description{font-size:16px}#alfakvest-maintenance .control-estimate .measure{grid-template-columns:42px minmax(0,1fr) 40px;gap:8px;font-size:13px}#alfakvest-maintenance .control-estimate .track{height:30px}}
+@media(prefers-reduced-motion:reduce){#alfakvest-maintenance .maintenance-morph *,#alfakvest-maintenance .control-estimate *,#alfakvest-maintenance .maintenance-text-compare *{transition:none!important;animation:none!important}}
+#alfakvest-maintenance [data-morph-preparing] .morph-stage *{transition:none!important}
+#alfakvest-maintenance .maintenance-text-compare:not([data-text-ready]) .ba-toggle{display:none}
+#alfakvest-maintenance .maintenance-text-compare .text-state-label{color:var(--muted);font-size:14px;margin:18px 0}
+#alfakvest-maintenance .maintenance-text-compare[data-text-ready] .text-state-label{display:none}
+
+#alfakvest-maintenance{font-family:Open Sans,sans-serif}
+#alfakvest-maintenance .control-estimate .metric-foot,#alfakvest-maintenance .estimate-scale{color:#b8c8d9}
+
+#alfakvest-maintenance .process-comparison{margin-top:36px}
+#alfakvest-maintenance .process-comparison h3{font:800 clamp(21px,3vw,28px)/1.3 Montserrat,sans-serif;color:#fff;margin:10px 0 0}
+#alfakvest-maintenance .process-toggle{display:none;gap:4px;width:min(400px,100%);padding:5px;border-radius:40px;background:rgba(255,255,255,.08);margin-top:24px}
+#alfakvest-maintenance [data-process-ready] .process-toggle{display:inline-flex}
+#alfakvest-maintenance .process-toggle button{flex:1;border:0;border-radius:32px;padding:15px 12px;background:transparent;color:#c7d0dc;font:700 16px Montserrat,sans-serif;cursor:pointer}
+#alfakvest-maintenance .process-toggle button[aria-pressed=true]{background:linear-gradient(120deg,#0066CC,#2FC7F7);color:#fff}
+#alfakvest-maintenance .process-toggle button:focus-visible{outline:2px solid #2FC7F7;outline-offset:3px}
+#alfakvest-maintenance .process-origin{font:600 13px/1.5 Open Sans,sans-serif;color:#b7c7d8;margin-top:16px}
+#alfakvest-maintenance [data-state=after] .process-origin{color:#2FC7F7}
+#alfakvest-maintenance .process-stage{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+#alfakvest-maintenance .process-reporting .process-stage{grid-template-columns:repeat(2,minmax(0,1fr))}
+#alfakvest-maintenance .process-card{box-sizing:border-box;position:relative;padding:20px 18px;border:1px dashed #7690a6;border-radius:9px;background:#192b3e;min-width:0;z-index:1}
+#alfakvest-maintenance .process-card b{font:700 18px/1.35 Montserrat,sans-serif;display:block;color:#fff;padding-right:30px}
+#alfakvest-maintenance .process-card small{display:block;font:400 16px/1.5 Open Sans,sans-serif;color:#d0dbe5;margin-top:10px}
+#alfakvest-maintenance .process-order{position:absolute;right:12px;top:18px;color:#8aa4ba;font:800 16px/1 Montserrat,sans-serif}
+#alfakvest-maintenance [data-process-ready] .process-card{position:absolute;transition:left .95s cubic-bezier(.2,.75,.25,1),top .95s cubic-bezier(.2,.75,.25,1),width .95s cubic-bezier(.2,.75,.25,1),height .95s cubic-bezier(.2,.75,.25,1),background .4s,border-color .4s}
+#alfakvest-maintenance [data-state=after] .process-card{border-style:solid;border-color:rgba(47,199,247,.6);background:#143044}
+#alfakvest-maintenance [data-state=after] .process-order{color:#2FC7F7}
+#alfakvest-maintenance [data-state=after] [data-process-key=calculate]{background:linear-gradient(120deg,#103e68,#174053)}
+#alfakvest-maintenance [data-state=after] [data-process-key=bi]{border-color:#2FC7F7;box-shadow:0 0 20px #2fc7f715}
+#alfakvest-maintenance .process-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
+#alfakvest-maintenance .process-wire{fill:none;stroke:#8aa4ba;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#alfakvest-maintenance [data-state=before] .process-wire{stroke-dasharray:5 5}
+#alfakvest-maintenance .process-tip{fill:#8aa4ba}
+#alfakvest-maintenance [data-state=after] .process-wire{stroke:#2FC7F7;stroke-width:2}
+#alfakvest-maintenance [data-state=after] .process-tip{fill:#2FC7F7}
+#alfakvest-maintenance .process-loop-label{font:12px Open Sans,sans-serif;fill:#b7c7d8;text-anchor:middle}
+#alfakvest-maintenance .process-summary{grid-column:1/-1;padding:14px 18px;border-left:3px solid #8aa4ba;background:#1a2939;border-radius:5px;color:#d0dbe5;font:600 14px/1.5 Open Sans,sans-serif;box-sizing:border-box}
+#alfakvest-maintenance [data-process-ready] .process-summary{position:absolute;left:0;width:100%;transition:top .95s}
+#alfakvest-maintenance [data-state=after] .process-summary{border-color:#2FC7F7}
+#alfakvest-maintenance .process-caption{margin-top:20px!important;min-height:48px;color:#c7d0dc;font-size:15px!important;line-height:1.6!important}
+#alfakvest-maintenance [data-process-preparing] .process-stage *{transition:none!important}
+#alfakvest-maintenance .estimate-axis{color:#b7c7d8;font:600 14px/1.5 Open Sans,sans-serif;margin:0 0 20px}
+#alfakvest-maintenance .control-estimate .measure{grid-template-columns:62px minmax(0,1fr) 60px}
+@media(max-width:680px){#alfakvest-maintenance .process-stage,#alfakvest-maintenance .process-reporting .process-stage{grid-template-columns:1fr}#alfakvest-maintenance .process-card{padding:18px 16px}#alfakvest-maintenance .process-card b{font-size:17px}#alfakvest-maintenance .process-caption{font-size:14px!important}#alfakvest-maintenance .control-estimate .measure{grid-template-columns:42px minmax(0,1fr) 46px}}
+@media(prefers-reduced-motion:reduce){#alfakvest-maintenance .process-card,#alfakvest-maintenance .process-summary{transition:none!important}}
+#alfakvest-maintenance [data-process-ready] .process-stage{display:block}
+#alfakvest-maintenance .process-lines{transition:opacity .25s}
+#alfakvest-maintenance [data-process-moving] .process-lines{opacity:0}
+
+#alfakvest-maintenance .process-comparison{margin-top:36px}
+#alfakvest-maintenance .process-comparison h3{font:800 clamp(21px,3vw,28px)/1.3 Montserrat,sans-serif;color:#fff;margin:10px 0 0}
+#alfakvest-maintenance .process-toggle{display:none;gap:4px;width:min(400px,100%);padding:5px;border-radius:40px;background:rgba(255,255,255,.08);margin-top:24px}
+#alfakvest-maintenance [data-process-ready] .process-toggle{display:inline-flex}
+#alfakvest-maintenance .process-toggle button{flex:1;border:0;border-radius:32px;padding:15px 12px;background:transparent;color:#c7d0dc;font:700 16px Montserrat,sans-serif;cursor:pointer}
+#alfakvest-maintenance .process-toggle button[aria-pressed=true]{background:linear-gradient(120deg,#0066CC,#2FC7F7);color:#fff}
+#alfakvest-maintenance .process-toggle button:focus-visible{outline:2px solid #2FC7F7;outline-offset:3px}
+#alfakvest-maintenance .process-origin{font:600 13px/1.5 Open Sans,sans-serif;color:#b7c7d8;margin-top:16px}
+#alfakvest-maintenance [data-state=after] .process-origin{color:#2FC7F7}
+#alfakvest-maintenance .process-stage{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+#alfakvest-maintenance .process-reporting .process-stage{grid-template-columns:repeat(2,minmax(0,1fr))}
+#alfakvest-maintenance .process-card{box-sizing:border-box;position:relative;padding:20px 18px;border:1px dashed #7690a6;border-radius:9px;background:#192b3e;min-width:0;z-index:1}
+#alfakvest-maintenance .process-card b{font:700 18px/1.35 Montserrat,sans-serif;display:block;color:#fff;padding-right:30px}
+#alfakvest-maintenance .process-card small{display:block;font:400 16px/1.5 Open Sans,sans-serif;color:#d0dbe5;margin-top:10px}
+#alfakvest-maintenance .process-order{position:absolute;right:12px;top:18px;color:#8aa4ba;font:800 16px/1 Montserrat,sans-serif}
+#alfakvest-maintenance [data-process-ready] .process-card{position:absolute;transition:left .95s cubic-bezier(.2,.75,.25,1),top .95s cubic-bezier(.2,.75,.25,1),width .95s cubic-bezier(.2,.75,.25,1),height .95s cubic-bezier(.2,.75,.25,1),background .4s,border-color .4s}
+#alfakvest-maintenance [data-state=after] .process-card{border-style:solid;border-color:rgba(47,199,247,.6);background:#143044}
+#alfakvest-maintenance [data-state=after] .process-order{color:#2FC7F7}
+#alfakvest-maintenance [data-state=after] [data-process-key=calculate]{background:linear-gradient(120deg,#103e68,#174053)}
+#alfakvest-maintenance [data-state=after] [data-process-key=bi]{border-color:#2FC7F7;box-shadow:0 0 20px #2fc7f715}
+#alfakvest-maintenance .process-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
+#alfakvest-maintenance .process-wire{fill:none;stroke:#8aa4ba;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#alfakvest-maintenance [data-state=before] .process-wire{stroke-dasharray:5 5}
+#alfakvest-maintenance .process-tip{fill:#8aa4ba}
+#alfakvest-maintenance [data-state=after] .process-wire{stroke:#2FC7F7;stroke-width:2}
+#alfakvest-maintenance [data-state=after] .process-tip{fill:#2FC7F7}
+#alfakvest-maintenance .process-loop-label{font:12px Open Sans,sans-serif;fill:#b7c7d8;text-anchor:middle}
+#alfakvest-maintenance .process-summary{grid-column:1/-1;padding:14px 18px;border-left:3px solid #8aa4ba;background:#1a2939;border-radius:5px;color:#d0dbe5;font:600 14px/1.5 Open Sans,sans-serif;box-sizing:border-box}
+#alfakvest-maintenance [data-process-ready] .process-summary{position:absolute;left:0;width:100%;transition:top .95s}
+#alfakvest-maintenance [data-state=after] .process-summary{border-color:#2FC7F7}
+#alfakvest-maintenance .process-caption{margin-top:20px!important;min-height:48px;color:#c7d0dc;font-size:15px!important;line-height:1.6!important}
+#alfakvest-maintenance [data-process-preparing] .process-stage *{transition:none!important}
+#alfakvest-maintenance .estimate-axis{color:#b7c7d8;font:600 14px/1.5 Open Sans,sans-serif;margin:0 0 20px}
+#alfakvest-maintenance .control-estimate .measure{grid-template-columns:62px minmax(0,1fr) 60px}
+@media(max-width:680px){#alfakvest-maintenance .process-stage,#alfakvest-maintenance .process-reporting .process-stage{grid-template-columns:1fr}#alfakvest-maintenance .process-card{padding:18px 16px}#alfakvest-maintenance .process-card b{font-size:17px}#alfakvest-maintenance .process-caption{font-size:14px!important}#alfakvest-maintenance .control-estimate .measure{grid-template-columns:42px minmax(0,1fr) 46px}}
+@media(prefers-reduced-motion:reduce){#alfakvest-maintenance .process-card,#alfakvest-maintenance .process-summary{transition:none!important}}
+#alfakvest-maintenance [data-process-ready] .process-stage{display:block}
+#alfakvest-maintenance .process-lines{transition:opacity .25s}
+#alfakvest-maintenance [data-process-moving] .process-lines{opacity:0}
+
+#alfakvest-maintenance .estimate-business{margin-top:18px;color:#e3edf7;font:600 16px/1.6 Open Sans,sans-serif}
+
+#alfakvest-maintenance .money-estimate .measure{grid-template-columns:62px minmax(0,1fr) 144px}
+#alfakvest-maintenance .money-estimate .measure strong{white-space:nowrap;font:700 16px/1.4 Open Sans,sans-serif}
+@media(max-width:680px){#alfakvest-maintenance .money-estimate .measure{grid-template-columns:42px minmax(0,1fr) 104px;gap:8px}#alfakvest-maintenance .money-estimate .measure strong{font-size:13px}}
+
+</style>
+<main class="case-page" id="alfakvest-maintenance" data-ui-version="1.5.0"><canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div class="case-topbar"><a class="back-link" href="https://b24.pro/cases/">← Все кейсы</a></div>
+<header class="hero"><div class="wrap"><div class="tagrow"><span class="tag">Парки развлечений</span><span class="tag">Внутренние заявки</span><span class="tag">BI-отчёты</span></div>
+<h1>Альфа Квест: поломки и отчёты по паркам в одной системе</h1>
+<p class="lead">Настроили в Битрикс24 внутренние заявки на поломки и отчётность по паркам «Погружения». Смарт-процессы, приоритеты задач, уведомления и BI-отчёты помогают видеть состояние работ и учитывать данные в одной системе.</p>
+<div class="client-strip"><div class="client-meta"><div class="op-client-logo" style="display:block;width:fit-content;max-width:100%;padding:10px 14px;margin-bottom:16px;border-radius:7px;background:#101d30"><img src="https://b24sites.storage.yandexcloud.net/b24.pro/catalog-20261125/visual-revision/parks-logo.649382fb3e.svg" alt="Логотип клиента" style="display:block;width:auto;max-width:220px;height:56px;object-fit:contain" loading="lazy"></div><span class="client-label">О клиенте</span><h2 class="client-name">«Альфа Квест» · парки развлечений «Погружение»</h2>
+<p class="client-desc">«Погружение» — сеть парков с квестами, экшн-играми и праздничными программами. Гости проходят сюжетные игры, участвуют в шоу и мастер-классах; для праздников предусмотрены банкетные залы. Площадки сети находятся в разных торговых центрах, поэтому внутренний учёт должен учитывать конкретный парк.</p>
+<div class="client-scale"><div><strong>10</strong><span>площадок перечислено на сайте сети</span></div><div><strong>5 000+</strong><span>праздников в год — по данным сайта</span></div><div><strong>100+</strong><span>готовых сценариев — по данным сайта</span></div></div>
+<div class="ak-sources"><a class="client-source" href="https://birthday.pogruzhenye.ru/" target="_blank" rel="noopener">Масштаб сети и программы «Погружения» ↗</a><a class="client-source" href="https://spb.pogruzhenye.ru/" target="_blank" rel="noopener">Квесты в Санкт-Петербурге ↗</a></div>
+</div></div>
+<div class="hero-grid"><div class="ps-card problem"><div class="ps-label">Проблема</div><p>Нужен был внутренний процесс для фиксации поломок, учёта работ и анализа данных по паркам.</p></div>
+<div class="ps-card solution"><div class="ps-label">Решение</div><p>Смарт-процессы для заявок и отчётов, канбан с приоритетами, CRM-формы, уведомления и BI.</p></div>
+<div class="hero-stat"><span class="num">−30%</span><span class="cap">общего простоя площадок<span class="feedback-hero-source">По оценке «Оптим Про»</span></span></div></div>
+</div></header>
+<section class="summary-block"><div class="wrap"><div class="summary"><div class="sum-card"><h3>Что сделали</h3><ul class="sum-list"><li><span class="ak-check" aria-hidden="true">✓</span><span>Создали процесс внутренних заявок на поломки</span></li><li><span class="ak-check" aria-hidden="true">✓</span><span>Настроили приоритеты задач и уведомления</span></li><li><span class="ak-check" aria-hidden="true">✓</span><span>Доработали формы и воронки по паркам</span></li><li><span class="ak-check" aria-hidden="true">✓</span><span>Автоматизировали показатели и подготовили BI-отчёты</span></li></ul></div><div class="sum-card"><h3>Что внедрили</h3><div class="badges"><span class="badge"><span class="dot"></span>Битрикс24</span><span class="badge"><span class="dot"></span>Смарт-процессы</span><span class="badge"><span class="dot"></span>Задачи и проекты</span><span class="badge"><span class="dot"></span>CRM-формы</span><span class="badge"><span class="dot"></span>Автоматизация</span><span class="badge"><span class="dot"></span>BI Конструктор</span></div></div></div></div></section>
+<section class="block"><div class="wrap"><div class="sec-eyebrow">Задача клиента</div><h2 class="sec-title">Учитывать поломки и видеть данные в разрезе парков</h2>
+<p class="prose wide">«Альфа Квест» обратился с задачей организовать внутренние заявки: фиксировать поломки, вести их учёт и использовать накопленные сведения для анализа. Для работы с обращением важно понимать, к какому парку оно относится, в чём неисправность и какова её критичность.</p>
+<p class="prose wide">Отдельная часть проекта — отчётность по паркам. Требовалось доработать её в Битрикс24: настроить сбор сведений через CRM-формы, разделить потоки по паркам и автоматизировать подготовку показателей. «Оптим Про» уже работал с заказчиком как партнёр по Битрикс24.</p>
+<div class="cards-3"><article class="info-card"><div class="ic-ico" aria-hidden="true">≡</div><h3>Фиксация обращения</h3><p>Оформлять поломку как отдельную внутреннюю заявку с данными для работы.</p></article><article class="info-card"><div class="ic-ico" aria-hidden="true">✓</div><h3>Состояние исполнения</h3><p>Использовать стадии, приоритеты и задачи, чтобы организовать выполнение работ.</p></article><article class="info-card"><div class="ic-ico" aria-hidden="true">↗</div><h3>Учёт и анализ</h3><p>Собирать сведения по паркам и формировать показатели для BI-отчётов.</p></article></div>
+</div></section>
+<section class="block"><div class="wrap"><div class="sec-eyebrow">Решение</div><h2 class="sec-title">Связали внутренние заявки, задачи и отчётность в Битрикс24</h2>
+<p class="prose wide">Работу построили вокруг двух направлений: обращения о поломках и отчёты по паркам. Первое даёт сотрудникам записи для исполнения и учёта, второе — организованный сбор сведений и расчёт показателей.</p><div class="steps two-steps"><article class="step"><div class="step-n">01</div><h3>Выделили поломки в отдельный процесс</h3><p>Создали смарт-процесс «Поломки». В записи собраны сведения об обращении: парк, описание, критичность и стадия. Это основа общего учёта внутренних заявок.</p><div class="step-tags"><span>Смарт-процесс «Поломки»</span><span>Поля и стадии</span></div></article><article class="step"><div class="step-n">02</div><h3>Организовали работу с заявками</h3><p>Настроили канбан задач с приоритетами, добавили автоматизации и автоматические уведомления. Сотрудники работают с обращениями и видят состояние связанных задач.</p><div class="step-tags"><span>Задачи и проекты</span><span>Приоритеты и уведомления</span></div></article><article class="step"><div class="step-n">03</div><h3>Разделили отчётность по паркам</h3><p>Доработали смарт-процесс «Отчёты по паркам», настроили CRM-формы и воронки для каждого парка. Так данные можно учитывать в контексте конкретной площадки.</p><div class="step-tags"><span>CRM-формы</span><span>Воронки по паркам</span></div></article><article class="step"><div class="step-n">04</div><h3>Автоматизировали подготовку показателей</h3><p>Настроили сбор и расчёт показателей, сформировали BI-отчёты. От фиксации внутренних событий перешли к данным, доступным для учёта и анализа в Битрикс24.</p><div class="step-tags"><span>Автоматизация</span><span>BI Конструктор</span></div></article></div><div class="feature"><div><h3>В одной строке — заявка, стадия и состояние задачи</h3><p>На реальном списке видны записи «Поломка», стадии «Принята» и «Распределены», а также отметки связанных задач. В структуре списка предусмотрены парк, описание поломки и критичность.</p><p>Так сотрудник может ориентироваться в общем реестре и различать состояние заявки и задачи. ФИО, аватары, описания поломок и текстовые пояснения к критичности размыты. Названия полей, цифры критичности и статусы сохранены.</p></div><figure class="figure"><a href="https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-maintenance/maintenance-priority-blur.2b018bd6ce.jpg" target="_blank" rel="noopener" data-zoom><img src="https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-maintenance/maintenance-priority-blur.2b018bd6ce.jpg" alt="Обезличенный реестр поломок: стадии заявок и состояния связанных задач" loading="lazy"></a><figcaption class="figcap"><strong>102 внутренние заявки на поломку</strong> учтены к 11.08.2026. Реальный реестр в Битрикс24. Нажмите, чтобы увеличить.</figcaption></figure></div><div class="diagram-card process-comparison process-pipeline" id="maintenance-flow" data-process="pipeline" data-state="before" aria-labelledby="maintenance-flow-heading"><div class="sec-eyebrow">Было / стало</div><h3 id="maintenance-flow-heading">Поломка: от сообщения — к работе и контролю</h3><div class="process-toggle" role="group" aria-label="Процесс до и после"><button type="button" data-process-state="before" aria-pressed="true">Было</button><button type="button" data-process-state="after" aria-pressed="false">Стало</button></div><p class="process-origin" data-before="Было · задачи клиента" data-after="Стало · настроенный процесс">Было · задачи клиента</p><div class="process-stage"><svg class="process-lines" aria-hidden="true"></svg><article class="process-card" data-process-key="register"><span class="process-order" aria-hidden="true">01</span><b data-before="Регистрация поломок" data-after="Заявка «Поломки»">Регистрация поломок</b><small data-before="Требовался внутренний процесс заявок" data-after="Парк, описание и критичность зафиксированы в смарт-процессе">Требовался внутренний процесс заявок</small></article><article class="process-card" data-process-key="execute"><span class="process-order" aria-hidden="true">02</span><b data-before="Организация исполнения" data-after="Задача с приоритетом">Организация исполнения</b><small data-before="Нужно было учитывать приоритеты работ" data-after="Работа организована на канбане задач, настроены уведомления">Нужно было учитывать приоритеты работ</small></article><article class="process-card" data-process-key="control"><span class="process-order" aria-hidden="true">03</span><b data-before="Учёт и анализ" data-after="Стадия и статус задачи">Учёт и анализ</b><small data-before="Требовалась прозрачность состояния работ" data-after="Состояние заявки и связанной задачи видно в реестре">Требовалась прозрачность состояния работ</small></article></div><p class="process-caption" aria-live="polite" data-before="Задача: оформить внутренние обращения, организовать исполнение и вести учёт работ." data-after="Настроенный процесс: данные поломки — в заявке, исполнение — в задачах с приоритетами, состояние — в реестре.">Задача: оформить внутренние обращения, организовать исполнение и вести учёт работ.</p></div></div></section><section class="block"><div class="wrap"><div class="sec-eyebrow">Как внедряли</div><h2 class="sec-title">От согласования процесса — к отчётности</h2><p class="prose wide">Работы заняли около месяца. Перед реализацией вместе с клиентом пересмотрели первоначальный вариант и согласовали оптимизированный подход.</p><div class="maintenance-roadmap"><article><strong>01</strong><p>Получили задачу на оценку</p></article><article><strong>02</strong><p>Пересмотрели реализацию с клиентом</p></article><article><strong>03</strong><p>Настроили согласованный вариант</p></article><article><strong>04</strong><p>Перешли к формированию отчётов</p></article><article><strong>05</strong><p>Сдали работы</p></article></div></div></section><section class="block" id="case-results"><div class="wrap"><div class="sec-eyebrow">Результаты</div><h2 class="sec-title">Внутренние обращения и данные парков доступны в единой системе</h2><p class="prose wide">Битрикс24 стал общим инструментом для учёта заявок и отчётности. Сотрудники видят состояние внутренних работ, а сведения по паркам используются для расчёта показателей и BI-отчётов.</p>
+<div class="feedback-outcomes"><article class="chart-card feedback-outcome"><span class="feedback-result-symbol" aria-hidden="true">✓</span><h3>Заявка имеет понятное состояние</h3><p>У обращения есть стадия, у связанной задачи — свой статус. Приоритеты и уведомления помогают организовать работу с заявками.</p></article><article class="chart-card feedback-outcome"><span class="feedback-result-symbol" aria-hidden="true">≡</span><h3>Отчётность учитывает конкретный парк</h3><p>Формы и отдельные воронки разделяют потоки, а автоматизация собирает и рассчитывает показатели для анализа.</p></article></div><figure class="chart-card control-estimate money-estimate" id="maintenance-control-estimate" aria-label="Оценочное снижение потерь выручки из-за организационных задержек ремонта на 75 процентов">
+<div class="metric-heading"><h3>Меньше потерь из-за задержек ремонта</h3><strong class="metric-change">−75%</strong></div>
+<p class="estimate-description">Приоритеты и уведомления помогают быстрее передать поломку в работу, а видимый статус — контролировать исполнение. Меньше ожидания — больше времени, когда квест доступен гостям.</p>
+<p class="estimate-axis">Потери выручки по сети из-за организационных задержек при устранении поломок · за год</p>
+<div class="measure before"><span>Было</span><div class="track"><div class="fill" style="--bar-width:100%"></div></div><strong>≈ 800 тыс. ₽</strong></div>
+<div class="measure"><span>Стало</span><div class="track"><div class="fill" style="--bar-width:25%"></div></div><strong>≈ 200 тыс. ₽</strong></div>
+<p class="metric-foot">Организационные задержки — около 40% простоя. Сокращая эту часть на 75%, уменьшаем общий простой на 30%.</p>
+<figcaption class="metric-foot">По оценке «Оптим Про»</figcaption>
+</figure><div class="diagram-card process-comparison process-reporting" id="maintenance-reports" data-process="reporting" data-state="before" aria-labelledby="maintenance-reports-heading"><div class="sec-eyebrow">Было / стало</div><h3 id="maintenance-reports-heading">От сведений парков — к автоматическому расчёту и BI</h3><div class="process-toggle" role="group" aria-label="Процесс до и после"><button type="button" data-process-state="before" aria-pressed="true">Было</button><button type="button" data-process-state="after" aria-pressed="false">Стало</button></div><p class="process-origin" data-before="Было · задачи клиента" data-after="Стало · настроенный процесс">Было · задачи клиента</p><div class="process-stage"><svg class="process-lines" aria-hidden="true"></svg><article class="process-card" data-process-key="forms"><span class="process-order" aria-hidden="true">01</span><b data-before="Сбор данных" data-after="CRM-формы">Сбор данных</b><small data-before="Требовалось организовать внутреннюю отчётность" data-after="Данные собираются в настроенном формате">Требовалось организовать внутреннюю отчётность</small></article><article class="process-card" data-process-key="parks"><span class="process-order" aria-hidden="true">02</span><b data-before="Учёт по паркам" data-after="Воронки по паркам">Учёт по паркам</b><small data-before="Нужны были данные по каждой площадке" data-after="Для каждого парка настроена отдельная воронка">Нужны были данные по каждой площадке</small></article><article class="process-card" data-process-key="calculate"><span class="process-order" aria-hidden="true">03</span><b data-before="Подготовка показателей" data-after="Сбор и расчёт">Подготовка показателей</b><small data-before="Требовались сбор и расчёт показателей" data-after="Подготовка показателей автоматизирована в контуре отчётности">Требовались сбор и расчёт показателей</small></article><article class="process-card" data-process-key="bi"><span class="process-order" aria-hidden="true">04</span><b data-before="Анализ" data-after="BI-отчёты">Анализ</b><small data-before="Нужны были отчёты для контроля" data-after="Показатели доступны для анализа в Битрикс24">Нужны были отчёты для контроля</small></article></div><p class="process-caption" aria-live="polite" data-before="Задача: организовать сбор данных по паркам, подготовку показателей и отчётность." data-after="Настроенный процесс: CRM-формы и воронки организуют данные по паркам, автоматизация рассчитывает показатели для BI-отчётов.">Задача: организовать сбор данных по паркам, подготовку показателей и отчётность.</p></div><div class="maintenance-text-compare" id="maintenance-text-before-after" data-text-compare><h3 class="ba-heading">Как изменилась работа с поломками и отчётами</h3><div class="ba-toggle" role="tablist" aria-label="Текстовое сравнение до и после"><span class="ba-slider" aria-hidden="true"></span><button type="button" id="maintenance-text-before-tab" role="tab" aria-controls="maintenance-text-before" aria-selected="true" data-text-state="before">Было — до</button><button type="button" id="maintenance-text-after-tab" role="tab" aria-controls="maintenance-text-after" aria-selected="false" data-text-state="after">Стало — после</button></div><div class="ba-panels"><div class="ba-panel before" id="maintenance-text-before" role="tabpanel" aria-labelledby="maintenance-text-before-tab"><h4 class="text-state-label">Было — задачи на старте</h4><ul><li><span class="mk" aria-hidden="true">−</span><span>Требовался внутренний процесс регистрации поломок.</span></li><li><span class="mk" aria-hidden="true">−</span><span>Нужно было организовать исполнение заявок и учитывать приоритеты.</span></li><li><span class="mk" aria-hidden="true">−</span><span>Требовалась отчётность с разделением данных по паркам.</span></li><li><span class="mk" aria-hidden="true">−</span><span>Нужно было наладить сбор, расчёт и анализ показателей.</span></li></ul></div><div class="ba-panel after" id="maintenance-text-after" role="tabpanel" aria-labelledby="maintenance-text-after-tab"><h4 class="text-state-label">Стало — после внедрения</h4><ul><li><span class="mk" aria-hidden="true">✓</span><span><b>Регистрация:</b> поломки ведутся в отдельном смарт-процессе с данными обращения и стадиями.</span></li><li><span class="mk" aria-hidden="true">✓</span><span><b>Исполнение:</b> настроены канбан задач с приоритетами, автоматизации и уведомления.</span></li><li><span class="mk" aria-hidden="true">✓</span><span><b>Учёт парков:</b> работают CRM-формы и отдельные воронки по каждому парку.</span></li><li><span class="mk" aria-hidden="true">✓</span><span><b>Аналитика:</b> сбор и расчёт показателей автоматизированы, сформированы BI-отчёты.</span></li></ul></div></div></div></div></section><style data-case-team-compact>
+:is(#optim-case,#alfakvest-maintenance) .case-team-grid{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch;margin-top:28px}
+:is(#optim-case,#alfakvest-maintenance) .case-team-compact .team-card{display:flex;flex-direction:column;align-items:center;gap:12px;flex:0 1 160px;width:160px;max-width:100%;min-width:0;margin:0;padding:16px 12px;border-radius:10px;text-align:center;box-sizing:border-box}
+:is(#optim-case,#alfakvest-maintenance) .case-team-compact .team-photo{display:block;width:108px;height:120px;max-width:100%;object-fit:cover;object-position:top center;border-radius:8px;flex-shrink:0}
+:is(#optim-case,#alfakvest-maintenance) .case-team-compact .team-info{flex:1;width:100%;min-width:0}
+:is(#optim-case,#alfakvest-maintenance) .case-team-compact .team-info h3{font-size:15px;line-height:1.3;margin:0;overflow-wrap:anywhere}
+:is(#optim-case,#alfakvest-maintenance) .case-team-compact .team-info p{font-size:11px;line-height:1.4;margin:6px 0 0;overflow-wrap:anywhere}
+:is(#optim-case,#alfakvest-maintenance) .case-team-compact .team-card .btn{display:block;align-self:stretch;width:100%;margin:0;padding:10px 4px;font-size:11px;line-height:1.3;min-width:0;box-sizing:border-box}
+@media(max-width:400px){:is(#optim-case,#alfakvest-maintenance) .case-team-grid{gap:10px}:is(#optim-case,#alfakvest-maintenance) .case-team-compact .team-card{flex-basis:calc((100% - 10px)/2);width:calc((100% - 10px)/2);padding:12px 8px}}
+</style><section class="block case-team-compact" id="case-team"><div class="wrap"><div class="sec-eyebrow">Команда проекта</div><h2 class="sec-title">Над проектом работали</h2><div class="case-team-grid"><article class="team-card"><img class="team-photo" src="https://cdn-ru.bitrix24.ru/b1445091/landing/546/546d03f7b0f7d0e013b90b79ff5eb94b/futuristicheskiy_portret_na_kosmicheskom_mostike_1x.png" alt="Илья Романюк" loading="lazy" width="112" height="112"><div class="team-info"><h3>Илья Романюк</h3><p>Бизнес-аналитик Битрикс24</p></div><a class="btn" href="https://b24.pro/team/ilya-r/">Познакомиться</a></article><article class="team-card"><img class="team-photo" src="https://cdn-ru.bitrix24.ru/b1445091/landing/392/392c7952fd8117851b81936fa6310734/ce614084_449f_44f9_81d5_f918147026be_1x.png" alt="Максим Головин" loading="lazy" width="112" height="112"><div class="team-info"><h3>Максим Головин</h3><p>Менеджер по сопровождению клиентов</p></div><a class="btn" href="https://b24.pro/team/maxim-g/">Познакомиться</a></article></div></div></section><section class="cta-block"><div class="wrap"><div class="cta"><h2>Хотите видеть поломки и состояние работ по всем площадкам?</h2><p>Расскажите, как сейчас учитываете внутренние заявки.<br>Обсудим процессы, уведомления и отчётность в Битрикс24.</p><a class="btn" href="#b32592">Обсудить задачу</a></div></div></section>
+<dialog class="ak-image-dialog" aria-label="Просмотр иллюстрации"><button type="button" aria-label="Закрыть иллюстрацию">×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+</main>
+<script src="https://b24sites.storage.yandexcloud.net/b24.pro/cases/alfa-kvest-maintenance/maintenance-business.4f75e15f19.js" defer></script>
+<script src="https://b24sites.storage.yandexcloud.net/b24.pro/case-team/case-team-hud-v1.7280ecc422.js" defer></script>

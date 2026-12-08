@@ -1,0 +1,155 @@
+<!-- ОПТИМ ПРО · компактный футер страницы /security/ -->
+<div class="op-ftr-root">
+<style>
+/* Стили футера полностью изолированы от шапки и основного HTML-блока */
+.op-ftr-root {
+  --sf-bg: #080f1e;
+  --sf-border: rgba(176,211,242,.16);
+  --sf-text: #ecf5ff;
+  --sf-muted: #aebed2;
+  --sf-soft: #8ba1bb;
+  --sf-accent: #47d6ff;
+  width: 100%; margin: 0; padding: 0;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  color: var(--sf-text); background: var(--sf-bg);
+}
+.op-ftr-root, .op-ftr-root *, .op-ftr-root *::before, .op-ftr-root *::after { box-sizing: border-box; }
+.op-ftr-root .op-sec-footer {
+  background: var(--sf-bg);
+  border-top: 1px solid var(--sf-border);
+}
+.op-ftr-root .op-sec-footer__inner {
+  width: min(1192px, calc(100% - 72px));
+  margin: 0 auto;
+}
+.op-ftr-root .op-sec-footer__main {
+  padding: 30px 0 26px;
+  display: grid;
+  grid-template-columns: minmax(0,1.25fr) minmax(240px,.75fr);
+  align-items: start;
+  gap: 32px;
+}
+.op-ftr-root .op-sec-footer__brand {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px;
+  margin-bottom: 10px;
+}
+.op-ftr-root .op-sec-footer__brand-name {
+  display: inline-flex; align-items: baseline; white-space: nowrap;
+  font-size: 19px; font-weight: 800; line-height: 1.25;
+  letter-spacing: -.035em; color: var(--sf-text);
+}
+.op-ftr-root .op-sec-footer__brand-name span { color: var(--sf-accent); margin-left: 4px; }
+.op-ftr-root .op-sec-footer__brand-sep { width: 1px; height: 19px; background: var(--sf-border); }
+.op-ftr-root .op-sec-footer__brand-section {
+  color: #cbdcf0; font-size: 12px; font-weight: 650;
+}
+.op-ftr-root .op-sec-footer__intro {
+  max-width: 625px; margin: 0; color: var(--sf-muted);
+  font-size: 12.5px; line-height: 1.65;
+}
+.op-ftr-root .op-sec-footer__contact {
+  justify-self: end;
+  text-align: right;
+  display: flex; flex-direction: column; align-items: flex-end;
+  gap: 7px;
+}
+.op-ftr-root .op-sec-footer__contact-label {
+  font-size: 11px; font-weight: 650; letter-spacing: .025em;
+  color: var(--sf-soft);
+}
+.op-ftr-root .op-sec-footer__contact-email {
+  color: var(--sf-accent); font-size: 17px; font-weight: 750;
+  line-height: 1.3; overflow-wrap: anywhere;
+}
+.op-ftr-root .op-sec-footer__phone {
+  color: var(--sf-muted); font-size: 12px; font-weight: 550;
+}
+.op-ftr-root .op-sec-footer__bottom {
+  border-top: 1px solid var(--sf-border);
+  min-height: 54px;
+  padding: 14px 0 18px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 14px 30px; flex-wrap: wrap;
+}
+.op-ftr-root .op-sec-footer__legal {
+  color: var(--sf-soft); font-size: 11px; line-height: 1.65;
+}
+.op-ftr-root .op-sec-footer__links {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 12px 22px;
+  color: var(--sf-muted); font-size: 11px;
+}
+.op-ftr-root a, .op-ftr-root a:visited {
+  text-decoration: none !important;
+}
+.op-ftr-root .op-sec-footer__brand-name,
+.op-ftr-root .op-sec-footer__brand-name:visited { color: var(--sf-text); }
+.op-ftr-root .op-sec-footer__contact-email:visited { color: var(--sf-accent); }
+.op-ftr-root .op-sec-footer__phone:visited,
+.op-ftr-root .op-sec-footer__links a:visited { color: var(--sf-muted); }
+.op-ftr-root .op-sec-footer__links a { color: var(--sf-muted); }
+.op-ftr-root .op-sec-footer__links a:hover { color: var(--sf-accent); }
+.op-ftr-root a:hover { color: #fff; }
+.op-ftr-root a:focus-visible {
+  outline: 3px solid #8be9ff; outline-offset: 4px; border-radius: 3px;
+}
+@media (max-width: 720px) {
+  .op-ftr-root .op-sec-footer__inner { width: calc(100% - 40px); }
+  .op-ftr-root .op-sec-footer__main {
+    padding: 25px 0 22px; grid-template-columns: minmax(0,1fr); gap: 22px;
+  }
+  .op-ftr-root .op-sec-footer__contact {
+    justify-self: start; align-items: flex-start; text-align: left;
+  }
+  .op-ftr-root .op-sec-footer__bottom { padding: 16px 0 20px; }
+}
+@media (max-width: 420px) {
+  .op-ftr-root .op-sec-footer__brand-sep { display: none; }
+  .op-ftr-root .op-sec-footer__brand-section { flex-basis: 100%; }
+  .op-ftr-root .op-sec-footer__links { gap: 12px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .op-ftr-root *, .op-ftr-root *::before, .op-ftr-root *::after {
+    scroll-behavior: auto !important;
+  }
+}
+
+.op-ftr-root .op-sec-footer__callback{border:0;border-radius:10px;padding:13px 22px;background:linear-gradient(135deg,#2fc7f7,#2e7df6);color:#fff;font:700 15px/1.3 Montserrat,Arial,sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(47,199,247,.22)}
+.op-ftr-root .op-sec-footer__callback:hover{background:#0066cc}
+.b24-form .b24-window-popup-p-center .b24-window-popup-wrapper,.b24-form .b24-window-popup-p-center .b24-window-popup-body,.b24-form .b24-window-popup-p-center .b24-form-wrapper,.b24-form .b24-window-popup-p-center .b24-form-header,.b24-form .b24-window-popup-p-center .b24-form-content,.b24-form .b24-window-popup-p-center .b24-form-sign{background:#111827!important;color:#e8edf7!important}
+.b24-form .b24-window-popup-p-center .b24-form-header-title{color:#fff!important}
+.b24-form .b24-window-popup-p-center .b24-form-header-description{color:#c0ccdc!important}
+.b24-form .b24-window-popup-p-center .b24-form-control{background:#1e2b40!important;border:1px solid #53627a!important;color:#f5f8ff!important;border-radius:10px!important}
+.b24-form .b24-window-popup-p-center .b24-form-control-label,.b24-form .b24-window-popup-p-center .b24-form-field-agreement{color:#e8edf7!important;opacity:1!important}
+</style>
+
+<footer class="op-sec-footer" aria-label="Информация о разделе и контакты Оптим Про">
+  <div class="op-sec-footer__inner">
+    <div class="op-sec-footer__main">
+      <div class="op-sec-footer__about">
+        <div class="op-sec-footer__brand">
+          <a class="op-sec-footer__brand-name" href="https://b24.pro/" aria-label="Оптим Про - главная страница">Оптим <span>Про</span></a>
+          <span class="op-sec-footer__brand-sep" aria-hidden="true"></span>
+          <span class="op-sec-footer__brand-section">Безопасность IT-систем</span>
+        </div>
+        <p class="op-sec-footer__intro">Практические чек-листы по безопасности Битрикс24 и сайтов. Бесплатно, без регистрации.</p>
+      </div>
+      <div class="op-sec-footer__contact">
+        <script data-b24-form="click/268/sjqan0" data-b24-form-telemetry-sign="v1:268:site.6a4c8718de76596d2e5877afeede3c91dc7840e170ee6e4e8b2981b3c1ef6623" data-skip-moving="true">(function(w,d,u){var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/180000|0);var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);})(window,document,'https://cdn-ru.bitrix24.ru/b1445091/crm/form/loader_268.js');</script>
+        <button type="button" class="op-sec-footer__callback">Заказать звонок</button>
+        <span class="op-sec-footer__contact-label">Есть вопрос по материалам?</span>
+        <a class="op-sec-footer__contact-email" href="mailto:info@b24.pro?subject=%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B0%D0%BC%20%D0%BE%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8">info@b24.pro</a>
+        <a class="op-sec-footer__phone" href="tel:+74957242010">+7 (495) 724-20-10</a>
+      </div>
+    </div>
+    <div class="op-sec-footer__bottom">
+      <div class="op-sec-footer__legal">ООО «Оптим ПРО» · ИНН 0800016850 · ОГРН 1240800002960 · © 2026</div>
+      <nav class="op-sec-footer__links" aria-label="Ссылки футера">
+        <a href="#security-materials">К материалам</a>
+        <a href="https://b24.pro/">Основной сайт</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</div>
+<script data-optim-security-callback="1">(function(){document.addEventListener('click',function(e){var a=e.target.closest('a[href="https://b24.pro/#b28970"]');if(!a)return;var b=document.querySelector('.op-sec-footer__callback');if(!b)return;e.preventDefault();b.click();},true)})();</script>
+<!-- КОНЕЦ ФУТЕРА /security/ -->

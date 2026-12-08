@@ -1,0 +1,2608 @@
+{
+  "site": "https://b24.pro",
+  "site_id": 238,
+  "date": "2026-12-08",
+  "source": "Bitrix24 landing.site.fullexport (published export) + landing.site.getlist",
+  "export_version": 3,
+  "limitations": [
+    "Only HTML_CODE present in published export was saved.",
+    "Missing HTML_CODE is not proof of a blank page.",
+    "External CSS/JS and assets referenced by HTML are not mirrored.",
+    "Existing repository source files were preserved and not overwritten."
+  ],
+  "statistics": {
+    "export_pages": 112,
+    "published_active_pages": 105,
+    "pages_with_html": 57,
+    "html_blocks": 67,
+    "blocks_without_html": 169,
+    "html_characters": 8118460
+  },
+  "pages": [
+    {
+      "landing_id": 1036,
+      "title": "Коробочная версия Битрикс24",
+      "export_code": "b24pro/box",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 21274,
+          "code": "27.one_col_fix_title_and_text_2",
+          "anchor": "b21260",
+          "html_available": false
+        },
+        {
+          "block_id": 32734,
+          "code": "11.3.tariffs24",
+          "anchor": "b32732",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1064,
+      "title": "Блог",
+      "export_code": "b24pro/blog",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 21606,
+          "code": "27.3.one_col_fix_title",
+          "anchor": "b21604",
+          "html_available": false
+        },
+        {
+          "block_id": 21594,
+          "code": "20.1.two_cols_fix_img_title_text",
+          "anchor": "b21592",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1066,
+      "title": "Пост",
+      "export_code": "b24pro/novostdetalno",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27206,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b27204",
+          "html_available": false
+        },
+        {
+          "block_id": 27190,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b27188",
+          "html_available": false
+        },
+        {
+          "block_id": 27202,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b27200",
+          "html_available": false
+        },
+        {
+          "block_id": 27184,
+          "code": "15.3.social_circles_black_white",
+          "anchor": "b27182",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1068,
+      "title": "Снимок дня",
+      "export_code": "b24pro/day_photo",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 21626,
+          "code": "01.big_with_text_2",
+          "anchor": "b21624",
+          "html_available": false
+        },
+        {
+          "block_id": 21630,
+          "code": "08.4.fix_title_and_text",
+          "anchor": "b21628",
+          "html_available": false
+        },
+        {
+          "block_id": 21638,
+          "code": "57.text_with_factoid_right",
+          "anchor": "b21636",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1180,
+      "title": "Договора - оферты компании Оптим Про",
+      "export_code": "b24pro/oferta_all",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 23160,
+          "code": "37.1.two_img_with_text_blocks",
+          "anchor": "b23158",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1390,
+      "title": "Блог",
+      "export_code": "b24pro/blog_hqom",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 29088,
+          "code": "html",
+          "anchor": "b29086",
+          "html_available": true,
+          "path": "site-live/pages/1390/block-29088.html",
+          "characters": 25544,
+          "linked_script_count": 0
+        },
+        {
+          "block_id": 33082,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b33080",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1394,
+      "title": "Пост 5 точек, где HR-процесс теряет деньги прямо сейчас",
+      "export_code": "b24pro/post_qsdc",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27210,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b27208",
+          "html_available": false
+        },
+        {
+          "block_id": 27214,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b27212",
+          "html_available": false
+        },
+        {
+          "block_id": 27218,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b27216",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1396,
+      "title": "Пост Сотрудник вышел, а доступов нет. Уже третий день",
+      "export_code": "b24pro/post_qsdc_bgdk",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27232,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b27224",
+          "html_available": false
+        },
+        {
+          "block_id": 27234,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b27226",
+          "html_available": false
+        },
+        {
+          "block_id": 27236,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b27228",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1420,
+      "title": "кейсы",
+      "export_code": "b24pro/cases",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32660,
+          "code": "html",
+          "anchor": "b27668",
+          "html_available": true,
+          "path": "site-live/pages/1420/block-32660.html",
+          "characters": 39769,
+          "linked_script_count": 3
+        }
+      ]
+    },
+    {
+      "landing_id": 1422,
+      "title": "Экономия 40% времени Пицца Синица",
+      "export_code": "b24pro/pustayastranitsa_iluc",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27674,
+          "code": "html",
+          "anchor": "b27672",
+          "html_available": true,
+          "path": "site-live/pages/1422/block-27674.html",
+          "characters": 584074,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1424,
+      "title": "«25% сотрудников увольняются на испытательном. И никто не знает почему»",
+      "export_code": "b24pro/post_qsdc_bgdk_thec",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27682,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b27676",
+          "html_available": false
+        },
+        {
+          "block_id": 27684,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b27678",
+          "html_available": false
+        },
+        {
+          "block_id": 27686,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b27680",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1426,
+      "title": "HR-портал — это дорого и долго. Нам пока не нужно",
+      "export_code": "b24pro/post_qsdc_reib",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27710,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b27708",
+          "html_available": false
+        },
+        {
+          "block_id": 27696,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b27690",
+          "html_available": false
+        },
+        {
+          "block_id": 27698,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b27692",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1428,
+      "title": "Зарплата идет, работы нет. Почему так происходит?",
+      "export_code": "b24pro/post_qsdc_bgdk_thec_dymn",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27718,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b27712",
+          "html_available": false
+        },
+        {
+          "block_id": 27720,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b27714",
+          "html_available": false
+        },
+        {
+          "block_id": 27722,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b27716",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1430,
+      "title": "Каждый второй зумер меняет работу раз в год. Средний срок на одном месте — чуть больше года.",
+      "export_code": "b24pro/post_qsdc_bgdk_thec_dymn_hvcq",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27730,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b27724",
+          "html_available": false
+        },
+        {
+          "block_id": 27732,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b27726",
+          "html_available": false
+        },
+        {
+          "block_id": 27734,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b27728",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1432,
+      "title": "Что делать с Hr процессом в битрикс24",
+      "export_code": "b24pro/post_qsdc_reib_cygu",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27742,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b27736",
+          "html_available": false
+        },
+        {
+          "block_id": 27744,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b27738",
+          "html_available": false
+        },
+        {
+          "block_id": 27746,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b27740",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1434,
+      "title": "«Пицца-Синица» перевела жалобы из стресса в управляемую аналитику",
+      "export_code": "b24pro/pustayastranitsa_iluc_cnok",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27758,
+          "code": "html",
+          "anchor": "b27756",
+          "html_available": true,
+          "path": "site-live/pages/1434/block-27758.html",
+          "characters": 57607,
+          "linked_script_count": 1
+        }
+      ]
+    },
+    {
+      "landing_id": 1438,
+      "title": "Масштабная цифровизация производственной компании «Магикрот» на Битрикс24",
+      "export_code": "b24pro/Large-scaledigitalizationofthemanufacturingcompany",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27824,
+          "code": "html",
+          "anchor": "b27822",
+          "html_available": true,
+          "path": "site-live/pages/1438/block-27824.html",
+          "characters": 66110,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/Масштабная цифровизация производственной компании «Магикрот» на Битрикс24.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1440,
+      "title": "Синхронизация Bnovo и Битрикс24: минус 92% ошибок администратора гостевого комплекса",
+      "export_code": "b24pro/SynchronizingBnovoandBitrix24",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27828,
+          "code": "html",
+          "anchor": "b27826",
+          "html_available": true,
+          "path": "site-live/pages/1440/block-27828.html",
+          "characters": 69139,
+          "linked_script_count": 1
+        }
+      ]
+    },
+    {
+      "landing_id": 1442,
+      "title": "Интеграция Битрикс24 + МойСклад: автоматизация продаж и производства шкафов управления",
+      "export_code": "b24pro/Bitrix24+MyWarehouseIntegration",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27832,
+          "code": "html",
+          "anchor": "b27830",
+          "html_available": true,
+          "path": "site-live/pages/1442/block-27832.html",
+          "characters": 71134,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/Интеграция Битрикс24 + МойСклад автоматизация продаж и производства шкафов управления.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1444,
+      "title": "100% ответов на звонки: интеграция Битрикс24 в сеть автосервисов",
+      "export_code": "b24pro/callresponse",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27836,
+          "code": "html",
+          "anchor": "b27834",
+          "html_available": true,
+          "path": "site-live/pages/1444/block-27836.html",
+          "characters": 335156,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/100% ответов на звонки интеграция Битрикс24 в сеть автосервисов.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1446,
+      "title": "Битрикс24 для девелопера: полный цикл продаж и учёт недвижимости на 12 смарт-процессах",
+      "export_code": "b24pro/fordevelopers",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27840,
+          "code": "html",
+          "anchor": "b27838",
+          "html_available": true,
+          "path": "site-live/pages/1446/block-27840.html",
+          "characters": 68356,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/Битрикс24 для девелопера полный цикл продаж и учёт недвижимости на 12 смарт-процессах.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1448,
+      "title": "Согласование 8 типов договоров в 5 раз быстрее: автоматизация документооборота на Битрикс24",
+      "export_code": "b24pro/Approvalof8typesofcontracts5timesfaster",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27844,
+          "code": "html",
+          "anchor": "b27842",
+          "html_available": true,
+          "path": "site-live/pages/1448/block-27844.html",
+          "characters": 67838,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/Согласование 8 типов договоров в 5 раз быстрее автоматизация документооборота на Битрикс24.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1456,
+      "title": "АРМ для массового найма и аутстаффинга на Битрикс24",
+      "export_code": "b24pro/Automatedworkstation",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27910,
+          "code": "html",
+          "anchor": "b27908",
+          "html_available": true,
+          "path": "site-live/pages/1456/block-27910.html",
+          "characters": 68572,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/АРМ для массового найма и аутстаффинга на Битрикс24.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1458,
+      "title": "Автоматизация тендера и выбора экспедиторов в логистической компании",
+      "export_code": "b24pro/Automation",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27914,
+          "code": "html",
+          "anchor": "b27912",
+          "html_available": true,
+          "path": "site-live/pages/1458/block-27914.html",
+          "characters": 69714,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/Автоматизация тендера и выбора экспедиторов в логистической компании.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1460,
+      "title": "Автоматизация производства, продаж и мониторинга оборудования на Битрикс24",
+      "export_code": "b24pro/Automateproductionsales",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27926,
+          "code": "html",
+          "anchor": "b27924",
+          "html_available": true,
+          "path": "site-live/pages/1460/block-27926.html",
+          "characters": 410944,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/Автоматизация производства, продаж и мониторинга оборудования на Битрикс24.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1464,
+      "title": "Автоматизация бронирования, продаж и клиентских коммуникаций санатория на Битрикс24",
+      "export_code": "b24pro/Levelautomation",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27934,
+          "code": "html",
+          "anchor": "b27932",
+          "html_available": true,
+          "path": "site-live/pages/1464/block-27934.html",
+          "characters": 497123,
+          "linked_script_count": 0,
+          "previous_repo_path": "cases/Автоматизация бронирования, продаж и клиентских коммуникаций санатория на Битрикс24.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1468,
+      "title": "Мессенджер",
+      "export_code": "b24pro/Messenger",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28154,
+          "code": "html",
+          "anchor": "b28152",
+          "html_available": false
+        },
+        {
+          "block_id": 32872,
+          "code": "html",
+          "anchor": "b32756",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1470,
+      "title": "Video calls",
+      "export_code": "b24pro/Videocalls",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27946,
+          "code": "html",
+          "anchor": "b27944",
+          "html_available": false
+        },
+        {
+          "block_id": 32882,
+          "code": "html",
+          "anchor": "b32778",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1472,
+      "title": "Коллабы",
+      "export_code": "b24pro/Collaborations",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27950,
+          "code": "html",
+          "anchor": "b27948",
+          "html_available": false
+        },
+        {
+          "block_id": 32874,
+          "code": "html",
+          "anchor": "b32764",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1474,
+      "title": "AI in Bitrix24",
+      "export_code": "b24pro/AIinBitrix24",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 27954,
+          "code": "html",
+          "anchor": "b27952",
+          "html_available": false
+        },
+        {
+          "block_id": 32866,
+          "code": "html",
+          "anchor": "b32784",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1478,
+      "title": "Политика конфиденциальности",
+      "export_code": "b24pro/Politikakonfidentsialnosti",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28010,
+          "code": "repo_978",
+          "anchor": "b27992",
+          "html_available": false
+        },
+        {
+          "block_id": 28012,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b27994",
+          "html_available": false
+        },
+        {
+          "block_id": 28014,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b27996",
+          "html_available": false
+        },
+        {
+          "block_id": 28016,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b27998",
+          "html_available": false
+        },
+        {
+          "block_id": 28018,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28000",
+          "html_available": false
+        },
+        {
+          "block_id": 28020,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28002",
+          "html_available": false
+        },
+        {
+          "block_id": 28022,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28004",
+          "html_available": false
+        },
+        {
+          "block_id": 28024,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28006",
+          "html_available": false
+        },
+        {
+          "block_id": 28026,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28008",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1484,
+      "title": " нормальный процесс выхода нового сотрудника",
+      "export_code": "b24pro/post_qsdc_reib_cygu_gfyo",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28106,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b28100",
+          "html_available": false
+        },
+        {
+          "block_id": 28108,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b28102",
+          "html_available": false
+        },
+        {
+          "block_id": 28110,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b28104",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1486,
+      "title": "Вебинар Цифровой HR портал",
+      "export_code": "b24pro/post_qsdc_reib_cygu_gfyo_vdca",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28118,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b28112",
+          "html_available": false
+        },
+        {
+          "block_id": 28120,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b28114",
+          "html_available": false
+        },
+        {
+          "block_id": 28122,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b28116",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1488,
+      "title": "99% работодателей сталкивались с накруткой опыта в резюме.",
+      "export_code": "b24pro/post_qsdc_reib_cygu_gfyo_vdca_ifsx",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28134,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b28128",
+          "html_available": false
+        },
+        {
+          "block_id": 28136,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b28130",
+          "html_available": false
+        },
+        {
+          "block_id": 28138,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b28132",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1490,
+      "title": "Вебинар Цифровой HR портал",
+      "export_code": "b24pro/post_qsdc_reib_cygu_gfyo_vdca_ifsx_nyiv",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28146,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b28140",
+          "html_available": false
+        },
+        {
+          "block_id": 28148,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b28142",
+          "html_available": false
+        },
+        {
+          "block_id": 28150,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b28144",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1492,
+      "title": "AI-агенты",
+      "export_code": "b24pro/AIinBitrix24_xwfb",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28158,
+          "code": "html",
+          "anchor": "b28156",
+          "html_available": false
+        },
+        {
+          "block_id": 32864,
+          "code": "html",
+          "anchor": "b32758",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1494,
+      "title": "MCP",
+      "export_code": "b24pro/AIinBitrix24_MCP",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28162,
+          "code": "html",
+          "anchor": "b28160",
+          "html_available": false
+        },
+        {
+          "block_id": 32868,
+          "code": "html",
+          "anchor": "b32762",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1498,
+      "title": "BitrixGPT + маркетплейс",
+      "export_code": "b24pro/BitrixGPT+Marketplace",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28174,
+          "code": "html",
+          "anchor": "b28172",
+          "html_available": false
+        },
+        {
+          "block_id": 32892,
+          "code": "html",
+          "anchor": "b32890",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1502,
+      "title": "Совместная работа",
+      "export_code": "b24pro/Collaboration",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28182,
+          "code": "html",
+          "anchor": "b28180",
+          "html_available": false
+        },
+        {
+          "block_id": 32838,
+          "code": "html",
+          "anchor": "b32806",
+          "html_available": false
+        },
+        {
+          "block_id": 32836,
+          "code": "html",
+          "anchor": "b32770",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1508,
+      "title": "CRM",
+      "export_code": "b24pro/CRM",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28258,
+          "code": "html",
+          "anchor": "b28256",
+          "html_available": false
+        },
+        {
+          "block_id": 32796,
+          "code": "html",
+          "anchor": "b32794",
+          "html_available": false
+        },
+        {
+          "block_id": 32750,
+          "code": "html",
+          "anchor": "b32746",
+          "html_available": false
+        },
+        {
+          "block_id": 32748,
+          "code": "html",
+          "anchor": "b32740",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1518,
+      "title": "1С",
+      "export_code": "b24pro/1C",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28302,
+          "code": "html",
+          "anchor": "b28300",
+          "html_available": false
+        },
+        {
+          "block_id": 32846,
+          "code": "html",
+          "anchor": "b32810",
+          "html_available": false
+        },
+        {
+          "block_id": 32844,
+          "code": "html",
+          "anchor": "b32766",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1520,
+      "title": "Складской учёт",
+      "export_code": "b24pro/Warehouse_accounting",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28306,
+          "code": "html",
+          "anchor": "b28304",
+          "html_available": false
+        },
+        {
+          "block_id": 32854,
+          "code": "html",
+          "anchor": "b32814",
+          "html_available": false
+        },
+        {
+          "block_id": 32852,
+          "code": "html",
+          "anchor": "b32782",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1522,
+      "title": "Онлайн-запись",
+      "export_code": "b24pro/booking_full",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28310,
+          "code": "html",
+          "anchor": "b28308",
+          "html_available": false
+        },
+        {
+          "block_id": 32858,
+          "code": "html",
+          "anchor": "b32816",
+          "html_available": false
+        },
+        {
+          "block_id": 32856,
+          "code": "html",
+          "anchor": "b32788",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1524,
+      "title": "BI конструктор",
+      "export_code": "b24pro/bi_full",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28314,
+          "code": "html",
+          "anchor": "b28312",
+          "html_available": false
+        },
+        {
+          "block_id": 32826,
+          "code": "html",
+          "anchor": "b32800",
+          "html_available": false
+        },
+        {
+          "block_id": 32824,
+          "code": "html",
+          "anchor": "b32752",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1526,
+      "title": "Сквозная аналитика",
+      "export_code": "b24pro/analytics",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28318,
+          "code": "html",
+          "anchor": "b28316",
+          "html_available": false
+        },
+        {
+          "block_id": 32842,
+          "code": "html",
+          "anchor": "b32802",
+          "html_available": false
+        },
+        {
+          "block_id": 32840,
+          "code": "html",
+          "anchor": "b32776",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1528,
+      "title": "Скрам",
+      "export_code": "b24pro/scrum",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28322,
+          "code": "html",
+          "anchor": "b28320",
+          "html_available": false
+        },
+        {
+          "block_id": 32878,
+          "code": "html",
+          "anchor": "b32772",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1530,
+      "title": "Мобильное приложение",
+      "export_code": "b24pro/mobile",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28326,
+          "code": "html",
+          "anchor": "b28324",
+          "html_available": false
+        },
+        {
+          "block_id": 32876,
+          "code": "html",
+          "anchor": "b32786",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1532,
+      "title": "Битрикс24 Потоки + AI",
+      "export_code": "b24pro/flowAI",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28330,
+          "code": "html",
+          "anchor": "b28328",
+          "html_available": true,
+          "path": "site-live/pages/1532/block-28330.html",
+          "characters": 67394,
+          "linked_script_count": 0,
+          "previous_repo_path": "tools/Потоки+AI.html"
+        },
+        {
+          "block_id": 32880,
+          "code": "html",
+          "anchor": "b32780",
+          "html_available": false
+        },
+        {
+          "block_id": 32998,
+          "code": "html",
+          "anchor": "b32948",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1534,
+      "title": "Таск-менеджер",
+      "export_code": "b24pro/tasks",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28334,
+          "code": "html",
+          "anchor": "b28332",
+          "html_available": false
+        },
+        {
+          "block_id": 32834,
+          "code": "html",
+          "anchor": "b32808",
+          "html_available": false
+        },
+        {
+          "block_id": 32832,
+          "code": "html",
+          "anchor": "b32790",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1536,
+      "title": "Автоматизация и роботизация",
+      "export_code": "b24pro/robotization",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28338,
+          "code": "html",
+          "anchor": "b28336",
+          "html_available": false
+        },
+        {
+          "block_id": 32822,
+          "code": "html",
+          "anchor": "b32798",
+          "html_available": false
+        },
+        {
+          "block_id": 32820,
+          "code": "html",
+          "anchor": "b32792",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1538,
+      "title": "Цифровое рабочее место",
+      "export_code": "b24pro/Digital_Workplace",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28342,
+          "code": "html",
+          "anchor": "b28340",
+          "html_available": false
+        },
+        {
+          "block_id": 32850,
+          "code": "html",
+          "anchor": "b32812",
+          "html_available": false
+        },
+        {
+          "block_id": 32848,
+          "code": "html",
+          "anchor": "b32774",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1540,
+      "title": "Битрикс24 КЭДО",
+      "export_code": "b24pro/KEDO",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28346,
+          "code": "html",
+          "anchor": "b28344",
+          "html_available": false
+        },
+        {
+          "block_id": 32862,
+          "code": "html",
+          "anchor": "b32818",
+          "html_available": false
+        },
+        {
+          "block_id": 32860,
+          "code": "html",
+          "anchor": "b32754",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1542,
+      "title": "Конструктор сайтов",
+      "export_code": "b24pro/Website_Builder",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28350,
+          "code": "html",
+          "anchor": "b28348",
+          "html_available": false
+        },
+        {
+          "block_id": 32870,
+          "code": "html",
+          "anchor": "b32768",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1554,
+      "title": "Лицензионное соглашение",
+      "export_code": "b24pro/Litsenzionnoesoglashenie _kjlv",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28520,
+          "code": "repo_978",
+          "anchor": "b28502",
+          "html_available": false
+        },
+        {
+          "block_id": 28522,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28504",
+          "html_available": false
+        },
+        {
+          "block_id": 28524,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28506",
+          "html_available": false
+        },
+        {
+          "block_id": 28526,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28508",
+          "html_available": false
+        },
+        {
+          "block_id": 28528,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28510",
+          "html_available": false
+        },
+        {
+          "block_id": 28530,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28512",
+          "html_available": false
+        },
+        {
+          "block_id": 28532,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28514",
+          "html_available": false
+        },
+        {
+          "block_id": 28534,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28516",
+          "html_available": false
+        },
+        {
+          "block_id": 28536,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28518",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1564,
+      "title": "Возможности Битрикс24",
+      "export_code": "b24pro/All",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32744,
+          "code": "html",
+          "anchor": "b32742",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1566,
+      "title": "Политика конфиденциальности",
+      "export_code": "b24pro/partner_tg_policy",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28604,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b28602",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1568,
+      "title": "Политика конфиденциальности копия",
+      "export_code": "b24pro/Politikakonfidentsialnosti_esjz",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28624,
+          "code": "repo_978",
+          "anchor": "b28606",
+          "html_available": false
+        },
+        {
+          "block_id": 28626,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28608",
+          "html_available": false
+        },
+        {
+          "block_id": 28628,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28610",
+          "html_available": false
+        },
+        {
+          "block_id": 28630,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28612",
+          "html_available": false
+        },
+        {
+          "block_id": 28632,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28614",
+          "html_available": false
+        },
+        {
+          "block_id": 28634,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28616",
+          "html_available": false
+        },
+        {
+          "block_id": 28636,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28618",
+          "html_available": false
+        },
+        {
+          "block_id": 28638,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28620",
+          "html_available": false
+        },
+        {
+          "block_id": 28640,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28622",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1570,
+      "title": "Лицензионное соглашение",
+      "export_code": "b24pro/Litsenzionnoesoglashenie ",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28660,
+          "code": "repo_978",
+          "anchor": "b28642",
+          "html_available": false
+        },
+        {
+          "block_id": 28662,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28644",
+          "html_available": false
+        },
+        {
+          "block_id": 28664,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28646",
+          "html_available": false
+        },
+        {
+          "block_id": 28666,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28648",
+          "html_available": false
+        },
+        {
+          "block_id": 28668,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28650",
+          "html_available": false
+        },
+        {
+          "block_id": 28670,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28652",
+          "html_available": false
+        },
+        {
+          "block_id": 28672,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28654",
+          "html_available": false
+        },
+        {
+          "block_id": 28674,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28656",
+          "html_available": false
+        },
+        {
+          "block_id": 28676,
+          "code": "04.7.one_col_fix_with_title_and_text_2",
+          "anchor": "b28658",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1572,
+      "title": "Геотрекер",
+      "export_code": "b24pro/geotrekker",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28720,
+          "code": "html",
+          "anchor": "b28718",
+          "html_available": true,
+          "path": "site-live/pages/1572/block-28720.html",
+          "characters": 405345,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1574,
+      "title": "Трудозатраты",
+      "export_code": "b24pro/laborcost",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28688,
+          "code": "html",
+          "anchor": "b28686",
+          "html_available": true,
+          "path": "site-live/pages/1574/block-28688.html",
+          "characters": 286905,
+          "linked_script_count": 0,
+          "previous_repo_path": "apps/laborcost.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1576,
+      "title": "optim gpt",
+      "export_code": "b24pro/optimgpt",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28694,
+          "code": "html",
+          "anchor": "b28690",
+          "html_available": true,
+          "path": "site-live/pages/1576/block-28694.html",
+          "characters": 312100,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1578,
+      "title": "Распознование документов РФ",
+      "export_code": "b24pro/passport",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28712,
+          "code": "html",
+          "anchor": "b28710",
+          "html_available": true,
+          "path": "site-live/pages/1578/block-28712.html",
+          "characters": 507192,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1580,
+      "title": "Переводчик в ОЛ",
+      "export_code": "b24pro/translator",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28724,
+          "code": "html",
+          "anchor": "b28722",
+          "html_available": true,
+          "path": "site-live/pages/1580/block-28724.html",
+          "characters": 368247,
+          "linked_script_count": 0,
+          "previous_repo_path": "apps/translator.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1588,
+      "title": "Внедрение CRM и автоматизация бизнес-процессов торгово-промышленной компании на Битрикс24 копия",
+      "export_code": "b24pro/ImplementingCRM_obei",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28806,
+          "code": "html",
+          "anchor": "b28804",
+          "html_available": true,
+          "path": "site-live/pages/1588/block-28806.html",
+          "characters": 218377,
+          "linked_script_count": 1,
+          "previous_repo_path": "cases/Внедрение CRM и автоматизация бизнес-процессов торгово-промышленной компании на Битрикс24.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1590,
+      "title": "21 смарт-процесс",
+      "export_code": "b24pro/21_smart_processes",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28814,
+          "code": "html",
+          "anchor": "b28812",
+          "html_available": true,
+          "path": "site-live/pages/1590/block-28814.html",
+          "characters": 846276,
+          "linked_script_count": 1
+        },
+        {
+          "block_id": 32712,
+          "code": "html",
+          "anchor": "b32710",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1604,
+      "title": "Оптим про",
+      "export_code": "b24pro/optimpro",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 28988,
+          "code": "html",
+          "anchor": "b28952",
+          "html_available": true,
+          "path": "site-live/pages/1604/block-28988.html",
+          "characters": 41038,
+          "linked_script_count": 0,
+          "previous_repo_path": "blocks/block-01-hero.html"
+        },
+        {
+          "block_id": 28996,
+          "code": "html",
+          "anchor": "b28956",
+          "html_available": true,
+          "path": "site-live/pages/1604/block-28996.html",
+          "characters": 13745,
+          "linked_script_count": 0,
+          "previous_repo_path": "blocks/block-02-results.html"
+        },
+        {
+          "block_id": 29156,
+          "code": "html",
+          "anchor": "b29154",
+          "html_available": true,
+          "path": "site-live/pages/1604/block-29156.html",
+          "characters": 7852,
+          "linked_script_count": 0,
+          "previous_repo_path": "blocks/block-03-about.html"
+        },
+        {
+          "block_id": 32730,
+          "code": "html",
+          "anchor": "b32728",
+          "html_available": false
+        },
+        {
+          "block_id": 29006,
+          "code": "html",
+          "anchor": "b28966",
+          "html_available": true,
+          "path": "site-live/pages/1604/block-29006.html",
+          "characters": 71796,
+          "linked_script_count": 0,
+          "previous_repo_path": "blocks/block-08-certs.html"
+        },
+        {
+          "block_id": 28990,
+          "code": "html",
+          "anchor": "b28954",
+          "html_available": true,
+          "path": "site-live/pages/1604/block-28990.html",
+          "characters": 40663,
+          "linked_script_count": 0,
+          "previous_repo_path": "blocks/block-05-apps.html"
+        },
+        {
+          "block_id": 29092,
+          "code": "html",
+          "anchor": "b29090",
+          "html_available": true,
+          "path": "site-live/pages/1604/block-29092.html",
+          "characters": 31888,
+          "linked_script_count": 0,
+          "previous_repo_path": "blocks/block-07-project-map.html"
+        },
+        {
+          "block_id": 29010,
+          "code": "html",
+          "anchor": "b28970",
+          "html_available": true,
+          "path": "site-live/pages/1604/block-29010.html",
+          "characters": 33605,
+          "linked_script_count": 0,
+          "previous_repo_path": "blocks/block-10-form.html"
+        },
+        {
+          "block_id": 29096,
+          "code": "html",
+          "anchor": "b29094",
+          "html_available": true,
+          "path": "site-live/pages/1604/block-29096.html",
+          "characters": 15337,
+          "linked_script_count": 0,
+          "previous_repo_path": "blocks/block-09-faq.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1610,
+      "title": "Приложения Оптим Про",
+      "export_code": "b24pro/apps-page_woqe",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 29058,
+          "code": "html",
+          "anchor": "b29056",
+          "html_available": true,
+          "path": "site-live/pages/1610/block-29058.html",
+          "characters": 76697,
+          "linked_script_count": 0,
+          "previous_repo_path": "apps/apps-page.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1612,
+      "title": "Контакт центр",
+      "export_code": "b24pro/contact-center",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 29064,
+          "code": "html",
+          "anchor": "b29062",
+          "html_available": false
+        },
+        {
+          "block_id": 32830,
+          "code": "html",
+          "anchor": "b32804",
+          "html_available": false
+        },
+        {
+          "block_id": 32828,
+          "code": "html",
+          "anchor": "b32760",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1620,
+      "title": "Интеграция: Телемост",
+      "export_code": "b24pro/telemost",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 29144,
+          "code": "html",
+          "anchor": "b29142",
+          "html_available": true,
+          "path": "site-live/pages/1620/block-29144.html",
+          "characters": 492008,
+          "linked_script_count": 0,
+          "previous_repo_path": "apps/telemost.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1736,
+      "title": "Безопасность IT-систем",
+      "export_code": "b24pro/security",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30812,
+          "code": "html",
+          "anchor": "b30810",
+          "html_available": true,
+          "path": "site-live/pages/1736/block-30812.html",
+          "characters": 20987,
+          "linked_script_count": 0
+        },
+        {
+          "block_id": 30490,
+          "code": "html",
+          "anchor": "b30488",
+          "html_available": true,
+          "path": "site-live/pages/1736/block-30490.html",
+          "characters": 63383,
+          "linked_script_count": 0
+        },
+        {
+          "block_id": 30816,
+          "code": "html",
+          "anchor": "b30814",
+          "html_available": true,
+          "path": "site-live/pages/1736/block-30816.html",
+          "characters": 8051,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1754,
+      "title": "Евгений Носов",
+      "export_code": "b24pro/evgenynosov",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30826,
+          "code": "html",
+          "anchor": "b30820",
+          "html_available": true,
+          "path": "site-live/pages/1754/block-30826.html",
+          "characters": 70360,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1756,
+      "title": "Наша команда",
+      "export_code": "b24pro/directory",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 31506,
+          "code": "html",
+          "anchor": "b31504",
+          "html_available": true,
+          "path": "site-live/pages/1756/block-31506.html",
+          "characters": 48989,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1760,
+      "title": "Ольга",
+      "export_code": "b24pro/olga.m",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30870,
+          "code": "html",
+          "anchor": "b30864",
+          "html_available": true,
+          "path": "site-live/pages/1760/block-30870.html",
+          "characters": 71448,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1770,
+      "title": "Станислав Лаванов",
+      "export_code": "b24pro/stanislav.l",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30932,
+          "code": "html",
+          "anchor": "b30930",
+          "html_available": true,
+          "path": "site-live/pages/1770/block-30932.html",
+          "characters": 71136,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1772,
+      "title": "Сергей Ревуцкий",
+      "export_code": "b24pro/sergey-r",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30956,
+          "code": "html",
+          "anchor": "b30934",
+          "html_available": true,
+          "path": "site-live/pages/1772/block-30956.html",
+          "characters": 75457,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1774,
+      "title": "Максим Головин",
+      "export_code": "b24pro/maxim-g",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30958,
+          "code": "html",
+          "anchor": "b30936",
+          "html_available": true,
+          "path": "site-live/pages/1774/block-30958.html",
+          "characters": 70722,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1776,
+      "title": "Глеб Древаль",
+      "export_code": "b24pro/gleb-d",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30960,
+          "code": "html",
+          "anchor": "b30938",
+          "html_available": true,
+          "path": "site-live/pages/1776/block-30960.html",
+          "characters": 73617,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1778,
+      "title": "Данила Лебедев",
+      "export_code": "b24pro/danila-l",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30962,
+          "code": "html",
+          "anchor": "b30940",
+          "html_available": true,
+          "path": "site-live/pages/1778/block-30962.html",
+          "characters": 71497,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1780,
+      "title": "Виталий Минич",
+      "export_code": "b24pro/vitaliy-m",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30964,
+          "code": "html",
+          "anchor": "b30942",
+          "html_available": true,
+          "path": "site-live/pages/1780/block-30964.html",
+          "characters": 73124,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1782,
+      "title": "Илья Романюк",
+      "export_code": "b24pro/ilya-r",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30966,
+          "code": "html",
+          "anchor": "b30944",
+          "html_available": true,
+          "path": "site-live/pages/1782/block-30966.html",
+          "characters": 79075,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1784,
+      "title": "Владислав Просеков",
+      "export_code": "b24pro/vladislav-p",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30968,
+          "code": "html",
+          "anchor": "b30946",
+          "html_available": true,
+          "path": "site-live/pages/1784/block-30968.html",
+          "characters": 65890,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1786,
+      "title": "Арина Потапова",
+      "export_code": "b24pro/arina-p",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30970,
+          "code": "html",
+          "anchor": "b30948",
+          "html_available": true,
+          "path": "site-live/pages/1786/block-30970.html",
+          "characters": 70744,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1788,
+      "title": "Диляра Фатихова",
+      "export_code": "b24pro/dilyara-f",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30972,
+          "code": "html",
+          "anchor": "b30950",
+          "html_available": true,
+          "path": "site-live/pages/1788/block-30972.html",
+          "characters": 63216,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1790,
+      "title": "Полина Татаренкова",
+      "export_code": "b24pro/polina-t",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30974,
+          "code": "html",
+          "anchor": "b30952",
+          "html_available": true,
+          "path": "site-live/pages/1790/block-30974.html",
+          "characters": 63261,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1792,
+      "title": "Михаил Вишняков",
+      "export_code": "b24pro/mikhail-v",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30976,
+          "code": "html",
+          "anchor": "b30954",
+          "html_available": true,
+          "path": "site-live/pages/1792/block-30976.html",
+          "characters": 70639,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1794,
+      "title": "Марк Антонов",
+      "export_code": "b24pro/mark-a",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 30982,
+          "code": "html",
+          "anchor": "b30980",
+          "html_available": true,
+          "path": "site-live/pages/1794/block-30982.html",
+          "characters": 76892,
+          "linked_script_count": 0
+        }
+      ]
+    },
+    {
+      "landing_id": 1796,
+      "title": "Header",
+      "export_code": "b24pro/header_jidz",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 31470,
+          "code": "html",
+          "anchor": "b31464",
+          "html_available": false
+        },
+        {
+          "block_id": 31472,
+          "code": "html",
+          "anchor": "b31468",
+          "html_available": true,
+          "path": "site-live/pages/1796/block-31472.html",
+          "characters": 27401,
+          "linked_script_count": 0
+        },
+        {
+          "block_id": 31480,
+          "code": "html",
+          "anchor": "b31478",
+          "html_available": true,
+          "path": "site-live/pages/1796/block-31480.html",
+          "characters": 1371,
+          "linked_script_count": 1
+        }
+      ]
+    },
+    {
+      "landing_id": 1798,
+      "title": "Footer",
+      "export_code": "b24pro/footer",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 31474,
+          "code": "html",
+          "anchor": "b31466",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1828,
+      "title": "СК «Богатырь»: продажи, документы и работа бригад в Битрикс24",
+      "export_code": "b24pro/sk-bogatyr",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32562,
+          "code": "html",
+          "anchor": "b32558",
+          "html_available": true,
+          "path": "site-live/pages/1828/block-32562.html",
+          "characters": 64285,
+          "linked_script_count": 1
+        },
+        {
+          "block_id": 32664,
+          "code": "html",
+          "anchor": "b32662",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1830,
+      "title": "ИП Авдонин: кандидаты и коммуникации в одной CRM",
+      "export_code": "b24pro/ip-avdonin",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32946,
+          "code": "html",
+          "anchor": "b32944",
+          "html_available": true,
+          "path": "site-live/pages/1830/block-32946.html",
+          "characters": 74154,
+          "linked_script_count": 1
+        },
+        {
+          "block_id": 32668,
+          "code": "html",
+          "anchor": "b32666",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1832,
+      "title": "ИП Катаев: управление строительными проектами по сценарию",
+      "export_code": "b24pro/ip-kataev",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32578,
+          "code": "html",
+          "anchor": "b32574",
+          "html_available": true,
+          "path": "site-live/pages/1832/block-32578.html",
+          "characters": 75640,
+          "linked_script_count": 1
+        },
+        {
+          "block_id": 32672,
+          "code": "html",
+          "anchor": "b32670",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1834,
+      "title": "Альфа Квест: сбор обратной связи в Битрикс24",
+      "export_code": "b24pro/alfa-kvest-feedback",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32586,
+          "code": "html",
+          "anchor": "b32582",
+          "html_available": true,
+          "path": "site-live/pages/1834/block-32586.html",
+          "characters": 87820,
+          "linked_script_count": 2
+        },
+        {
+          "block_id": 32676,
+          "code": "html",
+          "anchor": "b32674",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1836,
+      "title": "Альфа Квест: поломки и отчёты по паркам в одной системе",
+      "export_code": "b24pro/alfa-kvest-maintenance",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32594,
+          "code": "html",
+          "anchor": "b32590",
+          "html_available": true,
+          "path": "site-live/pages/1836/block-32594.html",
+          "characters": 94305,
+          "linked_script_count": 2
+        },
+        {
+          "block_id": 32680,
+          "code": "html",
+          "anchor": "b32678",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1838,
+      "title": "Бест Импортейд Карс: автомобили и сделки — в одном Битрикс24",
+      "export_code": "b24pro/best-imported-cars",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32602,
+          "code": "html",
+          "anchor": "b32598",
+          "html_available": false
+        },
+        {
+          "block_id": 32684,
+          "code": "html",
+          "anchor": "b32682",
+          "html_available": false
+        },
+        {
+          "block_id": 32648,
+          "code": "html",
+          "anchor": "b32646",
+          "html_available": true,
+          "path": "site-live/pages/1838/block-32648.html",
+          "characters": 258,
+          "linked_script_count": 2
+        }
+      ]
+    },
+    {
+      "landing_id": 1840,
+      "title": "Альфа Квест: руководитель анализирует продажи в одном BI-отчёте",
+      "export_code": "b24pro/alfa-kvest-sales-bi",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32610,
+          "code": "html",
+          "anchor": "b32606",
+          "html_available": true,
+          "path": "site-live/pages/1840/block-32610.html",
+          "characters": 19966,
+          "linked_script_count": 2
+        },
+        {
+          "block_id": 32688,
+          "code": "html",
+          "anchor": "b32686",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1842,
+      "title": "Мельцер Групп: письма клиентов превращаются в задачи с ответственными",
+      "export_code": "b24pro/meltser-client-requests",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32618,
+          "code": "html",
+          "anchor": "b32614",
+          "html_available": true,
+          "path": "site-live/pages/1842/block-32618.html",
+          "characters": 20291,
+          "linked_script_count": 2
+        },
+        {
+          "block_id": 32692,
+          "code": "html",
+          "anchor": "b32690",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1844,
+      "title": "НИИ ЭМ: проект, договоры и расчёты связали в Битрикс24",
+      "export_code": "b24pro/nii-em-project-finance",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32626,
+          "code": "html",
+          "anchor": "b32622",
+          "html_available": true,
+          "path": "site-live/pages/1844/block-32626.html",
+          "characters": 18949,
+          "linked_script_count": 2
+        },
+        {
+          "block_id": 32696,
+          "code": "html",
+          "anchor": "b32694",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1846,
+      "title": "ФК «Сибирь»: документы согласуют по маршрутам в Битрикс24",
+      "export_code": "b24pro/fc-sibir-approvals",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32634,
+          "code": "html",
+          "anchor": "b32630",
+          "html_available": true,
+          "path": "site-live/pages/1846/block-32634.html",
+          "characters": 20758,
+          "linked_script_count": 2
+        },
+        {
+          "block_id": 32700,
+          "code": "html",
+          "anchor": "b32698",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1848,
+      "title": "Альфа Квест: работу с клиентами перенесли из amoCRM в Битрикс24",
+      "export_code": "b24pro/alfa-kvest-migration",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32642,
+          "code": "html",
+          "anchor": "b32638",
+          "html_available": true,
+          "path": "site-live/pages/1848/block-32642.html",
+          "characters": 19888,
+          "linked_script_count": 2
+        },
+        {
+          "block_id": 32704,
+          "code": "html",
+          "anchor": "b32702",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1850,
+      "title": "НИИ ЭМ: договорные документы формируются из данных CRM",
+      "export_code": "b24pro/nii-em-document-templates",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32654,
+          "code": "html",
+          "anchor": "b32650",
+          "html_available": true,
+          "path": "site-live/pages/1850/block-32654.html",
+          "characters": 19714,
+          "linked_script_count": 2
+        },
+        {
+          "block_id": 32708,
+          "code": "html",
+          "anchor": "b32706",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1856,
+      "title": "NG Kids: заявки четырёх филиалов собрали в одной CRM",
+      "export_code": "b24pro/ng-kids-crm",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32920,
+          "code": "html",
+          "anchor": "b32916",
+          "html_available": true,
+          "path": "site-live/pages/1856/block-32920.html",
+          "characters": 47112,
+          "linked_script_count": 1
+        }
+      ]
+    },
+    {
+      "landing_id": 1858,
+      "title": "Поверители.рф: заявки мастерам и результаты выездов в одной системе",
+      "export_code": "b24pro/poveriteli-rf",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 32942,
+          "code": "html",
+          "anchor": "b32940",
+          "html_available": true,
+          "path": "site-live/pages/1858/block-32942.html",
+          "characters": 50515,
+          "linked_script_count": 1
+        }
+      ]
+    },
+    {
+      "landing_id": 1860,
+      "title": "Согласие на обработку персональных данных",
+      "export_code": "b24pro/personal-data-consent",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 33046,
+          "code": "html",
+          "anchor": "b33044",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1862,
+      "title": "Пост копия",
+      "export_code": "b24pro/vnedrenie-bitriks24-v-srednem-i-krupnom-biznese",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 33056,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b33048",
+          "html_available": false
+        },
+        {
+          "block_id": 33058,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b33050",
+          "html_available": false
+        },
+        {
+          "block_id": 33060,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b33052",
+          "html_available": false
+        },
+        {
+          "block_id": 33062,
+          "code": "15.3.social_circles_black_white",
+          "anchor": "b33054",
+          "html_available": false
+        }
+      ]
+    },
+    {
+      "landing_id": 1864,
+      "title": "Пост копия",
+      "export_code": "b24pro/prava-dostupa-bitriks24-nastroyka-roley",
+      "public": true,
+      "active": true,
+      "blocks": [
+        {
+          "block_id": 33072,
+          "code": "32.2.2.img_one_big_full__contain",
+          "anchor": "b33064",
+          "html_available": false
+        },
+        {
+          "block_id": 33074,
+          "code": "04.1.one_col_fix_with_title",
+          "anchor": "b33066",
+          "html_available": false
+        },
+        {
+          "block_id": 33076,
+          "code": "27.4.one_col_fix_text",
+          "anchor": "b33068",
+          "html_available": false
+        },
+        {
+          "block_id": 33078,
+          "code": "15.3.social_circles_black_white",
+          "anchor": "b33070",
+          "html_available": false
+        }
+      ]
+    }
+  ]
+}

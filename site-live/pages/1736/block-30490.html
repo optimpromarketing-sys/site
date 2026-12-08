@@ -1,0 +1,743 @@
+<!-- ОПТИМ ПРО · ТЕЛО РАЗДЕЛА /security/ — вставить во второй HTML-блок -->
+<div class="op-security-body" id="opSecurityBody">
+
+<style>
+/* ОПТИМ ПРО / SECURITY — стили ограничены одним HTML-блоком */
+.op-security-body{
+ --sc-bg:#080f1e; --sc-surface:#101d30; --sc-surface2:#0d192b;
+ --sc-text:#f0f6ff; --sc-muted:#aebed2; --sc-soft:#8296b1;
+ --sc-accent:#47d6ff; --sc-border:rgba(176,211,242,.16);
+ --sc-font:'Montserrat','Segoe UI',Arial,sans-serif;
+ isolation:isolate;position:relative;overflow:hidden;min-width:0;
+ color:var(--sc-text);background:var(--sc-bg);font-family:var(--sc-font);line-height:1.55;
+}
+.op-security-body,.op-security-body *, .op-security-body *::before,.op-security-body *::after{box-sizing:border-box}
+.op-security-body h1,.op-security-body h2,.op-security-body h3,.op-security-body p{margin:0;padding:0}
+.op-security-body a{text-decoration:none!important;color:inherit}
+.op-security-body button,.op-security-body input{font:inherit}
+.op-security-body button{cursor:pointer}
+.op-security-body a:focus-visible,.op-security-body button:focus-visible,.op-security-body input:focus-visible{outline:3px solid #8be9ff;outline-offset:3px}
+.op-security-body [id^="security-"]{scroll-margin-top:112px}
+.op-security-body .sc-wrap{width:min(1192px,calc(100% - 72px));margin:0 auto}
+.op-security-body .sc-upper{font-weight:750;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sc-accent)}
+.op-security-body .sc-muted{color:var(--sc-muted)}
+.op-security-body .sc-hero{position:relative;border-bottom:1px solid var(--sc-border);background:radial-gradient(ellipse 55% 95% at 100% 0%,rgba(47,130,200,.10),transparent 75%),linear-gradient(125deg,#081426 0%,#08101e 80%);}
+.op-security-body .sc-hero-inner{padding:64px 0 61px}
+.op-security-body .sc-hero-content{max-width:850px}
+.op-security-body .sc-eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.op-security-body .sc-eyebrow-line{width:27px;height:2px;background:var(--sc-accent);border-radius:4px}
+.op-security-body h1{font-size:clamp(34px,3.65vw,51px);line-height:1.12;letter-spacing:-.055em;font-weight:800;color:#fff;max-width:690px}
+.op-security-body h1 span{color:var(--sc-accent)}
+.op-security-body .sc-hero-text{font-size:16px;line-height:1.75;color:#c0d1e3;max-width:770px;margin-top:22px}
+.op-security-body .sc-hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:29px}
+.op-security-body .sc-btn{min-height:46px;padding:12px 19px;display:inline-flex;align-items:center;justify-content:center;gap:11px;border-radius:10px;font-weight:750;font-size:13px;border:1px solid var(--sc-border);transition:background .2s ease,border-color .2s ease,transform .2s ease,color .2s ease;white-space:normal;text-align:center}
+.op-security-body .sc-btn svg{width:16px;height:16px;flex:0 0 auto}
+.op-security-body .sc-btn-primary{background:var(--sc-accent);border-color:var(--sc-accent);color:#071326!important}
+.op-security-body .sc-btn-primary:hover{background:#8beaff;border-color:#8beaff;transform:translateY(-1px)}
+.op-security-body .sc-btn-secondary{background:rgba(255,255,255,.025);color:#e4f1fe!important}
+.op-security-body .sc-btn-secondary:hover{background:rgba(71,214,255,.08);border-color:rgba(71,214,255,.5)}
+.op-security-body .sc-hero-proof{margin-top:13px;color:#91aac4;font-size:12px;line-height:1.65}
+.op-security-body .sc-hero-help{margin-top:28px;padding-left:17px;border-left:2px solid rgba(71,214,255,.47);font-size:13px;line-height:1.75;color:#b6c8d9}
+.op-security-body .sc-hero-help a{color:#a9e8ff!important;font-weight:750;text-decoration:underline!important;text-underline-offset:3px;text-decoration-color:rgba(169,232,255,.5)!important}
+.op-security-body .sc-hero-help a:hover{color:#fff!important}
+/* Каталог */
+.op-security-body .sc-catalog{padding:78px 0 96px}
+.op-security-body .sc-section-top{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}
+.op-security-body .sc-section-top h2{font-size:clamp(25px,2.55vw,35px);line-height:1.25;letter-spacing:-.03em;font-weight:800;margin-top:9px}
+.op-security-body .sc-section-top p{max-width:370px;font-size:13px;line-height:1.65;color:var(--sc-muted)}
+.op-security-body .sc-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.op-security-body .sc-card{min-height:278px;display:flex;flex-direction:column;align-items:flex-start;background:var(--sc-surface);border:1px solid var(--sc-border);border-radius:16px;padding:25px 22px 23px;transition:border-color .2s,transform .2s,background .2s}
+.op-security-body .sc-card:hover{border-color:rgba(71,214,255,.52);background:#13243b;transform:translateY(-2px)}
+.op-security-body .sc-card-ico{width:54px;height:54px;display:flex;align-items:center;justify-content:center;border-radius:13px;color:var(--sc-accent);background:rgba(71,214,255,.075);border:1px solid rgba(71,214,255,.15);margin-bottom:24px}
+.op-security-body .sc-card-ico svg{width:30px;height:30px}
+.op-security-body .sc-card-kicker{font-size:11px;color:#8fa6c2;margin-bottom:7px}
+.op-security-body .sc-card h3{font-size:17px;font-weight:750;line-height:1.35;color:#f4f9ff;margin-bottom:10px;letter-spacing:-.015em}
+.op-security-body .sc-card p{font-size:12px;color:var(--sc-muted);line-height:1.6;margin-bottom:18px}
+.op-security-body .sc-card-link{margin-top:auto;color:var(--sc-accent);font-weight:750;font-size:12px;display:inline-flex;align-items:center;gap:8px}
+.op-security-body .sc-catalog-note{margin-top:19px;font-size:12px;color:var(--sc-soft);line-height:1.65}
+/* Инструкции */
+.op-security-body .sc-guide-area{border-top:1px solid var(--sc-border);background:linear-gradient(180deg,#0b1627,#080f1e)}
+.op-security-body .sc-guide{padding:84px 0 92px;border-bottom:1px solid var(--sc-border)}
+.op-security-body .sc-guide-grid{display:grid;grid-template-columns:minmax(0,0.75fr) minmax(0,1.25fr);gap:70px;align-items:start}
+.op-security-body .sc-guide-meta{display:flex;gap:10px;align-items:center;color:var(--sc-accent);font-size:12px;font-weight:750;margin-bottom:20px}
+.op-security-body .sc-guide-num{border:1px solid rgba(71,214,255,.34);padding:5px 9px;border-radius:7px;font-variant-numeric:tabular-nums}
+.op-security-body .sc-guide h2{font-size:clamp(25px,2.45vw,36px);font-weight:800;line-height:1.22;letter-spacing:-.035em;margin-bottom:17px;color:#fff}
+.op-security-body .sc-guide-intro{font-size:14px;line-height:1.78;color:#b9c8dd;max-width:390px}
+.op-security-body .sc-guide-owner{margin-top:23px;display:flex;gap:10px;align-items:center;font-size:12px;color:#8ca3bb}
+.op-security-body .sc-guide-owner::before{content:"";width:7px;height:7px;border:1px solid #77d7fa;border-radius:50%;flex:0 0 auto}
+.op-security-body .sc-sources{margin-top:30px;padding-top:24px;border-top:1px solid var(--sc-border);max-width:390px}
+.op-security-body .sc-sources-title{font-size:13px;font-weight:750;line-height:1.4;color:#e6f3ff;letter-spacing:0;text-transform:none;margin-bottom:6px}
+.op-security-body .sc-sources-desc{font-size:12px;line-height:1.6;color:#9db6ca;margin-bottom:12px}
+.op-security-body .sc-sources a{display:flex;align-items:flex-start;gap:9px;color:#a6daf6!important;font-size:13px;line-height:1.55;margin:10px 0;text-decoration:underline!important;text-underline-offset:3px;text-decoration-color:rgba(166,218,246,.28)!important}
+.op-security-body .sc-sources a:hover{color:#fff!important}
+.op-security-body .sc-sources a svg{width:13px;height:13px;flex:0 0 auto;margin-top:3px}
+.op-security-body .sc-list{border:1px solid var(--sc-border);background:rgba(15,30,48,.74);border-radius:18px;overflow:hidden}
+.op-security-body .sc-list-header{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 22px;border-bottom:1px solid var(--sc-border)}
+.op-security-body .sc-list-header h3{font-size:13px;font-weight:750;color:#eaf7ff}
+.op-security-body .sc-count{font-size:12px;color:#91adc6;font-variant-numeric:tabular-nums;white-space:nowrap}
+.op-security-body .sc-check{display:flex;align-items:flex-start;gap:15px;padding:20px 22px;border-bottom:1px solid rgba(176,211,242,.11);cursor:pointer;transition:background .15s}
+.op-security-body .sc-check:last-of-type{border-bottom:0}
+.op-security-body .sc-check:hover{background:rgba(71,214,255,.035)}
+.op-security-body .sc-check input{appearance:none;-webkit-appearance:none;margin:3px 0 0;width:21px;height:21px;flex:0 0 21px;border-radius:6px;background:#0b1a2b;border:1.5px solid #617a93;cursor:pointer;position:relative;transition:background .15s,border-color .15s}
+.op-security-body .sc-check input:checked{background:#2ac7ec;border-color:#2ac7ec}
+.op-security-body .sc-check input:checked::after{content:"";position:absolute;width:9px;height:5px;border-left:2px solid #081626;border-bottom:2px solid #081626;left:5px;top:5px;transform:rotate(-45deg)}
+.op-security-body .sc-check span{min-width:0}
+.op-security-body .sc-check strong{display:block;font-size:13px;color:#f2f8ff;font-weight:750;line-height:1.52}
+.op-security-body .sc-check p{font-size:12px;color:#9fb4cb;line-height:1.7;margin-top:6px}
+.op-security-body .sc-check input:checked + span strong{color:#add8e9}
+.op-security-body .sc-guide-tools{padding:19px 22px 21px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;border-top:1px solid rgba(176,211,242,.11)}
+.op-security-body .sc-guide-tools .sc-btn{min-height:41px;font-size:12px;padding:10px 14px}
+.op-security-body .sc-clear{padding:10px 2px;background:transparent;border:0;color:#a9bbcd;font-size:12px;font-weight:650}
+.op-security-body .sc-clear:hover{color:#fff}
+.op-security-body .sc-mini-note{margin-top:13px;font-size:11px;color:#7f98ae;line-height:1.6}
+.op-security-body .sc-print-credit{margin-top:14px;padding:14px 16px;border-left:2px solid rgba(71,214,255,.5);font-size:11px;line-height:1.7;color:#809db9}
+.op-security-body .sc-print-credit a{color:#bcecff!important;text-decoration:underline!important;text-underline-offset:2px}
+/* Уместный финальный блок, не форма и не аудит */
+.op-security-body .sc-bottom{padding:77px 0 90px}
+.op-security-body .sc-bottom-inner{display:flex;justify-content:space-between;align-items:center;gap:40px;padding:31px 0;border-top:1px solid var(--sc-border)}
+.op-security-body .sc-bottom h2{font-size:23px;line-height:1.3;letter-spacing:-.025em;margin-bottom:11px}
+.op-security-body .sc-bottom p{font-size:13px;line-height:1.75;color:#a9bbd0;max-width:670px}
+.op-security-body .sc-disclaimer{margin-top:18px;padding:18px 22px;border:1px solid rgba(176,211,242,.13);border-radius:12px;font-size:11px;color:#879fba;line-height:1.7}
+.op-security-body .sc-express-scope{max-width:820px;margin:2px 0 17px;font-size:11px;line-height:1.65;color:#8ca9c2}
+@media(max-width:1060px){
+ .op-security-body .sc-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .op-security-body .sc-card{min-height:225px}
+ .op-security-body .sc-guide-grid{gap:37px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+}
+@media(max-width:760px){
+ .op-security-body .sc-wrap{width:min(100% - 40px,640px)}
+ .op-security-body .sc-hero-inner{padding:51px 0 50px}
+ .op-security-body .sc-hero-text{font-size:15px;line-height:1.7}
+ .op-security-body .sc-catalog{padding:58px 0 65px}
+ .op-security-body .sc-section-top{display:block}
+ .op-security-body .sc-section-top p{margin-top:12px}
+ .op-security-body .sc-guide{padding:62px 0 67px}
+ .op-security-body .sc-guide-grid{display:block}
+ .op-security-body .sc-guide-aside{margin-bottom:27px}
+ .op-security-body .sc-sources{margin-top:21px;padding-top:16px;max-width:none}
+ .op-security-body .sc-guide-intro{max-width:none}
+ .op-security-body .sc-bottom{padding:49px 0 60px}
+ .op-security-body .sc-bottom-inner{display:block}
+ .op-security-body .sc-bottom .sc-btn{margin-top:22px}
+}
+@media(max-width:490px){
+ .op-security-body .sc-wrap{width:calc(100% - 32px)}
+ .op-security-body h1{font-size:clamp(30px,8.25vw,38px)}
+ .op-security-body .sc-hero-actions .sc-btn{width:100%}
+ .op-security-body .sc-hero-help{font-size:12px;margin-top:23px}
+ .op-security-body .sc-cards{grid-template-columns:1fr;gap:11px}
+ .op-security-body .sc-card{min-height:0;padding:20px 19px}
+ .op-security-body .sc-card-ico{margin-bottom:15px;width:45px;height:45px}
+ .op-security-body .sc-card-ico svg{width:26px;height:26px}
+ .op-security-body .sc-card p{margin-bottom:14px}
+ .op-security-body .sc-check{padding:17px 15px;gap:12px}
+ .op-security-body .sc-list-header,.op-security-body .sc-guide-tools{padding-left:15px;padding-right:15px}
+ .op-security-body .sc-list-header{flex-wrap:wrap;gap:5px}
+ .op-security-body .sc-btn{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.op-security-body *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{
+ /* Изолируем выбранную инструкцию от шапки, подвала и блоков Bitrix24. */
+ body.opsec-print-active{background:#fff!important;color:#111!important}
+ body.opsec-print-active *{visibility:hidden!important}
+ body.opsec-print-active .opsec-print-hide{display:none!important}
+ body.opsec-print-active .op-security-body,body.opsec-print-active .op-security-body .sc-guide.sc-print-target,body.opsec-print-active .op-security-body .sc-guide.sc-print-target *{visibility:visible!important}
+ body.opsec-print-active .op-security-body{position:static!important;overflow:visible!important;color:#111!important;background:#fff!important;font:12px Arial,sans-serif!important}
+ body.opsec-print-active .op-security-body .sc-hero,body.opsec-print-active .op-security-body .sc-catalog,body.opsec-print-active .op-security-body .sc-bottom{display:none!important}
+ body.opsec-print-active .op-security-body .sc-guide-area{background:#fff!important;border:0!important}
+ body.opsec-print-active .op-security-body .sc-guide:not(.sc-print-target){display:none!important}
+ body.opsec-print-active .op-security-body .sc-guide.sc-print-target{position:static!important;width:100%!important;padding:0!important;margin:0!important;display:block!important;border:0!important;background:#fff!important;color:#111!important}
+ body.opsec-print-active .op-security-body .sc-wrap{width:100%!important;max-width:100%!important;padding:0 12mm!important}
+ body.opsec-print-active .op-security-body .sc-guide-grid{display:block!important}
+ body.opsec-print-active .op-security-body .sc-guide h2{font-size:23px!important;color:#111!important;margin-bottom:6px!important}
+ body.opsec-print-active .op-security-body .sc-guide-meta,body.opsec-print-active .op-security-body .sc-guide-owner,body.opsec-print-active .op-security-body .sc-guide-intro,body.opsec-print-active .op-security-body .sc-sources a,body.opsec-print-active .op-security-body .sc-print-credit,body.opsec-print-active .op-security-body .sc-check p,body.opsec-print-active .op-security-body .sc-check strong{color:#222!important}
+ body.opsec-print-active .op-security-body .sc-guide-aside{margin-bottom:14px!important}
+ body.opsec-print-active .op-security-body .sc-sources{margin-top:12px!important;padding-top:8px!important;max-width:none!important}
+ body.opsec-print-active .op-security-body .sc-sources a{margin:3px 0!important;font-size:10px!important}
+ body.opsec-print-active .op-security-body .sc-list{border:1px solid #ccc!important;background:#fff!important}
+ body.opsec-print-active .op-security-body .sc-list-header{padding:8px 12px!important;border-bottom:1px solid #ccc!important}
+ body.opsec-print-active .op-security-body .sc-list-header h3,body.opsec-print-active .op-security-body .sc-count{color:#222!important}
+ body.opsec-print-active .op-security-body .sc-check{padding:9px 12px!important;background:#fff!important;break-inside:avoid}
+ body.opsec-print-active .op-security-body .sc-check input{appearance:auto!important;-webkit-appearance:checkbox!important;accent-color:#111!important;width:16px;height:16px;flex-basis:16px;background:#fff!important;border:1px solid #000!important}
+ body.opsec-print-active .op-security-body .sc-check input:checked::after{display:none!important}
+ body.opsec-print-active .op-security-body .sc-check strong{font-size:11px!important}
+ body.opsec-print-active .op-security-body .sc-check p{font-size:10px!important;margin-top:3px!important}
+ body.opsec-print-active .op-security-body .sc-guide-tools,body.opsec-print-active .op-security-body .sc-mini-note{display:none!important}
+ body.opsec-print-active .op-security-body .sc-print-credit{font-size:10px!important;margin-top:12px!important}
+ body.opsec-print-active .op-security-body .sc-print-credit a{color:#222!important}
+ @page{size:A4;margin:14mm 10mm}
+}
+
+/* Регулярное обслуживание: компактные поля, не отправляющие данные */
+.op-security-body .sc-service-fields{padding:20px 22px 22px;border-top:1px solid rgba(176,211,242,.11);background:rgba(71,214,255,.018)}
+.op-security-body .sc-service-title{font-size:12px;font-weight:750;color:#dff4ff;margin-bottom:13px}
+.op-security-body .sc-service-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.op-security-body .sc-service-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.op-security-body .sc-service-field:first-child{grid-column:1/-1}
+.op-security-body .sc-service-field span{font-size:11px;line-height:1.3;color:#a6bdd2}
+.op-security-body .sc-service-field input{display:block;width:100%;min-width:0;height:40px;padding:8px 12px;background:#081829;border:1px solid rgba(176,211,242,.22);border-radius:8px;color:#e6f4ff;font-size:12px;color-scheme:dark}
+.op-security-body .sc-service-field input::placeholder{color:#7991a9}
+.op-security-body .sc-anchor-alias{display:block;position:relative;height:0;top:-100px;visibility:hidden}
+@media(max-width:490px){.op-security-body .sc-service-fields{padding-left:15px;padding-right:15px}.op-security-body .sc-service-grid{grid-template-columns:1fr}.op-security-body .sc-service-field:first-child{grid-column:auto}}
+@media print{
+ body.opsec-print-active .op-security-body .sc-service-fields{padding:12px!important;border:1px solid #ccc!important;background:#fff!important;margin-top:7px!important}
+ body.opsec-print-active .op-security-body .sc-service-title,body.opsec-print-active .op-security-body .sc-service-field span{color:#222!important}
+ body.opsec-print-active .op-security-body .sc-service-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important}
+ body.opsec-print-active .op-security-body .sc-service-field:first-child{grid-column:1/-1!important}
+ body.opsec-print-active .op-security-body .sc-service-field input{height:30px!important;background:#fff!important;border:1px solid #bbb!important;color:#111!important;color-scheme:light!important}
+}
+
+
+/* LEAD VERSION: список рисков и вопросов, без фиктивных чекбоксов и оценки защищённости. */
+.op-security-body .sc-risk-panel{border:1px solid var(--sc-border);background:rgba(15,30,48,.74);border-radius:17px;overflow:hidden}
+.op-security-body .sc-risk-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:23px 24px 19px;border-bottom:1px solid var(--sc-border)}
+.op-security-body .sc-risk-top h3{font-size:18px;line-height:1.35;letter-spacing:-.02em;color:#f4f9ff;margin-top:5px;font-weight:750}
+.op-security-body .sc-risk-total{font-size:11px;color:#97b8ce;border:1px solid rgba(176,211,242,.18);border-radius:7px;padding:6px 9px;white-space:nowrap}
+.op-security-body .sc-risk-list{list-style:none;padding:0;margin:0}
+.op-security-body .sc-risk-item{display:flex;gap:16px;padding:19px 24px 20px;border-bottom:1px solid rgba(176,211,242,.10);break-inside:avoid}
+.op-security-body .sc-risk-num{flex:0 0 25px;color:#67c9e8;font-size:11px;font-weight:750;font-variant-numeric:tabular-nums;padding-top:3px}
+.op-security-body .sc-risk-body{min-width:0;flex:1}
+.op-security-body .sc-risk-body h4{font-size:14px;line-height:1.45;font-weight:750;letter-spacing:-.012em;color:#f0f9ff;margin:0}
+.op-security-body .sc-risk-why{font-size:12px;line-height:1.65;color:#a9bfd1;margin-top:6px}
+.op-security-body .sc-risk-question{font-size:12px;line-height:1.7;color:#cae7f4;margin-top:11px}
+.op-security-body .sc-risk-question strong{font-weight:750;color:#58c9ec}
+.op-security-body .sc-risk-tools{display:flex;flex-wrap:wrap;gap:10px;padding:18px 24px 20px}
+.op-security-body .sc-risk-tools .sc-btn{font-size:12px;padding:10px 14px;min-height:42px}
+.op-security-body .sc-guide-offer{margin-top:22px;padding:19px 20px;background:rgba(71,214,255,.04);border:1px solid rgba(71,214,255,.17);border-radius:13px;max-width:390px}
+.op-security-body .sc-guide-offer p{font-size:13px;line-height:1.6;color:#deedf8;margin-bottom:13px}
+.op-security-body .sc-guide-offer .sc-btn{font-size:12px;width:100%}
+.op-security-body .sc-guide-offer small{display:block;font-size:10px;line-height:1.6;color:#89aac1;margin-top:10px}
+/* Документация открыта всегда; ниже - предложение помощи. */
+.op-security-body .sc-sources-open{display:block}
+@media(max-width:760px){.op-security-body .sc-guide-offer{max-width:none;margin-top:18px}}
+@media(max-width:490px){.op-security-body .sc-risk-top{padding:18px 16px}.op-security-body .sc-risk-item{gap:12px;padding:18px 16px}.op-security-body .sc-risk-tools{padding:15px 16px}.op-security-body .sc-risk-tools .sc-btn{width:100%}.op-security-body .sc-risk-top h3{font-size:16px}.op-security-body .sc-risk-total{font-size:10px}}
+@media print{
+ body.opsec-print-active .op-security-body .sc-risk-panel{border:1px solid #ccc!important;border-radius:0!important;background:#fff!important}
+ body.opsec-print-active .op-security-body .sc-risk-top{padding:10px 12px!important;border-bottom:1px solid #aaa!important}
+ body.opsec-print-active .op-security-body .sc-risk-top h3{font-size:15px!important;color:#111!important}
+ body.opsec-print-active .op-security-body .sc-risk-total,body.opsec-print-active .op-security-body .sc-risk-top .sc-upper{color:#444!important}
+ body.opsec-print-active .op-security-body .sc-risk-item{padding:10px 12px!important;background:#fff!important;border-bottom:1px solid #ddd!important}
+ body.opsec-print-active .op-security-body .sc-risk-num,body.opsec-print-active .op-security-body .sc-risk-question strong{color:#222!important}
+ body.opsec-print-active .op-security-body .sc-risk-body h4{font-size:12px!important;color:#111!important}
+ body.opsec-print-active .op-security-body .sc-risk-why,body.opsec-print-active .op-security-body .sc-risk-question{font-size:10.5px!important;line-height:1.4!important;color:#222!important;margin-top:4px!important}
+ body.opsec-print-active .op-security-body .sc-risk-tools,body.opsec-print-active .op-security-body .sc-guide-offer{display:none!important}
+ body.opsec-print-active .op-security-body .sc-sources-title,body.opsec-print-active .op-security-body .sc-sources-desc{color:#222!important}
+}
+
+
+/* Уточнения к версии для руководителя: реальные риски, минимум декоративных статусов. */
+.op-security-body .sc-risk-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.op-security-body .sc-risk-kind{color:#85a0b7;font-size:10px;letter-spacing:.01em;white-space:nowrap}
+.op-security-body .sc-bridge{margin-bottom:16px;border:1px solid rgba(71,214,255,.20);border-radius:13px;background:rgba(71,214,255,.045);padding:17px 19px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.op-security-body .sc-bridge-text{min-width:0;max-width:630px}
+.op-security-body .sc-bridge-text strong{font-size:13px;font-weight:750;color:#e4f5ff}
+.op-security-body .sc-bridge-text p{margin-top:6px;font-size:12px;line-height:1.65;color:#b6cadd}
+.op-security-body .sc-bridge-link{display:inline-flex;flex:0 0 auto;align-items:center;gap:6px;font-weight:750;color:#82dbff!important;font-size:12px;line-height:1.4;border-bottom:1px solid rgba(130,219,255,.40);padding-bottom:2px}
+.op-security-body .sc-bridge-link:hover{color:#fff!important;border-bottom-color:#fff}
+.op-security-body .sc-bridge-neutral{background:rgba(255,255,255,.025);border-color:rgba(176,211,242,.13)}
+.op-security-body .sc-risk-kind{font-weight:500}
+@media(max-width:760px){.op-security-body .sc-bridge{display:block}.op-security-body .sc-bridge-link{margin-top:12px}}
+@media(max-width:490px){.op-security-body .sc-risk-heading{display:block}.op-security-body .sc-risk-kind{display:block;margin-top:4px}}
+@media print{
+  body.opsec-print-active .op-security-body .sc-bridge{background:#fff!important;border:1px solid #ccc!important;padding:10px 12px!important;break-inside:avoid}
+  body.opsec-print-active .op-security-body .sc-bridge-text strong,body.opsec-print-active .op-security-body .sc-bridge-text p,body.opsec-print-active .op-security-body .sc-risk-kind{color:#333!important}
+  body.opsec-print-active .op-security-body .sc-bridge-link{color:#333!important}
+}
+
+</style>
+
+
+<main>
+  <section class="sc-hero" aria-labelledby="securityTitle">
+    <div class="sc-wrap sc-hero-inner">
+      <div class="sc-hero-content">
+        <div class="sc-eyebrow"><span class="sc-eyebrow-line" aria-hidden="true"></span><span class="sc-upper">Бесплатный практический гайд</span></div>
+        <h1 id="securityTitle">Безопасность Битрикс24: <span>что стоит проверить</span></h1>
+        <p class="sc-hero-text">Собрали конкретные вопросы по доступам, интеграциям, обновлениям и резервным копиям. Выберите свой вариант Битрикс24 или сайта и передайте список тому, кто его обслуживает.</p>
+        <div class="sc-hero-actions">
+          <a class="sc-btn sc-btn-primary" href="#security-materials">Перейти к проверкам
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 7 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <p class="sc-hero-proof">Бесплатно и без регистрации · Можно переслать администратору</p>
+        <p class="sc-hero-help">Нет своего администратора Битрикс24? <a href="https://b24.pro/#b28970" target="_blank" rel="noopener noreferrer">Напишите нам</a> - поможем проверить основные настройки.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc-catalog sc-wrap" id="security-materials" aria-labelledby="securityMaterialsTitle">
+    <div class="sc-section-top">
+      <div><div class="sc-upper">4 системы · вопросы ответственному</div><h2 id="securityMaterialsTitle">Выберите свою систему</h2></div>
+      <p>Не нужно разбираться в настройках самому. Выберите тип системы и передайте вопросы тому, кто отвечает за неё.</p>
+    </div>
+    <div class="sc-cards">
+
+      <a class="sc-card" href="#security-cloud">
+        <span class="sc-card-ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 24.5h16a5.5 5.5 0 0 0 .1-11 8.5 8.5 0 0 0-16.5-1.7A6.4 6.4 0 0 0 8.5 24.5Z"/><path d="M16 15v6m-3-3h6"/></svg></span>
+        <span class="sc-card-kicker">Облачный Битрикс24 · 7 вопросов</span>
+        <h3>Битрикс24 в облаке</h3>
+        <p>Пользователи, права CRM, двухфакторная защита, вебхуки и приложения.</p>
+        <span class="sc-card-link">Посмотреть вопросы <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 10h12m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="sc-card" href="#security-box">
+        <span class="sc-card-ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="22" height="10" rx="2.5"/><rect x="5" y="18" width="22" height="10" rx="2.5"/><path d="M10 9h.01M10 23h.01M15 9h8M15 23h8"/></svg></span>
+        <span class="sc-card-kicker">Коробочный Битрикс24 · 5 дополнительных</span>
+        <h3>Коробочный Битрикс24</h3>
+        <p>Дополнительные проверки сервера, обновлений, уязвимостей и резервных копий.</p>
+        <span class="sc-card-link">Посмотреть вопросы <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 10h12m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="sc-card" href="#security-b24-sites">
+        <span class="sc-card-ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="25" height="22" rx="3"/><path d="M3.5 11h25M9 8h.01M13 8h.01M12 20l3-3 3 3 4-5"/></svg></span>
+        <span class="sc-card-kicker">Сайты Битрикс24 · 3 вопроса</span>
+        <h3>Сайты Битрикс24</h3>
+        <p>Права публикации, получение заявок и подключённые компанией внешние сервисы.</p>
+        <span class="sc-card-link">Посмотреть вопросы <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 10h12m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="sc-card" href="#security-bitrix-cms">
+        <span class="sc-card-ico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5h20v22H6zM6 11h20M11 5v22M16 16h6M16 21h6"/></svg></span>
+        <span class="sc-card-kicker">1С-Битрикс · 6 вопросов</span>
+        <h3>Сайты на 1С-Битрикс</h3>
+        <p>Управление сайтом: обновления CMS и модулей, сканер безопасности, защита и резервное восстановление.</p>
+        <span class="sc-card-link">Посмотреть вопросы <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3.5 10h12m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+    <p class="sc-catalog-note">Это вопросы для обсуждения с ответственным сотрудником, а не результат диагностики. Оптим Про не проверяла вашу систему и не делает выводов о наличии уязвимостей.</p>
+  </section>
+  <div class="sc-guide-area">
+    <section aria-labelledby="heading-cloud" class="sc-guide" data-guide="cloud" id="security-cloud">
+<div class="sc-wrap sc-guide-grid">
+<div class="sc-guide-aside">
+<div class="sc-guide-meta"><span class="sc-guide-num">01</span> Облачный Битрикс24</div>
+<h2 id="heading-cloud">Доступы, интеграции и контроль действий</h2>
+<p class="sc-guide-intro">Семь вопросов, которые стоит задать ответственному за облачный Битрикс24. Не нужно разбираться в настройках самому: важно получить конкретные ответы и понять, кто контролирует риски.</p>
+<p class="sc-guide-owner">Кому передать: администратору портала или ответственному за CRM</p><div class="sc-sources sc-sources-open" aria-label="Материалы для самостоятельного изучения">
+        <h3 class="sc-sources-title">Для самостоятельного изучения</h3>
+        <p class="sc-sources-desc">Официальная документация по вопросам этого раздела.</p>
+<a href="https://helpdesk.bitrix24.ru/manual/safety/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Общий гайд Битрикс24 по безопасности</span></a>
+<a href="https://helpdesk.bitrix24.ru/open/26676294/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Новая двухфакторная аутентификация</span></a>
+<a href="https://helpdesk.bitrix24.ru/manual/safety/l/29854/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Роли и права доступа</span></a>
+<a href="https://helpdesk.bitrix24.ru/manual/safety/l/29856/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Приложения и вебхуки</span></a>
+      </div>
+<div class="sc-guide-offer">
+        <p>Если в ответах есть сомнения, за 30 минут вместе с вашим администратором посмотрим основные доступы, роли CRM и интеграции.</p>
+        <a class="sc-btn sc-btn-primary" href="https://b24.pro/#b28970" target="_blank" rel="noopener noreferrer">Запросить экспресс-проверку</a>
+        <small>По демонстрации экрана, без передачи паролей. В итоге - краткие замечания и следующие шаги.</small>
+      </div>
+</div>
+<div>
+<div class="sc-risk-panel">
+<div class="sc-risk-top"><div><span class="sc-upper">Для руководителя и ответственного</span><h3>Что важно держать под контролем</h3></div><span class="sc-risk-total">7 вопросов</span></div>
+<ol class="sc-risk-list"><li class="sc-risk-item">
+<span aria-hidden="true" class="sc-risk-num">01</span>
+<div class="sc-risk-body">
+<h4>Двухфакторная аутентификация</h4>
+<p class="sc-risk-why">Если пароль сотрудника попадёт к постороннему, отсутствие второго фактора повышает риск доступа к порталу.</p>
+<p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Обязательна ли двухфакторная аутентификация для сотрудников и администраторов? Кто контролирует её использование?</p>
+</div>
+</li><li class="sc-risk-item">
+<span aria-hidden="true" class="sc-risk-num">02</span>
+<div class="sc-risk-body">
+<h4>Администраторы и бывшие сотрудники</h4>
+<p class="sc-risk-why">Лишние административные права опасны, а отключение бывшего сотрудника без проверки связанных интеграций может остановить рабочие процессы.</p>
+<p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Сколько у нас администраторов? Все ли уволенные сотрудники лишены доступа? Есть ли интеграции, связанные с их учётными записями?</p>
+</div>
+</li><li class="sc-risk-item">
+<span aria-hidden="true" class="sc-risk-num">03</span>
+<div class="sc-risk-body">
+<h4>Роли и права CRM</h4>
+<p class="sc-risk-why">При избыточных правах сотрудник может выгрузить клиентскую базу, удалить данные или просматривать сделки чужих подразделений.</p>
+<p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кому разрешены экспорт, удаление и просмотр клиентских данных в разных воронках? Когда эти права пересматривались?</p>
+</div>
+</li><li class="sc-risk-item">
+<span aria-hidden="true" class="sc-risk-num">04</span>
+<div class="sc-risk-body">
+<h4>Сторонние приложения</h4>
+<p class="sc-risk-why">Подключённые приложения могут иметь доступ к клиентской информации даже после того, как необходимость в них исчезла.</p>
+<p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Есть ли список всех установленных приложений с назначением, ответственным и выданными правами?</p>
+</div>
+</li><li class="sc-risk-item">
+<span aria-hidden="true" class="sc-risk-num">05</span>
+<div class="sc-risk-body">
+<h4>Вебхуки и токены</h4>
+<p class="sc-risk-why">Вебхук с избыточными полномочиями или раскрытым токеном может дать посторонним доступ к данным и операциям CRM.</p>
+<p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто может создавать вебхуки? Все ли действующие подключения нужны и где безопасно хранятся их секреты?</p>
+</div>
+</li><li class="sc-risk-item">
+<span aria-hidden="true" class="sc-risk-num">06</span>
+<div class="sc-risk-body">
+<h4>История действий и экспорт данных</h4>
+<p class="sc-risk-why">Необычные выгрузки данных могут оставаться незамеченными, если история событий и действия сотрудников никто не просматривает.</p>
+<p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Какие журналы доступны на нашем тарифе? Кто и как часто проверяет экспорты, необычные входы и изменения данных?</p>
+</div>
+</li><li class="sc-risk-item">
+<span aria-hidden="true" class="sc-risk-num">07</span>
+<div class="sc-risk-body">
+<h4>Действия при инциденте</h4>
+<p class="sc-risk-why">При подозрении на утечку или взлом время теряется, если заранее не определены ответственные и порядок блокировки доступа.</p>
+<p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто оперативно блокирует учётные записи, отзывает токены и обращается в поддержку Битрикс24?</p>
+</div>
+</li></ol>
+<div class="sc-risk-tools">
+<button class="sc-btn sc-btn-secondary" data-copy-guide="security-cloud" type="button">Скопировать ссылку для сотрудника</button>
+<button class="sc-btn sc-btn-secondary" data-print-guide="security-cloud" type="button">Печать / сохранить PDF</button>
+</div>
+</div>
+
+
+</div>
+</div>
+</section>
+    <section class="sc-guide" id="security-box" data-guide="box" aria-labelledby="heading-box">
+  <div class="sc-wrap sc-guide-grid">
+    <div class="sc-guide-aside">
+      <div class="sc-guide-meta"><span class="sc-guide-num">02</span> Коробочный Битрикс24</div>
+      <h2 id="heading-box">Дополнительные риски коробочного Битрикс24</h2>
+      <div class="sc-guide-intro">Для коробки актуальны все семь проверок из облачного раздела. Дополнительно компания отвечает за обновления платформы, защиту своего сервера и резервное копирование.</div>
+      <p class="sc-guide-owner">Кому передать: администратору Битрикс24 и ответственному за сервер</p>
+      <div class="sc-sources sc-sources-open" aria-label="Материалы для самостоятельного изучения">
+        <h3 class="sc-sources-title">Для самостоятельного изучения</h3>
+        <p class="sc-sources-desc">Официальная документация по вопросам этого раздела.</p>
+<a href="https://helpdesk.bitrix24.ru/open/24668808/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Обновление коробочного Битрикс24</span></a>
+<a href="https://helpdesk.bitrix24.ru/open/29322712/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Защита серверов и инфраструктуры</span></a>
+<a href="https://docs.1c-bitrix.ru/pages/security/proactive-security.html" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Проактивная защита и сканер безопасности</span></a>
+<a href="https://docs.1c-bitrix.ru/pages/advanced/backup.html" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Резервное копирование и восстановление</span></a>
+      </div>
+<div class="sc-guide-offer">
+        <p>За 30 минут вместе с вашим специалистом разберём ключевые настройки коробочного Битрикс24 и определим, что стоит проверить глубже.</p>
+        <a class="sc-btn sc-btn-primary" href="https://b24.pro/#b28970" target="_blank" rel="noopener noreferrer">Запросить экспресс-проверку</a>
+        <small>По демонстрации экрана, без передачи паролей. Глубокую проверку сервера при необходимости согласуем отдельно.</small>
+      </div>
+    </div>
+    <div>
+      <div class="sc-bridge" aria-label="Базовые проверки для коробочного Битрикс24">
+  <div class="sc-bridge-text"><strong>Сначала проверьте общие доступы</strong><p>Все 7 вопросов об учётных записях, ролях CRM, интеграциях и действиях сотрудников из раздела об облаке актуальны и для коробочного Битрикс24. Здесь перечислены только дополнительные риски собственного сервера.</p></div>
+  <a class="sc-bridge-link" href="#security-cloud">Посмотреть 7 общих проверок <span aria-hidden="true">↗</span></a>
+</div>
+      <div class="sc-risk-panel">
+        <div class="sc-risk-top"><div><span class="sc-upper">Для руководителя и ответственного</span><h3>Что важно держать под контролем</h3></div><span class="sc-risk-total">5 вопросов</span></div>
+        <ol class="sc-risk-list">
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">01</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Ответственный за сопровождение</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Без назначенного ответственного критические обновления и проверки могут месяцами откладываться.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто отвечает за безопасность коробочного Битрикс24 и сервера? Есть ли согласованный график обслуживания?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">02</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Обновления платформы и сервера</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Неустановленные исправления Битрикс24, ОС, PHP или базы данных могут оставлять известные уязвимости открытыми.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Когда обновляли Битрикс24 и серверное окружение? Кто отслеживает критические исправления и отвечает за их установку?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">03</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Проверка уязвимостей и посторонних изменений</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Ошибки конфигурации, небезопасные доработки или внедрённый посторонний код могут долго оставаться незамеченными. Один сканер не гарантирует обнаружение всех угроз.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Когда проводили проверку безопасности? Кто анализирует результаты, сторонние модули и подозрительные изменения файлов?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">04</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Резервные копии и возможность восстановления</h4><span class="sc-risk-kind">Надёжность работы</span></div>
+    <p class="sc-risk-why">Если копии не создаются, хранятся только на основном сервере или не пригодны для восстановления, авария может остановить работу компании.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Где хранятся резервные копии базы и файлов? Кто контролирует их создание и когда последний раз проверяли возможность восстановления?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">05</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Доступ к серверу и журналы событий</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Даже при корректных правах внутри Битрикс24 лишние доступы к серверу, базе данных и панели управления создают отдельный риск.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто имеет доступ к серверу, базе и хостингу? Кто отслеживает подозрительные входы, изменения и предупреждения?</p>
+  </div>
+</li>
+</ol>
+        <div class="sc-risk-tools">
+          <button class="sc-btn sc-btn-secondary" type="button" data-copy-guide="security-box">Скопировать ссылку для сотрудника</button>
+          <button class="sc-btn sc-btn-secondary" type="button" data-print-guide="security-box">Печать полного списка / PDF</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    <section class="sc-guide" id="security-b24-sites" data-guide="b24-sites" aria-labelledby="heading-b24-sites">
+  <div class="sc-wrap sc-guide-grid">
+    <div class="sc-guide-aside">
+      <div class="sc-guide-meta"><span class="sc-guide-num">03</span> Сайты в конструкторе Битрикс24</div>
+      <h2 id="heading-b24-sites">Публикация сайта и получение заявок</h2>
+      <div class="sc-guide-intro">Битрикс24 обеспечивает размещение сайтов в своём облаке. Здесь не нужно искать отдельные «серверные» уязвимости: важнее понимать, кто меняет страницы, что подключено к сайту и доходят ли заявки.</div>
+      <p class="sc-guide-owner">Кому передать: администратору портала и ответственному за сайт</p>
+      <div class="sc-sources sc-sources-open" aria-label="Материалы для самостоятельного изучения">
+        <h3 class="sc-sources-title">Для самостоятельного изучения</h3>
+        <p class="sc-sources-desc">Официальная документация по вопросам этого раздела.</p>
+<a href="https://helpdesk.bitrix24.ru/open/28073940/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Как настроить права доступа к сайтам</span></a>
+<a href="https://helpdesk.bitrix24.ru/open/7557973/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>SSL-сертификаты в Битрикс24</span></a>
+<a href="https://helpdesk.bitrix24.ru/open/24938078" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Защита от спама в CRM-формах</span></a>
+      </div>
+<div class="sc-guide-offer">
+        <p>За 30 минут вместе с ответственным посмотрим права на публикацию, сторонние подключения и маршрут заявок из форм.</p>
+        <a class="sc-btn sc-btn-primary" href="https://b24.pro/#b28970" target="_blank" rel="noopener noreferrer">Запросить экспресс-проверку</a>
+        <small>По демонстрации экрана, без передачи паролей. В итоге - краткие замечания и следующие шаги.</small>
+      </div>
+    </div>
+    <div>
+      <div class="sc-bridge sc-bridge-neutral">
+  <div class="sc-bridge-text"><strong>За размещение сайта отвечает Битрикс24</strong><p>В облачном конструкторе Битрикс24 поддерживает серверную среду и обычно выпускает SSL-сертификат для подключённого домена. Ваша зона контроля - права публикации, собственные подключения и работа форм. Общие права CRM рассматриваются в разделе про облако.</p></div>
+</div>
+      <div class="sc-risk-panel">
+        <div class="sc-risk-top"><div><span class="sc-upper">Для руководителя и ответственного</span><h3>Что важно держать под контролем</h3></div><span class="sc-risk-total">3 вопроса</span></div>
+        <ol class="sc-risk-list">
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">01</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Права на редактирование и публикацию</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Человек с избыточными правами может изменить или удалить публичную страницу, даже если не отвечает за сайт.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто может редактировать, публиковать и удалять страницы? Пересматривали ли эти права после кадровых изменений?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">02</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>CRM-формы и получение обращений</h4><span class="sc-risk-kind">Надёжность работы</span></div>
+    <p class="sc-risk-why">Ошибка настройки формы или антиспама может мешать приёму заявок. Это вопрос надёжности продаж, а не уязвимость конструктора.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто отвечает за формы? Когда проверяли путь контрольной заявки от отправки до появления в CRM у нужного сотрудника?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">03</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Сторонние подключения, если они есть</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Подключённые самой компанией счётчики, скрипты и виджеты стоит учитывать и пересматривать. Сам факт их наличия не означает проблему безопасности Битрикс24.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Какие внешние скрипты и виджеты мы добавили на сайт? Для чего они нужны и кто отвечает за их настройку?</p>
+  </div>
+</li>
+</ol>
+        <div class="sc-risk-tools">
+          <button class="sc-btn sc-btn-secondary" type="button" data-copy-guide="security-b24-sites">Скопировать ссылку для сотрудника</button>
+          <button class="sc-btn sc-btn-secondary" type="button" data-print-guide="security-b24-sites">Печать / сохранить PDF</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    <section class="sc-guide" id="security-bitrix-cms" data-guide="bus" aria-labelledby="heading-bus">
+  <div class="sc-wrap sc-guide-grid">
+    <div class="sc-guide-aside">
+      <div class="sc-guide-meta"><span class="sc-guide-num">04</span> 1С-Битрикс: Управление сайтом</div>
+      <h2 id="heading-bus">Безопасность и устойчивость собственного сайта</h2>
+      <div class="sc-guide-intro">Это отдельная CMS, а не конструктор сайтов Битрикс24. Владелец сайта или его подрядчик контролирует обновления, безопасность публичной части, сторонний код, хостинг и резервные копии.</div>
+      <p class="sc-guide-owner">Кому передать: администратору сайта, разработчику и ответственному за хостинг</p>
+      <div class="sc-sources sc-sources-open" aria-label="Материалы для самостоятельного изучения">
+        <h3 class="sc-sources-title">Для самостоятельного изучения</h3>
+        <p class="sc-sources-desc">Официальная документация по вопросам этого раздела.</p>
+<a href="https://docs.1c-bitrix.ru/pages/security/proactive-security.html" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Проактивная защита, монитор и сканер безопасности</span></a>
+<a href="https://www.1c-bitrix.ru/products/cms/security/index.php" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Безопасность и обновления «Управления сайтом»</span></a>
+<a href="https://dev.1c-bitrix.ru/docs/versions.php?lang=ru&module=main" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>История обновлений и модулей 1С-Битрикс</span></a>
+<a href="https://docs.1c-bitrix.ru/pages/advanced/backup.html" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M6 3H3v10h10v-3M8 3h5v5m0-5-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Резервное копирование в 1С-Битрикс</span></a>
+      </div>
+<div class="sc-guide-offer">
+        <p>За 30 минут вместе с вашим специалистом разберём подход к обновлениям, доступам и резервному копированию сайта.</p>
+        <a class="sc-btn sc-btn-primary" href="https://b24.pro/#b28970" target="_blank" rel="noopener noreferrer">Запросить экспресс-проверку</a>
+        <small>По демонстрации экрана, без передачи паролей. Более глубокую проверку кода и сервера при необходимости согласуем отдельно.</small>
+      </div>
+    </div>
+    <div>
+      
+      <div class="sc-risk-panel">
+        <div class="sc-risk-top"><div><span class="sc-upper">Для руководителя и ответственного</span><h3>Что важно держать под контролем</h3></div><span class="sc-risk-total">6 вопросов</span></div>
+        <ol class="sc-risk-list">
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">01</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Ответственный за сайт, домен и инфраструктуру</h4><span class="sc-risk-kind">Надёжность работы</span></div>
+    <p class="sc-risk-why">Когда ответственность за сайт, хостинг и домен размыта, можно пропустить истечение регистрации домена, проблемы с HTTPS или необходимые работы по безопасности.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто отвечает за сайт и хостинг? На кого оформлен домен, кто контролирует HTTPS и ведёт график обслуживания?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">02</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Обновления CMS, модулей и серверного ПО</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Устаревшее ядро 1С-Битрикс, сторонние модули, PHP или серверные компоненты могут содержать известные уязвимости.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Когда обновляли ядро, модули и сервер? Кто проверяет совместимость и следит за критическими исправлениями?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">03</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Проактивная защита и сканирование</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Ошибки настроек и уязвимые компоненты сайта могут оставаться незамеченными, если доступные средства проверки не используются.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Какие механизмы защиты включены? Когда запускали сканер безопасности и кто устранял выявленные замечания?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">04</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Администраторы, подрядчики и сторонний код</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Публичный сайт часто содержит сторонние модули и доработки. Забытые доступы подрядчиков или неизвестный код увеличивают риск вмешательства.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто может изменять сайт и сервер? Есть ли список установленных модулей и доработок с понятными ответственными?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">05</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Резервные копии и возможность восстановления</h4><span class="sc-risk-kind">Надёжность работы</span></div>
+    <p class="sc-risk-why">Копия, которую невозможно восстановить, не защитит от потери сайта, заказов и данных при сбое или атаке.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Где хранятся резервные копии файлов и базы? Кто проверяет их создание и когда последний раз проверяли восстановление?</p>
+  </div>
+</li>
+<li class="sc-risk-item">
+  <span class="sc-risk-num" aria-hidden="true">06</span>
+  <div class="sc-risk-body">
+    <div class="sc-risk-heading"><h4>Журналы безопасности и контроль изменений</h4><span class="sc-risk-kind">Безопасность</span></div>
+    <p class="sc-risk-why">Взлом или непредусмотренное изменение файлов может долго оставаться незамеченным без журналирования и контроля целостности.</p>
+    <p class="sc-risk-question"><strong>Вопрос ответственному:</strong> Кто просматривает события безопасности и отслеживает неожиданные изменения файлов сайта? Кто реагирует на предупреждения?</p>
+  </div>
+</li>
+</ol>
+        <div class="sc-risk-tools">
+          <button class="sc-btn sc-btn-secondary" type="button" data-copy-guide="security-bitrix-cms">Скопировать ссылку для сотрудника</button>
+          <button class="sc-btn sc-btn-secondary" type="button" data-print-guide="security-bitrix-cms">Печать / сохранить PDF</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  </div>
+  <section class="sc-bottom sc-wrap" aria-labelledby="securityBottomTitle">
+    <div class="sc-bottom-inner">
+      <div>
+        <div class="sc-upper" style="margin-bottom:12px">Бесплатная экспресс-проверка</div>
+        <h2 id="securityBottomTitle">Проверим ключевые риски вместе с вашим специалистом</h2>
+        <p>За 30 минут посмотрим выбранные настройки по демонстрации экрана, обсудим возможные риски и определим следующие шаги. По итогам кратко зафиксируем замечания и рекомендации. Пароли передавать не нужно.</p>
+      </div>
+      <a class="sc-btn sc-btn-primary" href="https://b24.pro/#b28970" target="_blank" rel="noopener noreferrer">Запросить экспресс-проверку</a>
+    </div>
+    <p class="sc-express-scope">Формат: предварительная запись, до 30 минут, совместно с вашим специалистом. Экспресс-проверка не включает глубокое сканирование уязвимостей, анализ исходного кода и тестовое восстановление.</p>
+    <p class="sc-disclaimer">Оговорка: список предназначен для разговора руководителя с ответственным специалистом. Он не является результатом обследования конкретного портала или сайта и не гарантирует полной защищённости. Изменения в продуктивных системах выполняйте после согласования с ответственным специалистом и создания резервной копии, если это применимо. Официальная документация имеет приоритет при изменении интерфейса или функциональности продукта.</p>
+  </section>
+</main>
+
+<script>
+(function(){
+  'use strict';
+  var root=document.getElementById('opSecurityBody');
+  if(!root || root.dataset.ready==='1')return;
+  root.dataset.ready='1';
+  var originalTitle=document.title;
+  var printHidden=[];
+  function clearPrint(){
+    document.body.classList.remove('opsec-print-active');
+    printHidden.forEach(function(el){el.classList.remove('opsec-print-hide');});
+    printHidden=[];
+    root.querySelectorAll('.sc-print-target').forEach(function(el){el.classList.remove('sc-print-target');});
+    document.title=originalTitle;
+  }
+  function preparePrint(section){
+    clearPrint();
+    section.classList.add('sc-print-target');
+    if(section.id==='security-box'){
+      var shared=root.querySelector('#security-cloud');
+      if(shared)shared.classList.add('sc-print-target');
+    }
+    var node=root;
+    while(node && node!==document.body){
+      var parent=node.parentElement;if(!parent)break;
+      Array.from(parent.children).forEach(function(sib){
+        if(sib!==node){sib.classList.add('opsec-print-hide');printHidden.push(sib);}
+      });
+      node=parent;
+    }
+    document.body.classList.add('opsec-print-active');
+    var heading=section.querySelector('h2');
+    document.title=(section.id==='security-box'?'Общие проверки и дополнительные риски коробочного Битрикс24':(heading?heading.textContent:'Вопросы безопасности'))+' - Оптим Про';
+  }
+  function manualCopy(text){
+    var node=document.createElement('textarea');
+    node.value=text;node.setAttribute('readonly','');
+    node.style.cssText='position:fixed;left:-9999px;top:0;opacity:0';
+    document.body.appendChild(node);node.select();
+    var success=false;
+    try{success=document.execCommand('copy');}catch(e){}
+    node.remove();
+    return success;
+  }
+  function linkFor(id){
+    return 'https://b24.pro/security/#' + encodeURIComponent(id);
+  }
+  function notify(button,success){
+    var original=button.getAttribute('data-label')||button.textContent;
+    button.setAttribute('data-label',original);
+    button.textContent=success?'Ссылка скопирована':'Не удалось скопировать';
+    window.setTimeout(function(){button.textContent=original;},2400);
+  }
+  root.addEventListener('click',function(e){
+    var print=e.target.closest('[data-print-guide]');
+    if(print){
+      var section=print.closest('.sc-guide');
+      if(!section)return;
+      preparePrint(section);
+      window.print();
+      return;
+    }
+    var share=e.target.closest('[data-copy-guide]');
+    if(share){
+      var id=share.getAttribute('data-copy-guide');
+      if(!document.getElementById(id))return;
+      var url=linkFor(id);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){notify(share,true);}).catch(function(){
+          if(manualCopy(url))notify(share,true);
+          else window.prompt('Скопируйте ссылку для сотрудника:',url);
+        });
+      }else if(manualCopy(url))notify(share,true);
+      else window.prompt('Скопируйте ссылку для сотрудника:',url);
+    }
+  });
+  window.addEventListener('afterprint',clearPrint);
+})();
+</script>
+</div>
+
+<script>
+/* Optim Pro: independent cursor halo, isolated from checklist initialization. */
+(function(){
+  function init(){
+    if(document.getElementById('opsecHaloV3')) return;
+    var root=document.getElementById('opSecurityBody');
+    if(!root)return;
+    var halo=document.createElement('div');
+    halo.id='opsecHaloV3';
+    halo.setAttribute('aria-hidden','true');
+    halo.style.cssText='position:fixed!important;left:0!important;top:0!important;width:500px!important;height:500px!important;border-radius:50%!important;pointer-events:none!important;z-index:2147483647!important;opacity:0;transition:opacity .3s ease;transform:translate3d(-1000px,-1000px,0);background:radial-gradient(circle,rgba(47,199,247,.10) 0%,rgba(122,92,255,.035) 45%,transparent 70%)!important;will-change:transform;';
+    document.body.appendChild(halo);
+    var x=0,y=0,tx=0,ty=0,started=false,active=false;
+    function move(e){
+      if(e.pointerType==='touch')return;
+      tx=e.clientX;ty=e.clientY;
+      if(!started){x=tx;y=ty;started=true;}
+      if(!active){active=true;halo.style.opacity='1';}
+    }
+    function hide(){active=false;halo.style.opacity='0';}
+    document.addEventListener('pointermove',move,{passive:true});
+    document.addEventListener('mousemove',move,{passive:true});
+    document.addEventListener('mouseout',function(e){if(!e.relatedTarget)hide();},{passive:true});
+    window.addEventListener('blur',hide);
+    function tick(){
+      if(!root.isConnected){halo.remove();return;}
+      x+=(tx-x)*.16;y+=(ty-y)*.16;
+      halo.style.transform='translate3d('+Math.round(x-250)+'px,'+Math.round(y-250)+'px,0)';
+      requestAnimationFrame(tick);
+    }
+    tick();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+  else init();
+})();
+</script>
+<!-- КОНЕЦ ТЕЛА. Подвал сайта остаётся отдельным третьим HTML-блоком. -->
