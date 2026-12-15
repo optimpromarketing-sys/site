@@ -1,0 +1,87 @@
+{
+  "site_id": 238,
+  "source": "Bitrix24 landing.block.getContent, published version; rendered block HTML only, not editor source or a complete page backup.",
+  "snapshot_date": "2026-12-15",
+  "pages": [
+    {
+      "landing_id": 1872,
+      "title": "Интеграция сайта с Битрикс24: как не терять заявки",
+      "public_url": "https://b24.pro/blog/integraciya-saita-s-bitriks24-zayavki/",
+      "page_modified_msk": "14.12.2026 19:14:45",
+      "block_id": 33170,
+      "anchor": "b33166",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1872/block-33170.html"
+    },
+    {
+      "landing_id": 1874,
+      "title": "Согласование договоров в Битрикс24: как настроить процесс",
+      "public_url": "https://b24.pro/blog/soglasovanie-dogovorov-bitriks24/",
+      "page_modified_msk": "14.12.2026 19:14:49",
+      "block_id": 33172,
+      "anchor": "b33168",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1874/block-33172.html"
+    },
+    {
+      "landing_id": 1880,
+      "title": "Интеграция Битрикс24 и 1С: как подготовить обмен",
+      "public_url": "https://b24.pro/blog/integraciya-bitriks24-1c-podgotovka-obmena/",
+      "page_modified_msk": "15.12.2026 13:31:16",
+      "block_id": 33260,
+      "anchor": "b33252",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1880/block-33260.html"
+    },
+    {
+      "landing_id": 1882,
+      "title": "Роботы и триггеры Битрикс24: как не терять заявки",
+      "public_url": "https://b24.pro/blog/roboty-triggeri-bitriks24-kontrol-zayavok/",
+      "page_modified_msk": "15.12.2026 13:31:11",
+      "block_id": 33258,
+      "anchor": "b33250",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1882/block-33258.html"
+    },
+    {
+      "landing_id": 1884,
+      "title": "Смарт-процессы Битрикс24: когда стандартной CRM недостаточно",
+      "public_url": "https://b24.pro/blog/smart-processy-bitriks24-kogda-primenyat/",
+      "page_modified_msk": "15.12.2026 13:31:20",
+      "block_id": 33256,
+      "anchor": "b33254",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1884/block-33256.html"
+    },
+    {
+      "landing_id": 1886,
+      "title": "Как рассчитать ROI внедрения CRM и защитить бюджет проекта",
+      "public_url": "https://b24.pro/blog/kak-rasschitat-roi-vnedreniya-crm/",
+      "page_modified_msk": "15.12.2026 15:30:23",
+      "block_id": 33270,
+      "anchor": "b33266",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1886/block-33270.html"
+    },
+    {
+      "landing_id": 1888,
+      "title": "5 ошибок при внедрении CRM: почему Битрикс24 не даёт ожидаемого результата",
+      "public_url": "https://b24.pro/blog/oshibki-vnedreniya-crm-bitriks24/",
+      "page_modified_msk": "15.12.2026 15:30:19",
+      "block_id": 33268,
+      "anchor": "b33264",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1888/block-33268.html"
+    },
+    {
+      "landing_id": 1890,
+      "title": "Как выбрать интегратора Битрикс24 для сложного CRM-проекта",
+      "public_url": "https://b24.pro/blog/kak-vybrat-integratora-bitriks24/",
+      "page_modified_msk": "15.12.2026 15:30:13",
+      "block_id": 33272,
+      "anchor": "b33262",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1890/block-33272.html"
+    }
+  ]
+}
