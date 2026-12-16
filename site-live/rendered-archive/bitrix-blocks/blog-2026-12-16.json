@@ -1,0 +1,34 @@
+{
+  "site_id": 238,
+  "source": "Bitrix24 landing.block.getContent, published rendered HTML only; not editor source or a complete page backup.",
+  "snapshot_date": "2026-12-16",
+  "pages": [
+    {
+      "landing_id": 1900,
+      "title": "Интеграция телефонии с Битрикс24: как организовать контроль звонков",
+      "public_url": "https://b24.pro/blog/integraciya-telefonii-s-bitriks24-kontrol-zvonkov/",
+      "block_id": 33728,
+      "anchor": "b33712",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1900/block-33728.html"
+    },
+    {
+      "landing_id": 1902,
+      "title": "Отчёты Битрикс24 для руководителя: что настроить в первую очередь",
+      "public_url": "https://b24.pro/blog/otchety-bitriks24-dlya-rukovoditelya/",
+      "block_id": 33732,
+      "anchor": "b33710",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1902/block-33732.html"
+    },
+    {
+      "landing_id": 1904,
+      "title": "Как обучить сотрудников работе в Битрикс24 после внедрения",
+      "public_url": "https://b24.pro/blog/obuchenie-sotrudnikov-bitriks24-posle-vnedreniya/",
+      "block_id": 33730,
+      "anchor": "b33708",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1904/block-33730.html"
+    }
+  ]
+}
