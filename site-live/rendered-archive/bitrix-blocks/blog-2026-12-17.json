@@ -1,0 +1,40 @@
+{
+  "site_id": 238,
+  "source": "Bitrix24 landing.block.getContent, published rendered HTML only; not editor source or a complete page backup.",
+  "snapshot_date": "2026-12-17",
+  "pages": [
+    {
+      "landing_id": 1908,
+      "title": "Сопровождение Битрикс24 после внедрения: что включить в SLA",
+      "public_url": "https://b24.pro/blog/soprovozhdenie-bitriks24-posle-vnedreniya-sla/",
+      "block_id": 33792,
+      "anchor": "b33788",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1908/block-33792.html",
+      "sha256": "4bd1bb01f5358d923ba03ba14f14046c742e9bc41ef888b7cfd2f1f93f1a8f0f",
+      "bytes": 6222
+    },
+    {
+      "landing_id": 1910,
+      "title": "Воронка продаж в Битрикс24: как настроить стадии для отдела продаж",
+      "public_url": "https://b24.pro/blog/voronka-prodazh-bitriks24-kak-nastroit-stadii/",
+      "block_id": 33796,
+      "anchor": "b33790",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1910/block-33796.html",
+      "sha256": "e1609fbbc128923fa5ba5da9eb20e3af8f0baa7b008a5b0a4c392e4ca61eb334",
+      "bytes": 6679
+    },
+    {
+      "landing_id": 1912,
+      "title": "Облачный и коробочный Битрикс24: как выбрать подходящую версию",
+      "public_url": "https://b24.pro/blog/oblachnyy-ili-korobochnyy-bitriks24-kak-vybrat/",
+      "block_id": 33794,
+      "anchor": "b33786",
+      "block_code": "27.4.one_col_fix_text",
+      "path": "site-live/rendered-archive/bitrix-blocks/1912/block-33794.html",
+      "sha256": "376efbb23380924e2baf6a7ba31ff46606900077432b626664925059e78824df",
+      "bytes": 6708
+    }
+  ]
+}
