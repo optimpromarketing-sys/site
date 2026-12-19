@@ -1,0 +1,602 @@
+<div id="b29134" class="block-wrapper block-html"><section class="landing-block op-shared-header"><div class="op-hdr-root">
+
+
+
+<style>
+/* ════════════════════════════════════════════
+   ОПТИМ ПРО · Шапка · op-hdr-root
+   ════════════════════════════════════════════ */
+
+.op-hdr-root *,
+.op-hdr-root *::before,
+.op-hdr-root *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── CSS-переменные (тёмная тема — по умолчанию) ── */
+.op-hdr-root {
+  --h-bg:           rgba(8, 12, 23, 0.88);
+  --h-border:       rgba(255,255,255,0.07);
+  --h-shadow:       none;
+  --h-text:         #b0bcd8;
+  --h-text-hover:   #ffffff;
+  --h-accent:       #2FC7F7;
+  --h-drop-bg:      #0d1526;
+  --h-drop-border:  rgba(47,199,247,0.14);
+  --h-drop-shadow:  0 20px 60px rgba(0,0,0,0.5);
+  --h-logo-main:    #ffffff;
+  --h-logo-accent:  #2FC7F7;
+  --h-badge-bg:     #2FC7F7;
+  --h-badge-text:   #080c17;
+  --h-btn-bg:       linear-gradient(135deg, #2FC7F7, #2E7DF6);
+  --h-btn-shadow:   0 4px 18px rgba(47,199,247,0.35);
+  --h-ico-bg:       rgba(255,255,255,0.07);
+  --h-ico-border:   rgba(255,255,255,0.11);
+  --h-mob-bg:       #080c17;
+  --h-mob-border:   rgba(255,255,255,0.08);
+  --h-font:         'Montserrat', Arial, sans-serif;
+  --h-font-d:       'Montserrat', Arial, sans-serif;
+}
+
+/* ── Базовая шапка ── */
+.op-hdr {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 9000;
+  height: 64px;
+  background: var(--h-bg);
+  border-bottom: 1px solid var(--h-border);
+  box-shadow: var(--h-shadow);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  font-family: var(--h-font);
+  transition: background .4s ease, border-color .4s ease, box-shadow .4s ease;
+}
+
+.op-hdr__inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  height: 100%;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ── ЛОГО ── */
+.op-hdr__logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none !important;
+  flex-shrink: 0;
+  margin-right: 0;
+}
+.op-hdr__logo-text {
+  font-family: var(--h-font-d);
+  font-weight: 800;
+  font-size: 17px;
+  line-height: 1;
+  letter-spacing: -.3px;
+  white-space: nowrap;
+}
+.op-hdr__logo-main   { color: var(--h-logo-main);   transition: color .35s }
+.op-hdr__logo-accent { color: var(--h-logo-accent); transition: color .35s }
+.op-hdr__logo-badge {
+  font-size: 9px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+  background: var(--h-badge-bg);
+  color: var(--h-badge-text);
+  padding: 3px 6px;
+  border-radius: 5px;
+  transition: background .35s, color .35s;
+}
+.op-hdr__logo:hover .op-hdr__logo-accent { opacity: .8 }
+
+/* ── DESKTOP NAV ── */
+.op-hdr__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 1px;
+  overflow: visible;
+}
+.op-nav-item { position: relative }
+
+.op-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 11px;
+  font-size: 12px; font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--h-text);
+  text-decoration: none !important;
+  border-radius: 8px;
+  border: none; background: none; cursor: pointer;
+  font-family: var(--h-font);
+  white-space: nowrap;
+  transition: color .2s, background .2s;
+}
+.op-nav-link:hover { color: var(--h-text-hover); background: rgba(47,199,247,.07) }
+.op-nav-link svg {
+  width: 12px; height: 12px;
+  stroke: currentColor; fill: none;
+  stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+  transition: transform .25s;
+  flex-shrink: 0;
+}
+.op-nav-item.is-open > .op-nav-link svg { transform: rotate(180deg) }
+.op-nav-link:focus, .op-nav-link:focus-visible { outline: none }
+
+/* ── ДРОПДАУН (база) ── */
+.op-drop {
+  position: absolute;
+  top: 100%;
+  background: var(--h-drop-bg);
+  border: 1px solid var(--h-drop-border);
+  border-radius: 14px;
+  padding: 18px 8px 8px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition: opacity .22s ease, transform .22s ease;
+  z-index: 100;
+  box-shadow: var(--h-drop-shadow);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.op-nav-item.is-open > .op-drop {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* Обычный дропдаун */
+.op-drop--simple { left: 0; min-width: 260px }
+
+.op-drop-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  font-size: 14px; font-weight: 600;
+  color: var(--h-text);
+  text-decoration: none !important;
+  border-radius: 8px;
+  transition: background .18s, color .18s;
+  white-space: nowrap;
+}
+.op-drop-link:hover { background: rgba(47,199,247,.1); color: var(--h-accent) }
+
+
+
+.op-drop-divider {
+  height: 1px;
+  background: var(--h-drop-border);
+  margin: 6px 4px;
+}
+
+.op-drop-all {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  font-size: 13px; font-weight: 700;
+  color: var(--h-accent);
+  text-decoration: none !important;
+  border-radius: 8px;
+  transition: background .18s;
+  white-space: nowrap;
+}
+.op-drop-all:hover { background: rgba(47,199,247,.08) }
+.op-drop-all svg { stroke: currentColor; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round }
+
+/* Мега-меню (Инструменты) */
+.op-drop--mega {
+  left: 50%;
+  transform: translateX(-50%) translateY(-6px);
+  min-width: 780px;
+  padding: 30px 16px 20px;
+}
+.op-nav-item.is-open > .op-drop--mega {
+  transform: translateX(-50%) translateY(0);
+}
+
+.op-mega-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 12px;
+}
+.op-mega-col-title {
+  font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--h-accent);
+  padding: 4px 10px 8px;
+  opacity: .85;
+}
+.op-drop-link--mega { padding: 8px 12px; font-size: 14px }
+
+/* ── ACTIONS ── */
+.op-hdr__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* Кнопка темы */
+
+/* CTA */
+.op-hdr__cta {
+  display: inline-flex; align-items: center;
+  padding: 8px 20px;
+  border-radius: 9px;
+  background: var(--h-btn-bg);
+  color: #ffffff !important;
+  font-size: 13px; font-weight: 700;
+  font-family: var(--h-font);
+  text-decoration: none !important;
+  white-space: nowrap;
+  box-shadow: var(--h-btn-shadow);
+  transition: opacity .2s, transform .2s, box-shadow .2s;
+}
+.op-hdr__cta:hover { opacity: .88; transform: translateY(-1px); box-shadow: 0 8px 28px rgba(47,199,247,.45) }
+
+/* Бургер */
+.op-burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 36px; height: 36px;
+  border-radius: 9px;
+  border: 1px solid var(--h-ico-border);
+  background: var(--h-ico-bg);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color .2s, background .35s;
+}
+.op-burger:focus, .op-burger:focus-visible { outline: none }
+.op-burger span {
+  display: block;
+  width: 18px; height: 2px;
+  background: var(--h-text);
+  border-radius: 2px;
+  transition: transform .3s ease, opacity .3s ease, background .35s;
+}
+
+/* ── МОБИЛЬНОЕ МЕНЮ ── */
+.op-mob {
+  display: none;
+  position: fixed;
+  top: 64px; left: 0; right: 0; bottom: 0;
+  background: var(--h-mob-bg);
+  overflow-y: auto;
+  padding: 8px 12px 40px;
+  z-index: 8999;
+  border-top: 1px solid var(--h-mob-border);
+  transform: translateX(100%);
+  transition: transform .35s cubic-bezier(.4,0,.2,1);
+  font-family: var(--h-font);
+}
+.op-mob.is-open { transform: translateX(0) }
+
+/* Обычная ссылка */
+.op-mob-link {
+  display: flex;
+  align-items: center;
+  padding: 13px 16px;
+  font-size: 13px; font-weight: 700;
+  font-family: var(--h-font);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--h-text);
+  text-decoration: none !important;
+  border-radius: 10px;
+  border-left: 2px solid transparent;
+  transition: background .18s, color .18s, border-color .18s;
+}
+.op-mob-link:hover, .op-mob-link:active {
+  background: rgba(47,199,247,.08);
+  color: var(--h-accent);
+  border-left-color: var(--h-accent);
+}
+
+/* Секция (аккордеон) */
+.op-mob-section { margin-bottom: 2px }
+.op-mob-section-title {
+  width:100%; background:transparent; border:0; text-align:left;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 13px 16px;
+  font-size: 13px; font-weight: 700;
+  font-family: var(--h-font);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--h-text);
+  cursor: pointer;
+  border-radius: 10px;
+  border-left: 2px solid transparent;
+  transition: background .18s, color .18s, border-color .18s;
+  user-select: none;
+}
+.op-mob-section-title:hover {
+  background: rgba(47,199,247,.08);
+  color: var(--h-accent);
+  border-left-color: var(--h-accent);
+}
+.op-mob-section.is-open .op-mob-section-title {
+  width:100%; background:transparent; border:0; text-align:left;
+  color: var(--h-accent);
+  border-left-color: var(--h-accent);
+  background: rgba(47,199,247,.06);
+}
+.op-mob-section-title svg {
+  width: 14px; height: 14px;
+  stroke: currentColor; fill: none;
+  stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+  transition: transform .28s ease;
+  flex-shrink: 0;
+}
+.op-mob-section.is-open .op-mob-section-title svg { transform: rotate(180deg) }
+
+/* Раскрывающийся список */
+.op-mob-items {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .4s ease;
+  margin: 2px 0 2px 12px;
+  border-left: 1px solid var(--h-mob-border);
+  padding-left: 4px;
+}
+.op-mob-section.is-open .op-mob-items { max-height: 1400px }
+
+/* Подпункты — обычный регистр */
+.op-mob-items .op-mob-link {
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+/* Разделитель */
+.op-mob-divider {
+  height: 1px;
+  background: var(--h-mob-border);
+  margin: 12px 8px;
+}
+
+/* CTA */
+.op-mob-cta {
+  display: block;
+  text-align: center;
+  padding: 16px;
+  margin-top: 20px;
+  background: var(--h-btn-bg);
+  color: #ffffff !important;
+  font-size: 15px; font-weight: 700;
+  font-family: var(--h-font);
+  letter-spacing: .03em;
+  border-radius: 12px;
+  text-decoration: none !important;
+  box-shadow: var(--h-btn-shadow);
+  transition: opacity .2s, transform .2s;
+}
+.op-mob-cta:hover { opacity: .88; transform: translateY(-1px) }
+
+/* ── АДАПТИВ ── */
+@media (max-width: 1000px) {
+  .op-hdr__nav { display: none }
+  .op-hdr__cta { display: none }
+  .op-burger { display: flex }
+  .op-mob   { display: block }
+}
+@media (min-width: 1001px) {
+  .op-mob            { display: none !important }
+  .op-burger         { display: none !important }
+}
+
+.op-nav-split,.op-mob-split{display:flex;align-items:center}
+.op-nav-split>.op-nav-link:first-child{padding-right:7px}
+.op-nav-split>.drop-trigger{width:32px;height:36px;padding:0;justify-content:center}
+.op-nav-item.is-open .drop-trigger svg{transform:rotate(180deg)}
+.op-hdr-root :is(.op-nav-split a,.drop-trigger,.op-mob-split a,.mob-trigger,.op-drop a):focus-visible{outline:2px solid var(--h-accent);outline-offset:2px}
+.op-drop{visibility:hidden;padding-top:8px;max-height:calc(100dvh - 78px);overflow:auto}
+.op-nav-item.is-open>.op-drop{visibility:visible}
+.op-drop--simple{width:min(440px,calc(100vw - 24px));min-width:0}
+.op-drop--mega{left:auto;right:0;width:min(760px,69vw);min-width:0;padding:8px 14px 14px;transform:translateY(-6px)}
+.op-nav-item.is-open>.op-drop--mega{transform:translateY(0)}
+.op-drop>.op-drop-all{margin-bottom:8px;background:rgba(47,199,247,.08)}
+.op-app-menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.op-app-menu-grid .op-drop-link{display:flex;flex-direction:column;align-items:flex-start;gap:3px;white-space:normal}
+.op-app-menu-grid small{font-size:11px;font-weight:500;line-height:1.35;color:var(--h-text)}
+.op-mob-split>.op-mob-link{flex:1;min-width:0}
+.op-mob-split>.mob-trigger{width:48px;min-height:44px;padding:0;justify-content:center;flex:none}
+.op-mob-items{visibility:hidden}
+.op-mob-section.is-open>.op-mob-items{visibility:visible}
+
+/* Native controls preserve navigation if scripts are filtered by the page renderer. */
+.op-hdr-root .op-hdr-switch{position:absolute;width:1px;height:1px;opacity:0}
+.op-hdr-root .op-hdr-switch:focus-visible+label{outline:2px solid var(--h-accent);outline-offset:3px}
+.op-hdr-root :is(.drop-trigger,.mob-trigger)::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.op-hdr-root .op-hdr-switch:checked+label:is(.drop-trigger,.mob-trigger)::before{transform:translateY(2px) rotate(225deg)}
+.op-hdr-root .op-nav-item:has(.op-hdr-switch:checked)>.op-drop{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+.op-hdr-root .op-mob-section:has(.op-hdr-switch:checked)>.op-mob-items{visibility:visible;max-height:1400px}
+@media(min-width:1001px){.op-hdr-root #opBurgerSwitch,.op-hdr-root .op-mob .op-hdr-switch{display:none}}
+@media(max-width:1000px){
+  .op-hdr-root:has(#opBurgerSwitch:checked) #opMob{opacity:1;transform:translateY(0);visibility:visible;pointer-events:auto}
+  .op-hdr-root:has(#opBurgerSwitch:checked) #opBL1{transform:translateY(7px) rotate(45deg)}
+  .op-hdr-root:has(#opBurgerSwitch:checked) #opBL2{opacity:0}
+  .op-hdr-root:has(#opBurgerSwitch:checked) #opBL3{transform:translateY(-7px) rotate(-45deg)}
+}
+
+</style>
+
+<!-- ═══════════════ ШАПКА ═══════════════ -->
+<header class="op-hdr" id="opHdr">
+  <div class="op-hdr__inner">
+
+    <!-- ЛОГО -->
+    <a href="https://b24.pro/" class="op-hdr__logo" title="Оптим Про — главная">
+      <img src="https://b24sites.storage.yandexcloud.net/b24.pro/shared-header/optim-pro-logo.67ac041eb0.webp" alt="Оптим Про" height="32" style="display:block;max-width:200px" />
+    </a>
+
+    <!-- DESKTOP НАВИГАЦИЯ -->
+    <nav class="op-hdr__nav" aria-label="Основная навигация">
+      <a href="https://b24.pro/cases/" class="op-nav-link">Кейсы</a>
+
+      <div class="op-nav-item has-drop">
+        <div class="op-nav-split"><a class="op-nav-link" href="https://b24.pro/prilozheniyastranitsa/apps-page_woqe/">Приложения</a><input class="op-hdr-switch" type="checkbox" id="opDesk-apps-switch" aria-label="Развернуть: Приложения" aria-controls="opDesk-apps" /><label class="op-nav-link drop-trigger" for="opDesk-apps-switch" aria-hidden="true"></label></div>
+        <div class="op-drop op-drop--simple" id="opDesk-apps">
+          <a href="https://b24.pro/prilozheniyastranitsa/apps-page_woqe/" class="op-drop-all">
+            Все приложения
+            <svg viewbox="0 0 14 14" width="14" height="14"><path d="M3 7h8M7 3l4 4-4 4" /></svg>
+          </a>
+<div class="op-app-menu-grid">          <a href="https://b24.pro/prilozheniyastranitsa/optimgpt/" class="op-drop-link"><span>OptimGPT</span><small>ИИ-ассистент для Битрикс24</small></a>
+          <a href="https://b24.pro/prilozheniyastranitsa/geotrekker/" class="op-drop-link"><span>Геотрекер</span><small>Карта выездных сотрудников</small></a>
+          <a href="https://b24.pro/prilozheniyastranitsa/laborcost/" class="op-drop-link"><span>Трудозатраты</span><small>Учёт времени и стоимости работ</small></a>
+          <a href="https://b24.pro/prilozheniyastranitsa/passport/" class="op-drop-link"><span>Распознавание документов</span><small>Заполнение CRM по фото</small></a>
+          <a href="https://b24.pro/prilozheniyastranitsa/translator/" class="op-drop-link"><span>Переводчик</span><small>Перевод чатов в Открытых линиях</small></a>
+          <a href="https://b24.pro/prilozheniyastranitsa/telemost/" class="op-drop-link"><span>Телемост</span><small>Видеовстречи и конспекты в CRM</small></a>
+          
+          </div>
+        </div>
+      </div>
+
+      <a href="https://b24.pro/team/" class="op-nav-link">Команда</a>
+
+      <a href="https://b24.pro/blog_hqom/" class="op-nav-link">Блог</a>
+
+      <div class="op-nav-item has-drop">
+        <div class="op-nav-split"><a class="op-nav-link" href="https://b24.pro/instrumenty/All/">Инструменты</a><input class="op-hdr-switch" type="checkbox" id="opDesk-tools-switch" aria-label="Развернуть: Инструменты" aria-controls="opDesk-tools" /><label class="op-nav-link drop-trigger" for="opDesk-tools-switch" aria-hidden="true"></label></div>
+        <div class="op-drop op-drop--mega" id="opDesk-tools">
+          <a href="https://b24.pro/instrumenty/All/" class="op-drop-all">
+                Все инструменты
+                <svg viewbox="0 0 14 14" width="14" height="14"><path d="M3 7h8M7 3l4 4-4 4" /></svg>
+              </a>
+          <div class="op-mega-grid">
+
+            <!-- Колонка 1 -->
+            <div>
+              <div class="op-mega-col-title">CRM · AI · Аналитика</div>
+              <a href="https://b24.pro/instrumenty/CRM/" class="op-drop-link op-drop-link--mega">CRM</a>
+              <a href="https://b24.pro/instrumenty/AIinBitrix24/" class="op-drop-link op-drop-link--mega">AI в Битрикс24</a>
+              <a href="https://b24.pro/instrumenty/AIinBitrix24_xwfb/" class="op-drop-link op-drop-link--mega">AI агенты</a>
+              <a href="https://b24.pro/instrumenty/bi_full/" class="op-drop-link op-drop-link--mega">BI Конструктор</a>
+              <a href="https://b24.pro/instrumenty/AIinBitrix24_MCP/" class="op-drop-link op-drop-link--mega">MCP</a>
+              <a href="https://b24.pro/instrumenty/flowAI/" class="op-drop-link op-drop-link--mega">Потоки + AI</a>
+              <a href="https://b24.pro/instrumenty/robotization/" class="op-drop-link op-drop-link--mega">Автоматизация</a>
+              <a href="https://b24.pro/instrumenty/analytics/" class="op-drop-link op-drop-link--mega">Сквозная аналитика</a>
+              <a href="https://b24.pro/instrumenty/Warehouse_accounting/" class="op-drop-link op-drop-link--mega">Складской учёт</a>
+            </div>
+
+            <!-- Колонка 2 -->
+            <div>
+              <div class="op-mega-col-title">Коммуникации · Сервисы</div>
+              <a href="https://b24.pro/instrumenty/Messenger/" class="op-drop-link op-drop-link--mega">Мессенджер</a>
+              <a href="https://b24.pro/instrumenty/contact-center/" class="op-drop-link op-drop-link--mega">Контакт-центр</a>
+              <a href="https://b24.pro/instrumenty/Videocalls/" class="op-drop-link op-drop-link--mega">Видеозвонки</a>
+              <a href="https://b24.pro/instrumenty/Collaboration/" class="op-drop-link op-drop-link--mega">Совместная работа</a>
+              <a href="https://b24.pro/instrumenty/Collaborations/" class="op-drop-link op-drop-link--mega">Коллабы</a>
+              <a href="https://b24.pro/instrumenty/mobile/" class="op-drop-link op-drop-link--mega">Мобильное приложение</a>
+              <a href="https://b24.pro/instrumenty/booking_full/" class="op-drop-link op-drop-link--mega">Онлайн запись</a>
+              <a href="https://b24.pro/instrumenty/Website_Builder/" class="op-drop-link op-drop-link--mega">Конструктор сайтов</a>
+              <a href="https://b24.pro/instrumenty/BitrixGPT+Marketplace/" class="op-drop-link op-drop-link--mega">Маркетплейс</a>
+              <a href="https://b24.pro/instrumenty/1C/" class="op-drop-link op-drop-link--mega">1С</a>
+            </div>
+
+            <!-- Колонка 3 -->
+            <div>
+              <div class="op-mega-col-title">Управление · Прочее</div>
+              <a href="https://b24.pro/instrumenty/KEDO/" class="op-drop-link op-drop-link--mega">КЭДО</a>
+              <a href="https://b24.pro/instrumenty/tasks/" class="op-drop-link op-drop-link--mega">Таск-менеджер</a>
+              <a href="https://b24.pro/instrumenty/scrum/" class="op-drop-link op-drop-link--mega">Скрам</a>
+              <a href="https://b24.pro/instrumenty/Digital_Workplace/" class="op-drop-link op-drop-link--mega">Цифровое рабочее место</a>
+              <div class="op-drop-divider"></div>
+              
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+
+    </nav>
+
+    <!-- ACTIONS -->
+    <div class="op-hdr__actions">
+      <!-- CTA -->
+      <a href="https://b24.pro/#b28970" class="op-hdr__cta">Обсудить проект</a>
+      <!-- Бургер -->
+      <input class="op-hdr-switch" id="opBurgerSwitch" type="checkbox" aria-label="Меню" aria-controls="opMob" /><label class="op-burger" id="opBurger" for="opBurgerSwitch" aria-hidden="true">
+        <span id="opBL1"></span>
+        <span id="opBL2"></span>
+        <span id="opBL3"></span>
+      </label>
+
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════ МОБИЛЬНОЕ МЕНЮ ═══════════════ -->
+<nav class="op-mob" id="opMob" aria-label="Мобильная навигация">
+      <a href="https://b24.pro/cases/" class="op-mob-link">Кейсы</a>
+
+      <div class="op-mob-section">
+    <div class="op-mob-split"><a class="op-mob-link" href="https://b24.pro/prilozheniyastranitsa/apps-page_woqe/">Приложения</a><input class="op-hdr-switch" type="checkbox" id="opMobile-apps-switch" aria-label="Развернуть: Приложения" aria-controls="opMobile-apps" /><label class="op-mob-section-title mob-trigger" for="opMobile-apps-switch" aria-hidden="true"></label></div>
+    <div class="op-mob-items" id="opMobile-apps"><a href="https://b24.pro/prilozheniyastranitsa/apps-page_woqe/" class="op-mob-link" style="color:var(--h-accent);font-weight:700">→ Все приложения</a>
+      <a href="https://b24.pro/prilozheniyastranitsa/optimgpt/" class="op-mob-link">OptimGPT</a>
+      <a href="https://b24.pro/prilozheniyastranitsa/geotrekker/" class="op-mob-link">Геотрекер</a>
+      <a href="https://b24.pro/prilozheniyastranitsa/laborcost/" class="op-mob-link">Трудозатраты</a>
+      <a href="https://b24.pro/prilozheniyastranitsa/passport/" class="op-mob-link">Распознавание документов</a>
+      <a href="https://b24.pro/prilozheniyastranitsa/translator/" class="op-mob-link">Переводчик</a>
+      <a href="https://b24.pro/prilozheniyastranitsa/telemost/" class="op-mob-link">Телемост</a>
+      
+    </div>
+  </div>
+
+      <a href="https://b24.pro/team/" class="op-mob-link">Команда</a>
+
+      <a href="https://b24.pro/blog_hqom/" class="op-mob-link">Блог</a>
+
+      <div class="op-mob-section">
+    <div class="op-mob-split"><a class="op-mob-link" href="https://b24.pro/instrumenty/All/">Инструменты</a><input class="op-hdr-switch" type="checkbox" id="opMobile-tools-switch" aria-label="Развернуть: Инструменты" aria-controls="opMobile-tools" /><label class="op-mob-section-title mob-trigger" for="opMobile-tools-switch" aria-hidden="true"></label></div>
+    <div class="op-mob-items" id="opMobile-tools"><a href="https://b24.pro/instrumenty/All/" class="op-mob-link" style="color:var(--h-accent);font-weight:700">→ Все инструменты</a>
+      <a href="https://b24.pro/instrumenty/CRM/" class="op-mob-link">CRM</a>
+      <a href="https://b24.pro/instrumenty/AIinBitrix24/" class="op-mob-link">AI в Битрикс24</a>
+      <a href="https://b24.pro/instrumenty/AIinBitrix24_xwfb/" class="op-mob-link">AI агенты</a>
+      <a href="https://b24.pro/instrumenty/bi_full/" class="op-mob-link">BI Конструктор</a>
+      <a href="https://b24.pro/instrumenty/AIinBitrix24_MCP/" class="op-mob-link">MCP</a>
+      <a href="https://b24.pro/instrumenty/flowAI/" class="op-mob-link">Потоки + AI</a>
+      <a href="https://b24.pro/instrumenty/robotization/" class="op-mob-link">Автоматизация</a>
+      <a href="https://b24.pro/instrumenty/analytics/" class="op-mob-link">Сквозная аналитика</a>
+      <a href="https://b24.pro/instrumenty/Warehouse_accounting/" class="op-mob-link">Складской учёт</a>
+      <a href="https://b24.pro/instrumenty/Messenger/" class="op-mob-link">Мессенджер</a>
+      <a href="https://b24.pro/instrumenty/contact-center/" class="op-mob-link">Контакт-центр</a>
+      <a href="https://b24.pro/instrumenty/Videocalls/" class="op-mob-link">Видеозвонки</a>
+      <a href="https://b24.pro/instrumenty/Collaboration/" class="op-mob-link">Совместная работа</a>
+      <a href="https://b24.pro/instrumenty/Collaborations/" class="op-mob-link">Коллабы</a>
+      <a href="https://b24.pro/instrumenty/mobile/" class="op-mob-link">Мобильное приложение</a>
+      <a href="https://b24.pro/instrumenty/booking_full/" class="op-mob-link">Онлайн запись</a>
+      <a href="https://b24.pro/instrumenty/Website_Builder/" class="op-mob-link">Конструктор сайтов</a>
+      <a href="https://b24.pro/instrumenty/BitrixGPT+Marketplace/" class="op-mob-link">Маркетплейс</a>
+      <a href="https://b24.pro/instrumenty/1C/" class="op-mob-link">1С</a>
+      <a href="https://b24.pro/instrumenty/KEDO/" class="op-mob-link">КЭДО</a>
+      <a href="https://b24.pro/instrumenty/tasks/" class="op-mob-link">Таск-менеджер</a>
+      <a href="https://b24.pro/instrumenty/scrum/" class="op-mob-link">Скрам</a>
+      <a href="https://b24.pro/instrumenty/Digital_Workplace/" class="op-mob-link">Цифровое рабочее место</a>
+      
+    </div>
+  </div>
+
+<div class="op-mob-divider"></div>
+  <a href="https://b24.pro/#b28970" class="op-mob-cta">Обсудить проект</a>
+
+
+    </nav>
+
+
+
+</div></section></div>

@@ -1,0 +1,1066 @@
+{
+  "site_id": 238,
+  "snapshot_date": "2026-12-19",
+  "schedule_local": "17:00 Europe/Moscow",
+  "coverage": "Read-only Bitrix active/public registry plus ordered live HTML wrappers of homepage, nine public partner pages, and the public applications page. Snapshots contain original response wrapper bytes plus a single terminal newline. Shared header and footer are deduplicated after byte comparison across the eleven pages. This archive is not the native editor source or a standalone restore. Remaining page bodies, complete media and external dependencies are not fully compared. Six previously archived blog fragments were separately byte-compared against published Bitrix24 block content; all matched.",
+  "active_public_page_count": 149,
+  "pages": [
+    {
+      "landing_id": 1024,
+      "title": "Header"
+    },
+    {
+      "landing_id": 1036,
+      "title": "Коробочная версия Битрикс24"
+    },
+    {
+      "landing_id": 1040,
+      "title": "Оферта Маркет Плюс"
+    },
+    {
+      "landing_id": 1042,
+      "title": "Оферта Лицензии 1С-Битрикс"
+    },
+    {
+      "landing_id": 1044,
+      "title": "Оптим Про - золотой партнер Битрикс24 копия"
+    },
+    {
+      "landing_id": 1066,
+      "title": "Пост"
+    },
+    {
+      "landing_id": 1068,
+      "title": "Снимок дня"
+    },
+    {
+      "landing_id": 1178,
+      "title": "Оптим Про - золотой партнер Битрикс24"
+    },
+    {
+      "landing_id": 1180,
+      "title": "Договора - оферты компании Оптим Про"
+    },
+    {
+      "landing_id": 1308,
+      "title": "Оферта Партнерской программы"
+    },
+    {
+      "landing_id": 1362,
+      "title": "Оптим|Трудозатраты Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1366,
+      "title": "Оптим|Трудозатраты Политика конфиденциальности"
+    },
+    {
+      "landing_id": 1368,
+      "title": "Политика конфиденциальности"
+    },
+    {
+      "landing_id": 1370,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1380,
+      "title": "Политика конфиденциальности"
+    },
+    {
+      "landing_id": 1382,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1386,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1388,
+      "title": "Политика конфиденциальности"
+    },
+    {
+      "landing_id": 1390,
+      "title": "Блог"
+    },
+    {
+      "landing_id": 1394,
+      "title": "Пост 5 точек, где HR-процесс теряет деньги прямо сейчас"
+    },
+    {
+      "landing_id": 1396,
+      "title": "Пост Сотрудник вышел, а доступов нет. Уже третий день"
+    },
+    {
+      "landing_id": 1414,
+      "title": "Политика конфиденциальности"
+    },
+    {
+      "landing_id": 1416,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1420,
+      "title": "кейсы"
+    },
+    {
+      "landing_id": 1422,
+      "title": "Экономия 40% времени Пицца Синица"
+    },
+    {
+      "landing_id": 1424,
+      "title": "«25% сотрудников увольняются на испытательном. И никто не знает почему»"
+    },
+    {
+      "landing_id": 1426,
+      "title": "HR-портал — это дорого и долго. Нам пока не нужно"
+    },
+    {
+      "landing_id": 1428,
+      "title": "Зарплата идет, работы нет. Почему так происходит?"
+    },
+    {
+      "landing_id": 1430,
+      "title": "Каждый второй зумер меняет работу раз в год. Средний срок на одном месте — чуть больше года."
+    },
+    {
+      "landing_id": 1432,
+      "title": "Что делать с Hr процессом в битрикс24"
+    },
+    {
+      "landing_id": 1434,
+      "title": "«Пицца-Синица» перевела жалобы из стресса в управляемую аналитику"
+    },
+    {
+      "landing_id": 1438,
+      "title": "Масштабная цифровизация производственной компании «Магикрот» на Битрикс24"
+    },
+    {
+      "landing_id": 1440,
+      "title": "Синхронизация Bnovo и Битрикс24: минус 92% ошибок администратора гостевого комплекса"
+    },
+    {
+      "landing_id": 1442,
+      "title": "Интеграция Битрикс24 + МойСклад: автоматизация продаж и производства шкафов управления"
+    },
+    {
+      "landing_id": 1444,
+      "title": "100% ответов на звонки: интеграция Битрикс24 в сеть автосервисов"
+    },
+    {
+      "landing_id": 1446,
+      "title": "Битрикс24 для девелопера: полный цикл продаж и учёт недвижимости на 12 смарт-процессах"
+    },
+    {
+      "landing_id": 1448,
+      "title": "Согласование 8 типов договоров в 5 раз быстрее: автоматизация документооборота на Битрикс24"
+    },
+    {
+      "landing_id": 1456,
+      "title": "АРМ для массового найма и аутстаффинга на Битрикс24"
+    },
+    {
+      "landing_id": 1458,
+      "title": "Автоматизация тендера и выбора экспедиторов в логистической компании"
+    },
+    {
+      "landing_id": 1460,
+      "title": "Автоматизация производства, продаж и мониторинга оборудования на Битрикс24"
+    },
+    {
+      "landing_id": 1464,
+      "title": "Автоматизация бронирования, продаж и клиентских коммуникаций санатория на Битрикс24"
+    },
+    {
+      "landing_id": 1468,
+      "title": "Мессенджер"
+    },
+    {
+      "landing_id": 1470,
+      "title": "Video calls"
+    },
+    {
+      "landing_id": 1472,
+      "title": "Коллабы"
+    },
+    {
+      "landing_id": 1474,
+      "title": "AI in Bitrix24"
+    },
+    {
+      "landing_id": 1476,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1478,
+      "title": "Политика конфиденциальности"
+    },
+    {
+      "landing_id": 1482,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1484,
+      "title": " нормальный процесс выхода нового сотрудника"
+    },
+    {
+      "landing_id": 1486,
+      "title": "Вебинар Цифровой HR портал"
+    },
+    {
+      "landing_id": 1488,
+      "title": "99% работодателей сталкивались с накруткой опыта в резюме."
+    },
+    {
+      "landing_id": 1490,
+      "title": "Вебинар Цифровой HR портал"
+    },
+    {
+      "landing_id": 1492,
+      "title": "AI-агенты"
+    },
+    {
+      "landing_id": 1494,
+      "title": "MCP"
+    },
+    {
+      "landing_id": 1498,
+      "title": "BitrixGPT + маркетплейс"
+    },
+    {
+      "landing_id": 1502,
+      "title": "Совместная работа"
+    },
+    {
+      "landing_id": 1508,
+      "title": "CRM"
+    },
+    {
+      "landing_id": 1518,
+      "title": "1С"
+    },
+    {
+      "landing_id": 1520,
+      "title": "Складской учёт"
+    },
+    {
+      "landing_id": 1522,
+      "title": "Онлайн-запись"
+    },
+    {
+      "landing_id": 1524,
+      "title": "BI конструктор"
+    },
+    {
+      "landing_id": 1526,
+      "title": "Сквозная аналитика"
+    },
+    {
+      "landing_id": 1528,
+      "title": "Скрам"
+    },
+    {
+      "landing_id": 1530,
+      "title": "Мобильное приложение"
+    },
+    {
+      "landing_id": 1532,
+      "title": "Битрикс24 Потоки + AI"
+    },
+    {
+      "landing_id": 1534,
+      "title": "Таск-менеджер"
+    },
+    {
+      "landing_id": 1536,
+      "title": "Автоматизация и роботизация"
+    },
+    {
+      "landing_id": 1538,
+      "title": "Цифровое рабочее место"
+    },
+    {
+      "landing_id": 1540,
+      "title": "Битрикс24 КЭДО"
+    },
+    {
+      "landing_id": 1542,
+      "title": "Конструктор сайтов"
+    },
+    {
+      "landing_id": 1550,
+      "title": "Политика конфиденциальности копия"
+    },
+    {
+      "landing_id": 1552,
+      "title": "Политика конфиденциальности копия"
+    },
+    {
+      "landing_id": 1554,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1564,
+      "title": "Возможности Битрикс24"
+    },
+    {
+      "landing_id": 1566,
+      "title": "Политика конфиденциальности"
+    },
+    {
+      "landing_id": 1568,
+      "title": "Политика конфиденциальности копия"
+    },
+    {
+      "landing_id": 1570,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1572,
+      "title": "Геотрекер"
+    },
+    {
+      "landing_id": 1574,
+      "title": "Трудозатраты"
+    },
+    {
+      "landing_id": 1576,
+      "title": "optim gpt"
+    },
+    {
+      "landing_id": 1578,
+      "title": "Распознование документов РФ"
+    },
+    {
+      "landing_id": 1580,
+      "title": "Переводчик в ОЛ"
+    },
+    {
+      "landing_id": 1588,
+      "title": "Внедрение CRM и автоматизация бизнес-процессов торгово-промышленной компании на Битрикс24 копия"
+    },
+    {
+      "landing_id": 1590,
+      "title": "21 смарт-процесс"
+    },
+    {
+      "landing_id": 1604,
+      "title": "Оптим про"
+    },
+    {
+      "landing_id": 1612,
+      "title": "Контакт центр"
+    },
+    {
+      "landing_id": 1620,
+      "title": "Интеграция: Телемост"
+    },
+    {
+      "landing_id": 1736,
+      "title": "Безопасность IT-систем"
+    },
+    {
+      "landing_id": 1754,
+      "title": "Евгений Носов"
+    },
+    {
+      "landing_id": 1756,
+      "title": "Наша команда"
+    },
+    {
+      "landing_id": 1758,
+      "title": "Фотографии"
+    },
+    {
+      "landing_id": 1760,
+      "title": "Ольга"
+    },
+    {
+      "landing_id": 1770,
+      "title": "Станислав Лаванов"
+    },
+    {
+      "landing_id": 1772,
+      "title": "Сергей Ревуцкий"
+    },
+    {
+      "landing_id": 1774,
+      "title": "Максим Головин"
+    },
+    {
+      "landing_id": 1776,
+      "title": "Глеб Древаль"
+    },
+    {
+      "landing_id": 1778,
+      "title": "Данила Лебедев"
+    },
+    {
+      "landing_id": 1780,
+      "title": "Виталий Минич"
+    },
+    {
+      "landing_id": 1782,
+      "title": "Илья Романюк"
+    },
+    {
+      "landing_id": 1784,
+      "title": "Владислав Просеков"
+    },
+    {
+      "landing_id": 1786,
+      "title": "Арина Потапова"
+    },
+    {
+      "landing_id": 1788,
+      "title": "Диляра Фатихова"
+    },
+    {
+      "landing_id": 1790,
+      "title": "Полина Татаренкова"
+    },
+    {
+      "landing_id": 1792,
+      "title": "Михаил Вишняков"
+    },
+    {
+      "landing_id": 1794,
+      "title": "Марк Антонов"
+    },
+    {
+      "landing_id": 1796,
+      "title": "Header"
+    },
+    {
+      "landing_id": 1798,
+      "title": "Footer"
+    },
+    {
+      "landing_id": 1814,
+      "title": "Фотографии"
+    },
+    {
+      "landing_id": 1828,
+      "title": "СК «Богатырь»: продажи, документы и работа бригад в Битрикс24"
+    },
+    {
+      "landing_id": 1830,
+      "title": "ИП Авдонин: кандидаты и коммуникации в одной CRM"
+    },
+    {
+      "landing_id": 1832,
+      "title": "ИП Катаев: управление строительными проектами по сценарию"
+    },
+    {
+      "landing_id": 1834,
+      "title": "Альфа Квест: сбор обратной связи в Битрикс24"
+    },
+    {
+      "landing_id": 1836,
+      "title": "Альфа Квест: поломки и отчёты по паркам в одной системе"
+    },
+    {
+      "landing_id": 1838,
+      "title": "Бест Импортейд Карс: автомобили и сделки — в одном Битрикс24"
+    },
+    {
+      "landing_id": 1840,
+      "title": "Альфа Квест: руководитель анализирует продажи в одном BI-отчёте"
+    },
+    {
+      "landing_id": 1842,
+      "title": "Мельцер Групп: письма клиентов превращаются в задачи с ответственными"
+    },
+    {
+      "landing_id": 1844,
+      "title": "НИИ ЭМ: проект, договоры и расчёты связали в Битрикс24"
+    },
+    {
+      "landing_id": 1846,
+      "title": "ФК «Сибирь»: документы согласуют по маршрутам в Битрикс24"
+    },
+    {
+      "landing_id": 1848,
+      "title": "Альфа Квест: работу с клиентами перенесли из amoCRM в Битрикс24"
+    },
+    {
+      "landing_id": 1850,
+      "title": "НИИ ЭМ: договорные документы формируются из данных CRM"
+    },
+    {
+      "landing_id": 1856,
+      "title": "NG Kids: заявки четырёх филиалов собрали в одной CRM"
+    },
+    {
+      "landing_id": 1858,
+      "title": "Поверители.рф: заявки мастерам и результаты выездов в одной системе"
+    },
+    {
+      "landing_id": 1860,
+      "title": "Согласие на обработку персональных данных"
+    },
+    {
+      "landing_id": 1864,
+      "title": "Пост копия"
+    },
+    {
+      "landing_id": 1872,
+      "title": "Интеграция сайта с Битрикс24: как не терять заявки"
+    },
+    {
+      "landing_id": 1874,
+      "title": "Согласование договоров в Битрикс24: как настроить процесс"
+    },
+    {
+      "landing_id": 1876,
+      "title": "Политика конфиденциальности"
+    },
+    {
+      "landing_id": 1878,
+      "title": "Лицензионное соглашение"
+    },
+    {
+      "landing_id": 1880,
+      "title": "Интеграция Битрикс24 и 1С: как подготовить обмен"
+    },
+    {
+      "landing_id": 1882,
+      "title": "Роботы и триггеры Битрикс24: как не терять заявки"
+    },
+    {
+      "landing_id": 1884,
+      "title": "Смарт-процессы Битрикс24: когда стандартной CRM недостаточно"
+    },
+    {
+      "landing_id": 1886,
+      "title": "Как рассчитать ROI внедрения CRM и защитить бюджет проекта"
+    },
+    {
+      "landing_id": 1888,
+      "title": "5 ошибок при внедрении CRM: почему Битрикс24 не даёт ожидаемого результата"
+    },
+    {
+      "landing_id": 1890,
+      "title": "Как выбрать интегратора Битрикс24 для сложного CRM-проекта"
+    },
+    {
+      "landing_id": 1900,
+      "title": "Интеграция телефонии с Битрикс24: как организовать контроль звонков"
+    },
+    {
+      "landing_id": 1902,
+      "title": "Отчёты Битрикс24 для руководителя: что настроить в первую очередь"
+    },
+    {
+      "landing_id": 1904,
+      "title": "Как обучить сотрудников работе в Битрикс24 после внедрения"
+    },
+    {
+      "landing_id": 1908,
+      "title": "Сопровождение Битрикс24 после внедрения: что включить в SLA"
+    },
+    {
+      "landing_id": 1910,
+      "title": "Воронка продаж в Битрикс24: как настроить стадии для отдела продаж"
+    },
+    {
+      "landing_id": 1912,
+      "title": "Облачный и коробочный Битрикс24: как выбрать подходящую версию"
+    },
+    {
+      "landing_id": 1918,
+      "title": "Телфин — партнёр Оптим Про"
+    },
+    {
+      "landing_id": 1920,
+      "title": "Whatcrm — партнёр Оптим Про"
+    },
+    {
+      "landing_id": 1922,
+      "title": "edna — партнёр Оптим Про"
+    },
+    {
+      "landing_id": 1924,
+      "title": "ChatApp — партнёр Оптим Про"
+    },
+    {
+      "landing_id": 1926,
+      "title": "Wazzup — партнёр Оптим Про"
+    },
+    {
+      "landing_id": 1928,
+      "title": "Wappi — партнёр Оптим Про"
+    },
+    {
+      "landing_id": 1930,
+      "title": "Pact — партнёр Оптим Про"
+    },
+    {
+      "landing_id": 1932,
+      "title": "Trust Solutions — партнёр Оптим Про"
+    },
+    {
+      "landing_id": 1934,
+      "title": "SMS.RU — партнёр Оптим Про"
+    }
+  ],
+  "verified_public_exceptions": [
+    {
+      "landing_id": 1610,
+      "url": "https://b24.pro/prilozheniyastranitsa/apps-page_woqe/",
+      "public_flag": "N",
+      "evidence": "HTTP 200 from public URL, matching public body landing ID, rendered block b29056, connector published block 29058."
+    }
+  ],
+  "rendered_scope": [
+    {
+      "landing_id": 1604,
+      "url": "https://b24.pro/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 28952,
+          "published_list_block_id": 28988,
+          "sha256": "6cb7075fe0717383800c5d768c9721a4a073081bf5cbe964bdec39c1a60bebe3",
+          "bytes": 41602,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-28952.html"
+        },
+        {
+          "displayed_block_id": 28956,
+          "published_list_block_id": 28996,
+          "sha256": "7f69db9bf4352254ca5ec014bc2763867a3997600d4a160ccc7a12264b21132b",
+          "bytes": 14480,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-28956.html"
+        },
+        {
+          "displayed_block_id": 29154,
+          "published_list_block_id": 29156,
+          "sha256": "680bceb4a7e70e88a6c569aad4cc746f580269481ebd62ccb138f6393f51f2e5",
+          "bytes": 8578,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29154.html"
+        },
+        {
+          "displayed_block_id": 28966,
+          "published_list_block_id": 29006,
+          "sha256": "37e0436040ba063a8d02853ce86d9605918de001abc7ada5015d9d39aab0ded8",
+          "bytes": 77321,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-28966.html"
+        },
+        {
+          "displayed_block_id": 33832,
+          "published_list_block_id": 33834,
+          "sha256": "3372fbca7faf4ea6ed3312bdc81343ae1607688a30af23f4a6dcdd7c5b5763ac",
+          "bytes": 20196,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-33832.html"
+        },
+        {
+          "displayed_block_id": 33840,
+          "published_list_block_id": 33842,
+          "sha256": "d2869a73e97628cc6f927e947b56c850f491fa84d0f8e0e2da0d50afe2ebd49b",
+          "bytes": 3010,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-33840.html"
+        },
+        {
+          "displayed_block_id": 32728,
+          "published_list_block_id": 32730,
+          "sha256": "1a730cbf22c78ec248600f0cab9ac34ce7b89a2502c351f3dda0308b133b3651",
+          "bytes": 5660,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32728.html"
+        },
+        {
+          "displayed_block_id": 33108,
+          "published_list_block_id": 33112,
+          "sha256": "7f715b682969f50a2c534c19accb4070870e0eb5d0ef827ba695bd24ede5b289",
+          "bytes": 5625,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-33108.html"
+        },
+        {
+          "displayed_block_id": 28954,
+          "published_list_block_id": 28990,
+          "sha256": "9bbddb8cd6ee5b35ccfc5bec609b4b4e2a0b5ea97be5172ccfe4b6150051dc5e",
+          "bytes": 41482,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-28954.html"
+        },
+        {
+          "displayed_block_id": 29090,
+          "published_list_block_id": 29092,
+          "sha256": "b3d327f1b86b8a77c5a17219edc13c628c61d60cc9d1852c26b3f4c436c0348d",
+          "bytes": 34434,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29090.html"
+        },
+        {
+          "displayed_block_id": 29094,
+          "published_list_block_id": 29096,
+          "sha256": "fc34d6058ecea0fc9814909471f66723c0fd8eec789145738751939a3f8db706",
+          "bytes": 18096,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29094.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1918,
+      "url": "https://b24.pro/partners/partner-telphin/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33844,
+          "published_list_block_id": 33846,
+          "sha256": "461f330c243912aa178ecd30705c3a69828c3059b7cc01f1a44c8e6b31d51769",
+          "bytes": 5600,
+          "path": "site-live/rendered-archive/bitrix-blocks/1918/block-33844.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1920,
+      "url": "https://b24.pro/partners/whatcrm/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33848,
+          "published_list_block_id": 33850,
+          "sha256": "d3853591a9e97b98a929257e23a17ba237467ab71eb70e95c9186864141074be",
+          "bytes": 6101,
+          "path": "site-live/rendered-archive/bitrix-blocks/1920/block-33848.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1922,
+      "url": "https://b24.pro/partners/edna/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33852,
+          "published_list_block_id": 33866,
+          "sha256": "3faf6d44b2beb4f752a0d17a657d4cda3a0b4dffae395ee816ee48873a6bfd3c",
+          "bytes": 5969,
+          "path": "site-live/rendered-archive/bitrix-blocks/1922/block-33852.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1924,
+      "url": "https://b24.pro/partners/chatapp/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33854,
+          "published_list_block_id": 33868,
+          "sha256": "13649988db5ca4b9f00cf85bb69fbd609d5c22079390339ab7befd79562659c7",
+          "bytes": 5839,
+          "path": "site-live/rendered-archive/bitrix-blocks/1924/block-33854.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1926,
+      "url": "https://b24.pro/partners/wazzup/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33856,
+          "published_list_block_id": 33870,
+          "sha256": "9a96707bb87bc717956e4ccaf1f0cf1092fd78433f1de334c17157a75c64f55a",
+          "bytes": 5894,
+          "path": "site-live/rendered-archive/bitrix-blocks/1926/block-33856.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1928,
+      "url": "https://b24.pro/partners/wappi/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33858,
+          "published_list_block_id": 33872,
+          "sha256": "56522128983b5d7d31fb0e13865baec2231405c05632dbc413da763c585fc472",
+          "bytes": 5888,
+          "path": "site-live/rendered-archive/bitrix-blocks/1928/block-33858.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1930,
+      "url": "https://b24.pro/partners/pact/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33860,
+          "published_list_block_id": 33874,
+          "sha256": "d890214e5563ac2b4d22efbdb22d9a89fcce149244d1c8a2cd6c300245101f60",
+          "bytes": 5902,
+          "path": "site-live/rendered-archive/bitrix-blocks/1930/block-33860.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1932,
+      "url": "https://b24.pro/partners/trust-solutions/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33862,
+          "published_list_block_id": 33876,
+          "sha256": "c9511d5840e4c3ca88c9de2f80b3c0fa840f70acb32f35abe070e4ee849002fb",
+          "bytes": 5902,
+          "path": "site-live/rendered-archive/bitrix-blocks/1932/block-33862.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1934,
+      "url": "https://b24.pro/partners/sms-ru/",
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 33864,
+          "published_list_block_id": 33878,
+          "sha256": "61c794a1307766546ef62210af498359d0b4b9458a2bedc5f4f242a4abd1cb09",
+          "bytes": 5837,
+          "path": "site-live/rendered-archive/bitrix-blocks/1934/block-33864.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    },
+    {
+      "landing_id": 1610,
+      "url": "https://b24.pro/prilozheniyastranitsa/apps-page_woqe/",
+      "bitrix_registry_public": "N",
+      "visitor_http_status": 200,
+      "blocks": [
+        {
+          "displayed_block_id": 29134,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "518b0ce8e41e8154c14eddb780bc8c1272ee84843deb495c3650b72ca9f37a79",
+          "bytes": 26554,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-29134.html"
+        },
+        {
+          "displayed_block_id": 29056,
+          "published_list_block_id": 29058,
+          "sha256": "6aa7f73ef6434f1143c65a4f8717c47d9529d60192b7816805cc5e950a92e9dd",
+          "bytes": 84026,
+          "path": "site-live/rendered-archive/bitrix-blocks/1610/block-29056.html"
+        },
+        {
+          "displayed_block_id": 32718,
+          "published_list_block_id": null,
+          "shared_layout": true,
+          "sha256": "30e02edff980592106eb73a3a19c9acfc088054e2312239082cd6eac344865b6",
+          "bytes": 23749,
+          "path": "site-live/rendered-archive/bitrix-blocks/1604/block-32718.html"
+        }
+      ]
+    }
+  ],
+  "excluded": {
+    "inactive_homepage_connector_blocks": [
+      33882,
+      29004
+    ],
+    "inactive_partner_template": 1916
+  },
+  "observations": [
+    "Homepage b28966 captures current public markup, including the known gallery code-rendering regression; the 2026-12-18 archive and commit remain available separately."
+  ],
+  "blog_checks": [
+    {
+      "landing_id": 1908,
+      "published_list_block_id": 33792,
+      "path": "site-live/rendered-archive/bitrix-blocks/1908/block-33792.html",
+      "sha256": "4bd1bb01f5358d923ba03ba14f14046c742e9bc41ef888b7cfd2f1f93f1a8f0f",
+      "bytes": 6222,
+      "source": "Bitrix24 published block content, exact match to Dec 17 archive"
+    },
+    {
+      "landing_id": 1910,
+      "published_list_block_id": 33796,
+      "path": "site-live/rendered-archive/bitrix-blocks/1910/block-33796.html",
+      "sha256": "e1609fbbc128923fa5ba5da9eb20e3af8f0baa7b008a5b0a4c392e4ca61eb334",
+      "bytes": 6679,
+      "source": "Bitrix24 published block content, exact match to Dec 17 archive"
+    },
+    {
+      "landing_id": 1912,
+      "published_list_block_id": 33794,
+      "path": "site-live/rendered-archive/bitrix-blocks/1912/block-33794.html",
+      "sha256": "376efbb23380924e2baf6a7ba31ff46606900077432b626664925059e78824df",
+      "bytes": 6708,
+      "source": "Bitrix24 published block content, exact match to Dec 17 archive"
+    },
+    {
+      "landing_id": 1390,
+      "published_list_block_id": 33164,
+      "path": "site-live/rendered-archive/bitrix-blocks/1390/block-33164.html",
+      "sha256": "21d76749e0df45f41d0a56e982ecdcb1b58e6c7cd45b414df37e2d49dfa52a0b",
+      "bytes": 1209,
+      "source": "Bitrix24 published block content, exact match to Dec 17 archive"
+    },
+    {
+      "landing_id": 1390,
+      "published_list_block_id": 33082,
+      "path": "site-live/rendered-archive/bitrix-blocks/1390/block-33082.html",
+      "sha256": "c7197abfadcad70791ecc1a6d0dd0e388eedaada47492f4912f8050feba9a29b",
+      "bytes": 15929,
+      "source": "Bitrix24 published block content, exact match to Dec 17 archive"
+    },
+    {
+      "landing_id": 1390,
+      "published_list_block_id": 29088,
+      "path": "site-live/rendered-archive/bitrix-blocks/1390/block-29088.html",
+      "sha256": "dba521d012d31deefa1cf3b5466d81ca7cf936de5f19630b016adeba3439646d",
+      "bytes": 12021,
+      "source": "Bitrix24 published block content, exact match to Dec 17 archive"
+    }
+  ]
+}
